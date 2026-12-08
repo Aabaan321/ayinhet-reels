@@ -1,0 +1,269 @@
+#!/usr/bin/env python3
+"""Voiceover-driven Ayinhet reel: full-bleed footage, AI voiceover (Kokoro), procedural
+soundtrack ducked under the voice, word-by-word burned-in captions, punch-in zooms and
+whooshes on every cut.
+
+Usage: python3 compose2.py spec.json out.mp4
+spec = {
+  "voice": "am_michael", "speed": 1.08, "style": "warm", "bpm": 118,
+  "beats": [
+    {"say": "Your cafe's website should make people hungry.", "src": "film.mp4", "start": 0.5,
+     "rate": 1.0, "head": "Make people hungry", "accent": ["hungry"]},
+    ...
+  ],
+  "end": {"say": "Comment WEBSITE and we'll send you prices.", "title": "Cafe websites from $499",
+          "sub": "Comment WEBSITE", "foot": "ayinhet.com"}
+}
+"""
+import json, os, re, subprocess, sys, tempfile
+import numpy as np, soundfile as sf
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import music  # noqa: E402
+
+W, H, FPS, SR = 1080, 1920, 30, 24000
+SAFE_L, SAFE_R, SAFE_T, SAFE_B = 90, 850, 230, 1440
+VIOLET, LILAC, PEACH, WHITE = (139, 76, 255), (196, 160, 255), (255, 186, 150), (255, 255, 255)
+FD = "/usr/share/fonts/opentype/inter/"
+F = lambda n, s: ImageFont.truetype(FD + n, s)
+F_CAP = F("InterDisplay-Black.otf", 92) if os.path.exists(FD + "InterDisplay-Black.otf") else F("InterDisplay-ExtraBold.otf", 92)
+F_HEAD, F_BIG, F_SUB, F_FOOT = F("InterDisplay-ExtraBold.otf", 78), F("InterDisplay-ExtraBold.otf", 96), F("Inter-SemiBold.otf", 50), F("Inter-SemiBold.otf", 38)
+TTS_MODEL = "/home/claude/tts/kokoro-v1.0.onnx"
+TTS_VOICES = "/home/claude/tts/voices-v1.0.bin"
+
+
+def tts(text, voice, speed):
+    from kokoro_onnx import Kokoro
+    global _K
+    try:
+        _K
+    except NameError:
+        _K = Kokoro(TTS_MODEL, TTS_VOICES)
+    say = text.replace("$499", "four ninety-nine").replace("WEBSITE", "website")
+    s, sr = _K.create(say, voice=voice, speed=speed, lang="en-us")
+    s = np.asarray(s, dtype=np.float32)
+    thr = 0.02 * np.abs(s).max()
+    idx = np.where(np.abs(s) > thr)[0]
+    s = s[max(0, idx[0] - int(0.03 * sr)): idx[-1] + int(0.08 * sr)] if len(idx) else s
+    return s, sr
+
+
+def word_times(text, dur):
+    words = text.split()
+    w = np.array([max(2, len(re.sub(r"[^A-Za-z0-9$]", "", x))) + 1.5 for x in words], float)
+    if re.search(r"\d", text):
+        w = np.array([x * (2.2 if re.search(r"\d", wd) else 1) for x, wd in zip(w, words)])
+    edges = np.concatenate([[0], np.cumsum(w) / w.sum() * dur])
+    return [(words[i], edges[i], edges[i + 1]) for i in range(len(words))]
+
+
+def chunks(wt, maxw=3):
+    out, cur = [], []
+    for item in wt:
+        cur.append(item)
+        if len(cur) >= maxw or item[0][-1] in ".,!?":
+            out.append(cur); cur = []
+    if cur:
+        out.append(cur)
+    return out
+
+
+def draw_text_stroke(d, xy, txt, f, fill, stroke=8):
+    d.text(xy, txt, font=f, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0, 255))
+
+
+def caption_img(group, active_i, accent):
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    words = [g[0] for g in group]
+    f = F_CAP
+    while d.textlength(" ".join(words), font=f) > (SAFE_R - SAFE_L) and f.size > 60:
+        f = F("InterDisplay-ExtraBold.otf", f.size - 6)
+    total = d.textlength(" ".join(words), font=f)
+    x = (SAFE_L + SAFE_R) / 2 - total / 2
+    y = 1180
+    pill = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(pill).rounded_rectangle([x - 34, y - 18, x + total + 34, y + f.size * 1.18 + 14], 28, fill=(8, 4, 18, 185))
+    im.alpha_composite(pill)
+    d = ImageDraw.Draw(im)
+    for i, wd in enumerate(words):
+        tok = wd + (" " if i < len(words) - 1 else "")
+        clean = re.sub(r"[^a-z0-9$]", "", wd.lower())
+        col = PEACH if clean in accent else (LILAC if i == active_i else WHITE)
+        draw_text_stroke(d, (x, y), tok.upper(), f, col + (255,))
+        x += d.textlength(tok.upper(), font=f)
+    return im
+
+
+def head_img(text, accent):
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if d.textlength(t, font=F_HEAD) <= SAFE_R - SAFE_L:
+            cur = t
+        else:
+            lines.append(cur); cur = w
+    lines.append(cur)
+    y = SAFE_T + 20
+    for ln in lines:
+        x = SAFE_L
+        for i, w in enumerate(ln.split()):
+            tok = w + " "
+            clean = re.sub(r"[^a-z0-9$]", "", w.lower())
+            draw_text_stroke(d, (x, y), tok, F_HEAD, (LILAC if clean in accent else WHITE) + (255,), 6)
+            x += d.textlength(tok, font=F_HEAD)
+        y += 88
+    return im
+
+
+def end_frame(e):
+    bg = Image.new("RGB", (W, H), (7, 4, 13))
+    g = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(g)
+    gd.ellipse([-300, -200, 900, 900], fill=VIOLET + (130,)); gd.ellipse([400, 1100, 1400, 2100], fill=(90, 40, 200, 120))
+    g = g.filter(ImageFilter.GaussianBlur(220)); bg.paste(g, (0, 0), g)
+    im = bg.convert("RGBA"); d = ImageDraw.Draw(im)
+    y = 560
+    words, lines, cur = e["title"].split(), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if d.textlength(t, font=F_BIG) <= SAFE_R - SAFE_L:
+            cur = t
+        else:
+            lines.append(cur); cur = w
+    lines.append(cur)
+    for ln in lines:
+        d.text((SAFE_L, y), ln, font=F_BIG, fill=WHITE + (255,)); y += 108
+    y += 50
+    sub = e.get("sub", "Comment WEBSITE")
+    tw = d.textlength(sub, font=F_SUB) + 80
+    d.rounded_rectangle([SAFE_L, y, SAFE_L + tw, y + 100], 50, fill=VIOLET + (255,))
+    d.text((SAFE_L + 40, y + 22), sub, font=F_SUB, fill=WHITE + (255,))
+    y += 160
+    if e.get("foot"):
+        d.text((SAFE_L, y), e["foot"], font=F_FOOT, fill=PEACH + (255,))
+    return im
+
+
+def main(spec, out):
+    tmp = tempfile.mkdtemp()
+    voice, speed = spec.get("voice", "am_michael"), spec.get("speed", 1.08)
+    beats = list(spec["beats"])
+    end = spec.get("end")
+    # 1) voice per beat -> durations
+    clips, t = [], 0.0
+    for b in beats + ([end] if end else []):
+        s, sr = tts(b["say"], voice, speed)
+        gap = b.get("gap", 0.12)
+        dur = len(s) / sr + gap
+        clips.append((s, sr, t, dur))
+        b["_t0"], b["_dur"] = t, dur
+        t += dur
+    if end:
+        end["_dur"] += 0.6
+        t += 0.6
+    total = t
+    vo = np.zeros(int(total * SR) + SR, np.float32)
+    for s, sr, t0, _ in clips:
+        i = int(t0 * SR); vo[i:i + len(s)] += s
+    vo = vo[: int(total * SR)]
+    sf.write(os.path.join(tmp, "vo.wav"), vo, SR)
+
+    # 2) footage segments, full-bleed cover crop
+    parts = []
+    srcpos = {}
+    for b in beats:
+        st = b.get("start", "cont")
+        if st == "cont":
+            st = srcpos.get(b["src"], 0.0)
+        b["start"] = st
+        srcpos[b["src"]] = st + b["_dur"] * b.get("rate", 1.0)
+    for i, b in enumerate(beats):
+        p = os.path.join(tmp, f"s{i}.mp4")
+        rate = b.get("rate", 1.0)
+        src_len = b["_dur"] * rate
+        if b["src"].lower().endswith((".png", ".jpg", ".jpeg", ".webp")):
+            inp = f"-loop 1 -t {b['_dur']:.3f} -i '{b['src']}'"; sp = ""
+        else:
+            inp = f"-ss {b.get('start', 0)} -t {src_len:.3f} -i '{b['src']}'"; sp = f",setpts=PTS/{rate}" if rate != 1 else ""
+        vf = f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}{sp},fps={FPS},format=yuv420p"
+        subprocess.run(f"ffmpeg -loglevel error -y {inp} -vf \"{vf}\" -t {b['_dur']:.3f} -an -c:v libx264 -preset veryfast -crf 17 {p}",
+                       shell=True, check=True)
+        parts.append(p)
+    if end:
+        ep = os.path.join(tmp, "end.png"); end_frame(end).convert("RGB").save(ep)
+        p = os.path.join(tmp, "end.mp4")
+        subprocess.run(f"ffmpeg -loglevel error -y -loop 1 -t {end['_dur']:.3f} -i {ep} -vf fps={FPS},format=yuv420p -c:v libx264 -preset veryfast -crf 17 {p}",
+                       shell=True, check=True)
+        parts.append(p)
+    lst = os.path.join(tmp, "list.txt"); open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
+    base = os.path.join(tmp, "base.mp4")
+    subprocess.run(f"ffmpeg -loglevel error -y -f concat -safe 0 -i {lst} -c copy {base}", shell=True, check=True)
+
+    # 3) captions + zoom, frame by frame
+    cap_events = []
+    for b in beats:
+        acc = set(a.lower() for a in b.get("accent", []))
+        for grp in chunks(word_times(b["say"], b["_dur"] - b.get("gap", 0.12))):
+            g0, g1 = grp[0][1], grp[-1][2]
+            for j, (wd, w0, w1) in enumerate(grp):
+                cap_events.append((b["_t0"] + w0, b["_t0"] + (w1 if j < len(grp) - 1 else max(w1, g1 + 0.05)), grp, j, acc))
+    cap_cache = {}
+    heads = [(b["_t0"], b["_t0"] + b["_dur"], head_img(b["head"], set(a.lower() for a in b.get("accent", [])))) for b in beats if b.get("head")]
+    starts = [b["_t0"] for b in beats] + ([end["_t0"]] if end else [])
+    dec = subprocess.Popen(f"ffmpeg -loglevel error -i {base} -f rawvideo -pix_fmt rgb24 -", shell=True, stdout=subprocess.PIPE)
+    vid = os.path.join(tmp, "v.mp4")
+    enc = subprocess.Popen(f"ffmpeg -loglevel error -y -f rawvideo -pix_fmt rgb24 -s {W}x{H} -r {FPS} -i - -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p {vid}",
+                           shell=True, stdin=subprocess.PIPE)
+    n = 0
+    while True:
+        raw = dec.stdout.read(W * H * 3)
+        if len(raw) < W * H * 3:
+            break
+        tt = n / FPS
+        fr = Image.frombytes("RGB", (W, H), raw)
+        seg_start = max([s for s in starts if s <= tt] or [0])
+        in_end = end and tt >= end["_t0"]
+        if not in_end:
+            # punch-in: quick 4% pop at the cut, then a slow push
+            k = tt - seg_start
+            z = 1.0 + 0.04 * max(0.0, 1 - k / 0.18) + 0.012 * k
+            if z > 1.001:
+                cw, ch = int(W / z), int(H / z)
+                fr = fr.crop(((W - cw) // 2, (H - ch) // 2, (W - cw) // 2 + cw, (H - ch) // 2 + ch)).resize((W, H), Image.BILINEAR)
+        fr = fr.convert("RGBA")
+        if not in_end:
+            shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            for t0, t1, im in heads:
+                if t0 <= tt < t1:
+                    fr.alpha_composite(im)
+            for c0, c1, grp, j, acc in cap_events:
+                if c0 <= tt < c1:
+                    key = (id(grp), j)
+                    if key not in cap_cache:
+                        cap_cache[key] = caption_img(grp, j, acc)
+                    fr.alpha_composite(cap_cache[key])
+                    break
+        enc.stdin.write(fr.convert("RGB").tobytes())
+        n += 1
+    enc.stdin.close(); enc.wait(); dec.wait()
+
+    # 4) soundtrack ducked under the voice
+    mpath = os.path.join(tmp, "music.wav")
+    import soundfile as _sf
+    _sf.write(mpath, music.build(total + 0.2, spec.get("bpm", 118), [s for s in starts[1:]], spec.get("style", "warm")), music.SR)
+    audio = os.path.join(tmp, "mix.m4a")
+    fc = ("[1:a]aresample=44100,volume=1.9,highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,asplit=2[v][vsc];"
+          "[0:a]volume=0.55[m];[m][vsc]sidechaincompress=threshold=0.02:ratio=8:attack=10:release=250[md];"
+          "[md][v]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.2:LRA=9,aresample=44100[out]")
+    subprocess.run(f"ffmpeg -loglevel error -y -i {mpath} -i {os.path.join(tmp, 'vo.wav')} -filter_complex \"{fc}\" -map \"[out]\" -t {total:.3f} -c:a aac -b:a 192k {audio}",
+                   shell=True, check=True)
+    subprocess.run(f"ffmpeg -loglevel error -y -i {vid} -i {audio} -c:v copy -c:a copy -shortest -movflags +faststart '{out}'", shell=True, check=True)
+    print(f"done {out} {total:.1f}s")
+
+
+if __name__ == "__main__":
+    main(json.load(open(sys.argv[1])), sys.argv[2])

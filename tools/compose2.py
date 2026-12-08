@@ -180,6 +180,8 @@ def main(spec, out):
         if st == "cont":
             st = srcpos.get(b["src"], 0.0)
         b["start"] = st
+        if "end" in b:
+            b["rate"] = max(0.6, min(2.2, (b["end"] - st) / b["_dur"]))
         srcpos[b["src"]] = st + b["_dur"] * b.get("rate", 1.0)
     for i, b in enumerate(beats):
         p = os.path.join(tmp, f"s{i}.mp4")

@@ -255,7 +255,7 @@ def main(spec, out):
         else:
             inp = f"-ss {b.get('start', 0)} -t {src_len:.3f} -i '{b['src']}'"; sp = f",setpts=PTS/{rate}" if rate != 1 else ""
         vf = f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}{sp},tpad=stop_mode=clone:stop_duration=2,fps={FPS},format=yuv420p"
-        subprocess.run(f"ffmpeg -loglevel error -y {inp} -vf \"{vf}\" -t {b['_dur']:.3f} -an -c:v libx264 -preset veryfast -crf 17 {p}",
+        subprocess.run(f"ffmpeg -loglevel error -y {inp} -vf \"{vf}\" -t {b['_dur']:.3f} -an -c:v libx264 -preset veryfast -crf 14 {p}",
                        shell=True, check=True)
         parts.append(p)
     if end:
@@ -272,7 +272,7 @@ def main(spec, out):
         bg.save(f"{tmp}/endbg.png")
         subprocess.run(f"ffmpeg -loglevel error -y -loop 1 -t {end['_dur']:.3f} -i {tmp}/endbg.png "
                        f"-vf \"scale=1200:-1,zoompan=z='1+0.0015*on':d=1:s={W}x{H}:fps={FPS},format=yuv420p\" "
-                       f"-t {end['_dur']:.3f} -c:v libx264 -preset veryfast -crf 17 {p}", shell=True, check=True)
+                       f"-t {end['_dur']:.3f} -c:v libx264 -preset veryfast -crf 14 {p}", shell=True, check=True)
         parts.append(p)
     lst = os.path.join(tmp, "list.txt"); open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
     base = os.path.join(tmp, "base.mp4")
@@ -291,7 +291,7 @@ def main(spec, out):
     starts = [b["_t0"] for b in beats] + ([end["_t0"]] if end else [])
     dec = subprocess.Popen(f"ffmpeg -loglevel error -i {base} -f rawvideo -pix_fmt rgb24 -", shell=True, stdout=subprocess.PIPE)
     vid = os.path.join(tmp, "v.mp4")
-    enc = subprocess.Popen(f"ffmpeg -loglevel error -y -f rawvideo -pix_fmt rgb24 -s {W}x{H} -r {FPS} -i - -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p {vid}",
+    enc = subprocess.Popen(f"ffmpeg -loglevel error -y -f rawvideo -pix_fmt rgb24 -s {W}x{H} -r {FPS} -i - -c:v libx264 -preset slow -crf 15 -maxrate 14M -bufsize 28M -profile:v high -level 4.2 -g 60 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 {vid}",
                            shell=True, stdin=subprocess.PIPE)
     n = 0
     while True:
@@ -336,7 +336,7 @@ def main(spec, out):
     fc = ("[1:a]aresample=44100,volume=1.9,highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,asplit=2[v][vsc];"
           "[0:a]volume=0.55[m];[m][vsc]sidechaincompress=threshold=0.02:ratio=8:attack=10:release=250[md];"
           "[md][v]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.2:LRA=9,aresample=44100[out]")
-    subprocess.run(f"ffmpeg -loglevel error -y -i {mpath} -i {os.path.join(tmp, 'vo.wav')} -filter_complex \"{fc}\" -map \"[out]\" -t {total:.3f} -c:a aac -b:a 192k {audio}",
+    subprocess.run(f"ffmpeg -loglevel error -y -i {mpath} -i {os.path.join(tmp, 'vo.wav')} -filter_complex \"{fc}\" -map \"[out]\" -t {total:.3f} -c:a aac -b:a 256k -ar 48000 {audio}",
                    shell=True, check=True)
     subprocess.run(f"ffmpeg -loglevel error -y -i {vid} -i {audio} -c:v copy -c:a copy -shortest -movflags +faststart '{out}'", shell=True, check=True)
     print(f"done {out} {total:.1f}s")

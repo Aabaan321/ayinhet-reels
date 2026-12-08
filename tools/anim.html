@@ -9,9 +9,14 @@ const c=document.getElementById('c'), x=c.getContext('2d');
 const VI='#8b4cff', LI='#c4a0ff', PE='#ffba96', WH='#f6f2ff', DIM='rgba(246,242,255,0.22)', RED='#ff5c7a', GR='#5cffb0';
 const starts=[];{let t=0;for(const d of D){starts.push(t);t+=d}window.TOTAL=t}
 const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)), ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2, eo=t=>1-Math.pow(1-cl(t),3);
-function bg(t){x.fillStyle='#07040d';x.fillRect(0,0,1080,1920);
+const PARTS=[...Array(70)].map((_,i)=>({x:(i*733)%1080,y:(i*1291)%1920,s:1+((i*37)%5)/2,v:8+((i*13)%20)}));
+function bg(t){x.setTransform(1,0,0,1,0,0);x.fillStyle='#07040d';x.fillRect(0,0,1080,1920);
  const g=x.createRadialGradient(300+60*Math.sin(t*.4),400,50,300,400,900);g.addColorStop(0,'rgba(139,76,255,0.35)');g.addColorStop(1,'rgba(139,76,255,0)');x.fillStyle=g;x.fillRect(0,0,1080,1920);
- const g2=x.createRadialGradient(800,1500+50*Math.cos(t*.3),50,800,1500,800);g2.addColorStop(0,'rgba(90,40,200,0.3)');g2.addColorStop(1,'rgba(90,40,200,0)');x.fillStyle=g2;x.fillRect(0,0,1080,1920);}
+ const g2=x.createRadialGradient(800,1500+50*Math.cos(t*.3),50,800,1500,800);g2.addColorStop(0,'rgba(90,40,200,0.3)');g2.addColorStop(1,'rgba(90,40,200,0)');x.fillStyle=g2;x.fillRect(0,0,1080,1920);
+ for(const p of PARTS){const yy=(p.y-t*p.v*6+1920*10)%1920;x.globalAlpha=0.25+0.25*Math.sin(t*2+p.x);x.fillStyle=p.x%3?LI:PE;x.beginPath();x.arc(p.x,yy,p.s,0,7);x.fill()}x.globalAlpha=1;
+ x.strokeStyle='rgba(139,76,255,0.18)';x.lineWidth=2;for(let i=-8;i<=8;i++){x.beginPath();x.moveTo(540+i*40,980);x.lineTo(540+i*260,1920);x.stroke()}
+ for(let j=0;j<9;j++){const yy=980+Math.pow(j/8,2)*940;x.beginPath();x.moveTo(0,yy);x.lineTo(1080,yy);x.stroke()}}
+function cam(t,sc,p){const z=1.0+0.035*p+(sc===0?0.06*(1-eo(p*1.5)):0);x.setTransform(z,0,0,z,540-540*z,700-700*z+90+Math.sin(t*.7)*6);}
 function line(pts,p,col=WH,w=5){ // progressive polyline draw
  let L=0;const seg=[];for(let i=1;i<pts.length;i++){const d=Math.hypot(pts[i][0]-pts[i-1][0],pts[i][1]-pts[i-1][1]);seg.push(d);L+=d}
  let rem=L*cl(p);x.strokeStyle=col;x.lineWidth=w;x.lineCap='round';x.lineJoin='round';x.shadowColor=col;x.shadowBlur=col===WH?8:18;x.beginPath();x.moveTo(...pts[0]);
@@ -19,7 +24,7 @@ function line(pts,p,col=WH,w=5){ // progressive polyline draw
 function rect(X,Y,W,H,p,col=WH,w=5){line([[X,Y],[X+W,Y],[X+W,Y+H],[X,Y+H],[X,Y]],p,col,w)}
 function rr(X,Y,W,H,r,fill,stroke,w=3){x.beginPath();x.roundRect(X,Y,W,H,r);if(fill){x.fillStyle=fill;x.fill()}if(stroke){x.strokeStyle=stroke;x.lineWidth=w;x.stroke()}}
 function txt(s,X,Y,size,col=WH,font='IB',align='left',a=1){x.globalAlpha=a;x.font=`${size}px ${font}`;x.fillStyle=col;x.textAlign=align;x.fillText(s,X,Y);x.globalAlpha=1;x.textAlign='left'}
-function person(X,Y,s=1,col=WH,a=1){x.globalAlpha=a;x.strokeStyle=col;x.fillStyle=col;x.lineWidth=5*s;x.beginPath();x.arc(X,Y-46*s,14*s,0,7);x.fill();x.beginPath();x.moveTo(X,Y-30*s);x.lineTo(X,Y);x.moveTo(X-16*s,Y-18*s);x.lineTo(X+16*s,Y-18*s);x.moveTo(X,Y);x.lineTo(X-12*s,Y+26*s);x.moveTo(X,Y);x.lineTo(X+12*s,Y+26*s);x.stroke();x.globalAlpha=1}
+function person(X,Y,s=1,col=WH,a=1){x.globalAlpha=a*0.35;x.fillStyle=col;x.beginPath();x.ellipse(X,Y+30*s,22*s,6*s,0,0,7);x.fill();x.globalAlpha=a;x.shadowColor=col;x.shadowBlur=14;x.strokeStyle=col;x.fillStyle=col;x.lineWidth=5*s;x.beginPath();x.arc(X,Y-46*s,14*s,0,7);x.fill();x.beginPath();x.moveTo(X,Y-30*s);x.lineTo(X,Y);x.moveTo(X-16*s,Y-18*s);x.lineTo(X+16*s,Y-18*s);x.moveTo(X,Y);x.lineTo(X-12*s,Y+26*s);x.moveTo(X,Y);x.lineTo(X+12*s,Y+26*s);x.stroke();x.shadowBlur=0;x.globalAlpha=1}
 function shop(X,name,p,glow,dim){ // shopfront at X (width 400), base y 900
  const a=dim?0.35:1;x.globalAlpha=a;const col=glow?LI:WH;
  rect(X,560,400,340,p,col);line([[X-20,560],[X+420,560]],p,col);
@@ -27,18 +32,20 @@ function shop(X,name,p,glow,dim){ // shopfront at X (width 400), base y 900
  for(let i=0;i<5;i++){const sx=X+i*80;line([[sx,520],[sx+80,520],[sx+80,560],[sx,560],[sx,520]],cl(p*1.4-0.2-i*0.05),i%2?col:VI,4)}
  rect(X+40,640,140,260,cl(p*1.5-.3),col,4);rect(X+220,640,140,130,cl(p*1.5-.4),col,4);
  x.globalAlpha=a*eo(p*2-1);txt(name,X+200,500,46,glow?LI:WH,'I','center');x.globalAlpha=1;
- if(glow){const g=x.createRadialGradient(X+200,730,20,X+200,730,330);g.addColorStop(0,'rgba(196,160,255,0.28)');g.addColorStop(1,'rgba(196,160,255,0)');x.fillStyle=g;x.fillRect(X-150,380,700,700)}
+ if(glow){x.fillStyle='rgba(255,186,150,0.35)';x.fillRect(X+222,642,136,126);x.fillStyle='rgba(255,186,150,0.22)';x.fillRect(X+42,642,136,256);
+  for(let i=0;i<5;i++){x.fillStyle=i%2?'rgba(196,160,255,0.55)':'rgba(139,76,255,0.75)';x.fillRect(X+i*80,520,80,40)}
+  const g=x.createRadialGradient(X+200,730,20,X+200,730,330);g.addColorStop(0,'rgba(196,160,255,0.28)');g.addColorStop(1,'rgba(196,160,255,0)');x.fillStyle=g;x.fillRect(X-150,380,700,700)}
  x.globalAlpha=1}
 function phone(cx,cy,s,inner){rr(cx-190*s,cy-380*s,380*s,760*s,46*s,'#120a22',LI,4);rr(cx-170*s,cy-350*s,340*s,700*s,30*s,'#0b0716',null);x.save();x.beginPath();x.roundRect(cx-170*s,cy-350*s,340*s,700*s,30*s);x.clip();inner(cx-170*s,cy-350*s,340*s,700*s);x.restore()}
 // ---------------- reel: website vs no website
 function WEB(t){bg(t);
- const sc=starts.findLastIndex(s=>t>=s), p=(t-starts[sc])/D[sc];
+ const sc=starts.findLastIndex(s=>t>=s), p=(t-starts[sc])/D[sc];cam(t,sc,p);
  const showA=sc>=2, showB=sc>=3;
  const pIntro=sc===0?eo(p*1.3):1;
  line([[60,900],[1020,900]],pIntro,DIM,4);
  shop(80,'Café A',pIntro,false,sc>=2);
  shop(600,'Café B',pIntro,sc>=3,false);
- if(sc===0){txt('SAME STREET. SAME COFFEE.',540,330,52,LI,'IB','center',eo(p*2-.6))}
+ if(sc===0){txt('SAME STREET.',540,300,78,WH,'IB','center',eo(p*3));txt('SAME COFFEE.',540,390,78,LI,'IB','center',eo(p*3-.5))}
  if(sc>=1&&sc<=3){const ph=sc===1?eo(p*2):1;const cy=1300-ph*640+ (sc===3?0:0);x.globalAlpha=cl(ph*1.5);
   phone(540,cy+80,1.05,(X,Y,W,H)=>{rr(X+20,Y+40,W-40,70,35,'#1d1233',LI,2);const q='café near me';const n=sc===1?Math.floor(cl(p*1.6)*q.length):q.length;txt(q.slice(0,n)+((Math.floor(t*3)%2&&sc===1)?'|':''),X+50,Y+86,32,WH,'I');
    if(sc>=2||p>0.75){ // result A
@@ -53,10 +60,10 @@ function WEB(t){bg(t);
 }
 // ---------------- reel: restaurant
 function RESTO(t){bg(t);
- const sc=starts.findLastIndex(s=>t>=s), p=(t-starts[sc])/D[sc];
+ const sc=starts.findLastIndex(s=>t>=s), p=(t-starts[sc])/D[sc];cam(t,sc,p);
  const tabs=[[230,520],[540,520],[850,520],[230,860],[540,860],[850,860]];
  const pT=sc===0?eo(p*1.4):1;
- txt('FRIDAY  ·  9:14 PM',540,330,46,LI,'IB','center',sc===0?eo(p*2):1);
+ txt('FRIDAY · 9:14 PM',540,330,sc===0?70:46,sc===0?WH:LI,'IB','center',sc===0?eo(p*3):1);
  tabs.forEach(([X,Y],i)=>{const hi=(sc===1&&i===3);line([[X-110,Y],[X+110,Y]],cl(pT*1.3-i*.06),hi?PE:WH,6);line([[X-80,Y],[X-80,Y+90]],cl(pT*1.3-i*.06),hi?PE:WH,5);line([[X+80,Y],[X+80,Y+90]],cl(pT*1.3-i*.06),hi?PE:WH,5);
   person(X-60,Y-20,0.9,hi?PE:WH,cl(pT*2-i*.1));person(X+60,Y-20,0.9,hi?PE:WH,cl(pT*2-i*.1));
   txt(String(i+1),X,Y+140,34,hi?PE:'rgba(246,242,255,.45)','IB','center',cl(pT*2));

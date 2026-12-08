@@ -15,7 +15,7 @@ spec = {
           "sub": "Comment WEBSITE", "foot": "ayinhet.com"}
 }
 """
-import json, os, re, subprocess, sys, tempfile
+import json, math, os, re, subprocess, sys, tempfile
 import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
@@ -148,6 +148,58 @@ def end_frame(e):
     return im
 
 
+def ease_back(x):
+    x = max(0.0, min(1.0, x)); c1 = 1.70158; c3 = c1 + 1
+    return 1 + c3 * (x - 1) ** 3 + c1 * (x - 1) ** 2
+
+
+def end_anim(e, k):
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    # 1) offer headline pops in word by word
+    words = e["title"].split()
+    f = F_BIG
+    lines, cur = [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if d.textlength(t, font=f) <= SAFE_R - SAFE_L:
+            cur = t
+        else:
+            lines.append(cur); cur = w
+    lines.append(cur)
+    y = 360; wi = 0
+    for ln in lines:
+        x = SAFE_L
+        for w in ln.split():
+            a = max(0.0, min(1.0, (k - 0.06 * wi) / 0.18))
+            if a > 0:
+                dy = int((1 - ease_back(a)) * 40)
+                d.text((x, y + dy), w + " ", font=f, fill=WHITE + (int(255 * a),), stroke_width=6, stroke_fill=(0, 0, 0, int(160 * a)))
+            x += d.textlength(w + " ", font=f); wi += 1
+        y += 108
+    # 2) comment box slides up, WEBSITE types in, send button pulses
+    a = ease_back(max(0.0, min(1.0, (k - 0.35) / 0.35)))
+    by = int(1010 + (1 - a) * 220)
+    if a > 0:
+        d.rounded_rectangle([SAFE_L, by, SAFE_R + 60, by + 130], 65, fill=(18, 10, 34, int(235 * min(1, a))), outline=LILAC + (255,), width=4)
+        d.text((SAFE_L + 44, by + 34), "Add a comment…" if k < 0.75 else "", font=F_SUB, fill=(200, 190, 225, 200))
+        typed = "WEBSITE"[: max(0, int((k - 0.75) / 0.07))]
+        if typed:
+            d.text((SAFE_L + 44, by + 30), typed, font=F("InterDisplay-ExtraBold.otf", 64), fill=WHITE + (255,))
+        if int(k * 3) % 2 == 0 and k > 0.7:
+            tw = d.textlength(typed, font=F("InterDisplay-ExtraBold.otf", 64)) if typed else 0
+            d.rectangle([SAFE_L + 50 + tw, by + 38, SAFE_L + 56 + tw, by + 98], fill=LILAC + (255,))
+        pulse = 1 + 0.08 * math.sin(k * 9) if typed == "WEBSITE" else 1
+        r = int(46 * pulse); cx, cy = SAFE_R + 4, by + 65
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=VIOLET + (255,))
+        d.polygon([(cx - 16, cy - 20), (cx + 22, cy), (cx - 16, cy + 20), (cx - 8, cy)], fill=WHITE + (255,))
+    # 3) footer
+    fa = max(0.0, min(1.0, (k - 0.9) / 0.3))
+    if fa > 0:
+        d.text((SAFE_L, 1220), e.get("foot", "ayinhet.com"), font=F_FOOT, fill=PEACH + (int(255 * fa),))
+    return im
+
+
 def main(spec, out):
     tmp = tempfile.mkdtemp()
     voice, speed = spec.get("voice", "am_michael"), spec.get("speed", 1.08)
@@ -183,6 +235,17 @@ def main(spec, out):
         if "end" in b:
             b["rate"] = max(0.6, min(2.2, (b["end"] - st) / b["_dur"]))
         srcpos[b["src"]] = st + b["_dur"] * b.get("rate", 1.0)
+    # never run past the end of a source (avoids black frames)
+    for src, pos in srcpos.items():
+        if src.lower().endswith((".png", ".jpg", ".jpeg", ".webp")):
+            continue
+        L = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
+                                 capture_output=True, text=True).stdout.strip() or 0)
+        if L and pos > L - 0.05:
+            k = (L - 0.05) / pos
+            for b in beats:
+                if b["src"] == src:
+                    b["start"] *= k; b["rate"] = b.get("rate", 1.0) * k
     for i, b in enumerate(beats):
         p = os.path.join(tmp, f"s{i}.mp4")
         rate = b.get("rate", 1.0)
@@ -191,15 +254,25 @@ def main(spec, out):
             inp = f"-loop 1 -t {b['_dur']:.3f} -i '{b['src']}'"; sp = ""
         else:
             inp = f"-ss {b.get('start', 0)} -t {src_len:.3f} -i '{b['src']}'"; sp = f",setpts=PTS/{rate}" if rate != 1 else ""
-        vf = f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}{sp},fps={FPS},format=yuv420p"
+        vf = f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}{sp},tpad=stop_mode=clone:stop_duration=2,fps={FPS},format=yuv420p"
         subprocess.run(f"ffmpeg -loglevel error -y {inp} -vf \"{vf}\" -t {b['_dur']:.3f} -an -c:v libx264 -preset veryfast -crf 17 {p}",
                        shell=True, check=True)
         parts.append(p)
     if end:
-        ep = os.path.join(tmp, "end.png"); end_frame(end).convert("RGB").save(ep)
+        lastp = parts[-1]
         p = os.path.join(tmp, "end.mp4")
-        subprocess.run(f"ffmpeg -loglevel error -y -loop 1 -t {end['_dur']:.3f} -i {ep} -vf fps={FPS},format=yuv420p -c:v libx264 -preset veryfast -crf 17 {p}",
-                       shell=True, check=True)
+        subprocess.run(f"ffmpeg -loglevel error -y -sseof -0.05 -i {lastp} -frames:v 1 {tmp}/last.png", shell=True, check=True)
+        from PIL import ImageFilter, ImageStat
+        bg = Image.open(f"{tmp}/last.png").convert("RGB").filter(ImageFilter.GaussianBlur(26))
+        lum = ImageStat.Stat(bg.convert("L")).mean[0] / 255
+        k = min(0.85, 0.20 / max(lum, 0.01))          # same darkness whatever the footage
+        bg = Image.eval(bg, lambda v: int(v * k))
+        tint = Image.new("RGB", bg.size, (34, 14, 70))
+        bg = Image.blend(bg, tint, 0.28)
+        bg.save(f"{tmp}/endbg.png")
+        subprocess.run(f"ffmpeg -loglevel error -y -loop 1 -t {end['_dur']:.3f} -i {tmp}/endbg.png "
+                       f"-vf \"scale=1200:-1,zoompan=z='1+0.0015*on':d=1:s={W}x{H}:fps={FPS},format=yuv420p\" "
+                       f"-t {end['_dur']:.3f} -c:v libx264 -preset veryfast -crf 17 {p}", shell=True, check=True)
         parts.append(p)
     lst = os.path.join(tmp, "list.txt"); open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
     base = os.path.join(tmp, "base.mp4")
@@ -249,6 +322,8 @@ def main(spec, out):
                         cap_cache[key] = caption_img(grp, j, acc)
                     fr.alpha_composite(cap_cache[key])
                     break
+        if in_end:
+            fr.alpha_composite(end_anim(end, tt - end["_t0"]))
         enc.stdin.write(fr.convert("RGB").tobytes())
         n += 1
     enc.stdin.close(); enc.wait(); dec.wait()

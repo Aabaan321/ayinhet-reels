@@ -1,0 +1,60 @@
+{
+ "style": "dark",
+ "bpm": 96,
+ "beats": [
+  {
+   "say": "Price on request. Email to order. Sound familiar?",
+   "src": "/home/claude/w/vid/b_watch.mp4",
+   "start": 0,
+   "end": 2.9,
+   "tag": "Before",
+   "head": "Watch store websites",
+   "accent": [
+    "request"
+   ]
+  },
+  {
+   "say": "Your watches deserve better.",
+   "src": "/home/claude/w/vid/b_watch.mp4",
+   "start": 2.9,
+   "end": 5.3,
+   "tag": "Before"
+  },
+  {
+   "say": "Here's the upgrade.",
+   "src": "/home/claude/w/vid/a_watch.mp4",
+   "start": 0.75,
+   "end": 1.7,
+   "tag": "After",
+   "flash": true
+  },
+  {
+   "say": "The watch turns as you scroll,",
+   "src": "/home/claude/w/vid/a_watch.mp4",
+   "start": 1.7,
+   "end": 4.0,
+   "tag": "After",
+   "accent": [
+    "scroll"
+   ]
+  },
+  {
+   "say": "down to tonight's real moon phase.",
+   "src": "/home/claude/w/vid/a_watch.mp4",
+   "start": 4.0,
+   "end": 6.6,
+   "tag": "After",
+   "accent": [
+    "moon"
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment WEBSITE for a quote.",
+  "title": "Watch and jewellery websites in 3D",
+  "sub": "Comment WEBSITE",
+  "foot": "ayinhet.com  \u00b7  built by Ayinhet"
+ },
+ "voice": "am_michael",
+ "speed": 1.1
+}

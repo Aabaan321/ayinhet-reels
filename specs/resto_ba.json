@@ -1,0 +1,67 @@
+{
+ "style": "bright",
+ "bpm": 120,
+ "beats": [
+  {
+   "say": "Is your caf\u00e9 menu still a PDF download?",
+   "src": "/home/claude/w/vid/b_resto.mp4",
+   "start": 0,
+   "end": 2.6,
+   "tag": "Before",
+   "head": "Caf\u00e9 websites",
+   "accent": [
+    "pdf"
+   ]
+  },
+  {
+   "say": "Nobody's waiting for that.",
+   "src": "/home/claude/w/vid/b_resto.mp4",
+   "start": 2.6,
+   "end": 5.2,
+   "tag": "Before"
+  },
+  {
+   "say": "Here's the upgrade.",
+   "src": "/home/claude/w/vid/a_resto.mp4",
+   "start": 0,
+   "end": 0.7,
+   "tag": "After",
+   "flash": true
+  },
+  {
+   "say": "Every dish in 3D. Spin it,",
+   "src": "/home/claude/w/vid/a_resto.mp4",
+   "start": 0.7,
+   "end": 2.3,
+   "tag": "After",
+   "accent": [
+    "3d"
+   ]
+  },
+  {
+   "say": "switch dishes,",
+   "src": "/home/claude/w/vid/a_resto.mp4",
+   "start": 2.3,
+   "end": 6.2,
+   "tag": "After"
+  },
+  {
+   "say": "and add it to the order.",
+   "src": "/home/claude/w/vid/a_resto.mp4",
+   "start": 6.2,
+   "end": 8.8,
+   "tag": "After",
+   "accent": [
+    "order"
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment WEBSITE for a quote.",
+  "title": "Caf\u00e9 websites with a 3D menu",
+  "sub": "Comment WEBSITE",
+  "foot": "ayinhet.com  \u00b7  built by Ayinhet"
+ },
+ "voice": "am_michael",
+ "speed": 1.1
+}

@@ -1,0 +1,65 @@
+{
+ "style": "dark",
+ "bpm": 124,
+ "beats": [
+  {
+   "say": "Your contact form says we'll reply in three to five days?",
+   "src": "/home/claude/w/vid/b_leads.mp4",
+   "start": 0,
+   "end": 2.9,
+   "tag": "Before",
+   "head": "Contact form vs automation",
+   "accent": [
+    "days"
+   ]
+  },
+  {
+   "say": "By then, they've asked someone else.",
+   "src": "/home/claude/w/vid/b_leads.mp4",
+   "start": 2.9,
+   "end": 5.5,
+   "tag": "Before"
+  },
+  {
+   "say": "Same enquiry, automated.",
+   "src": "/home/claude/w/vid/a_leads.mp4",
+   "start": 0,
+   "end": 2.6,
+   "tag": "After",
+   "flash": true,
+   "accent": [
+    "automated"
+   ]
+  },
+  {
+   "say": "Scored by AI, saved to your CRM,",
+   "src": "/home/claude/w/vid/a_leads.mp4",
+   "start": 2.6,
+   "end": 6.2,
+   "tag": "After",
+   "accent": [
+    "ai",
+    "crm"
+   ]
+  },
+  {
+   "say": "and answered on WhatsApp in seconds.",
+   "src": "/home/claude/w/vid/a_leads.mp4",
+   "start": 6.2,
+   "end": 9.7,
+   "tag": "After",
+   "accent": [
+    "whatsapp",
+    "seconds"
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment WEBSITE and we'll set it up.",
+  "title": "Lead follow-up automations for your business",
+  "sub": "Comment WEBSITE",
+  "foot": "ayinhet.com  \u00b7  built by Ayinhet"
+ },
+ "voice": "am_michael",
+ "speed": 1.1
+}

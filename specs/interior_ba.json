@@ -1,0 +1,70 @@
+{
+ "style": "warm",
+ "bpm": 112,
+ "beats": [
+  {
+   "say": "Most interior design websites still look like this.",
+   "src": "/home/claude/w/vid/b_interior.mp4",
+   "start": 0,
+   "end": 2.6,
+   "tag": "Before",
+   "head": "Interior design websites",
+   "accent": [
+    "this"
+   ]
+  },
+  {
+   "say": "Blurry photos. Call us for a price.",
+   "src": "/home/claude/w/vid/b_interior.mp4",
+   "start": 2.6,
+   "end": 5.2,
+   "tag": "Before",
+   "accent": [
+    "price"
+   ]
+  },
+  {
+   "say": "Here's the upgrade.",
+   "src": "/home/claude/w/vid/a_interior.mp4",
+   "start": 0,
+   "end": 0.8,
+   "tag": "After",
+   "flash": true
+  },
+  {
+   "say": "Clients restyle the room in 3D,",
+   "src": "/home/claude/w/vid/a_interior.mp4",
+   "start": 0.8,
+   "end": 2.9,
+   "tag": "After",
+   "accent": [
+    "3d"
+   ]
+  },
+  {
+   "say": "and the price updates live.",
+   "src": "/home/claude/w/vid/a_interior.mp4",
+   "start": 2.9,
+   "end": 5.4,
+   "tag": "After",
+   "accent": [
+    "live"
+   ]
+  },
+  {
+   "say": "Then they walk right in.",
+   "src": "/home/claude/w/vid/a_interior.mp4",
+   "start": 5.4,
+   "end": 8.3,
+   "tag": "After"
+  }
+ ],
+ "end": {
+  "say": "Comment WEBSITE for a quote.",
+  "title": "Interior design websites with a 3D room planner",
+  "sub": "Comment WEBSITE",
+  "foot": "ayinhet.com  \u00b7  built by Ayinhet"
+ },
+ "voice": "am_michael",
+ "speed": 1.1
+}

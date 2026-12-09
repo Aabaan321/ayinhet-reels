@@ -96,7 +96,27 @@ def caption_img(group, active_i, accent):
     return im
 
 
-def head_img(text, accent):
+RED, GREEN = (255, 70, 100), (40, 220, 150)
+
+
+def tag_img(tag):
+    """BEFORE / AFTER pill (red / green) top-left, with a soft dark band behind it."""
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    band = Image.new("RGBA", (W, 520), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(band)
+    for y in range(520):
+        bd.line([(0, y), (W, y)], fill=(0, 0, 0, int(150 * (1 - y / 520) ** 1.4)))
+    im.alpha_composite(band, (0, 120))
+    d = ImageDraw.Draw(im)
+    f = F("InterDisplay-ExtraBold.otf", 64)
+    col = GREEN if tag.upper().startswith("AFTER") else RED
+    tw = d.textlength(tag.upper(), font=f)
+    d.rounded_rectangle([SAFE_L - 6, 236, SAFE_L + tw + 54, 236 + 96], 48, fill=col + (255,))
+    d.text((SAFE_L + 24, 246), tag.upper(), font=f, fill=(255, 255, 255, 255) if col == RED else (6, 30, 20, 255))
+    return im
+
+
+def head_img(text, accent, y0=None):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     words, lines, cur = text.split(), [], ""
@@ -107,7 +127,7 @@ def head_img(text, accent):
         else:
             lines.append(cur); cur = w
     lines.append(cur)
-    y = SAFE_T + 20
+    y = SAFE_T + 20 if y0 is None else y0
     for ln in lines:
         x = SAFE_L
         for i, w in enumerate(ln.split()):
@@ -287,7 +307,9 @@ def main(spec, out):
             for j, (wd, w0, w1) in enumerate(grp):
                 cap_events.append((b["_t0"] + w0, b["_t0"] + (w1 if j < len(grp) - 1 else max(w1, g1 + 0.05)), grp, j, acc))
     cap_cache = {}
-    heads = [(b["_t0"], b["_t0"] + b["_dur"], head_img(b["head"], set(a.lower() for a in b.get("accent", [])))) for b in beats if b.get("head")]
+    heads = [(b["_t0"], b["_t0"] + b["_dur"], tag_img(b["tag"])) for b in beats if b.get("tag")]
+    heads += [(b["_t0"], b["_t0"] + b["_dur"], head_img(b["head"], set(a.lower() for a in b.get("accent", [])), 360 if b.get("tag") else None)) for b in beats if b.get("head")]
+    flashes = [b["_t0"] for b in beats if b.get("flash")]
     starts = [b["_t0"] for b in beats] + ([end["_t0"]] if end else [])
     dec = subprocess.Popen(f"ffmpeg -loglevel error -i {base} -f rawvideo -pix_fmt rgb24 -", shell=True, stdout=subprocess.PIPE)
     vid = os.path.join(tmp, "v.mp4")
@@ -306,6 +328,8 @@ def main(spec, out):
             # punch-in: quick 4% pop at the cut, then a slow push
             k = tt - seg_start
             z = 1.0 + 0.04 * max(0.0, 1 - k / 0.18) + 0.012 * k
+            if seg_start in flashes:
+                z += 0.16 * max(0.0, 1 - k / 0.3) ** 2
             if z > 1.001:
                 cw, ch = int(W / z), int(H / z)
                 fr = fr.crop(((W - cw) // 2, (H - ch) // 2, (W - cw) // 2 + cw, (H - ch) // 2 + ch)).resize((W, H), Image.BILINEAR)
@@ -324,6 +348,13 @@ def main(spec, out):
                     break
         if in_end:
             fr.alpha_composite(end_anim(end, tt - end["_t0"]))
+        for fl in flashes:
+            dk = tt - fl
+            if -0.07 <= dk < 0.22:
+                a = 1.0 if dk < 0.035 else max(0.0, 1 - (dk - 0.035) / 0.185)
+                if dk < 0:
+                    a = 0.55 + (dk + 0.07) / 0.07 * 0.45
+                fr.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(255 * a))))
         enc.stdin.write(fr.convert("RGB").tobytes())
         n += 1
     enc.stdin.close(); enc.wait(); dec.wait()
@@ -332,11 +363,33 @@ def main(spec, out):
     mpath = os.path.join(tmp, "music.wav")
     import soundfile as _sf
     _sf.write(mpath, music.build(total + 0.2, spec.get("bpm", 118), [s for s in starts[1:]], spec.get("style", "warm")), music.SR)
+    sfx = np.zeros(int((total + 0.3) * music.SR), np.float32)
+    rng = np.random.default_rng(7)
+    for fl in flashes:
+        n = int(0.45 * music.SR); i0 = max(0, int((fl - 0.4) * music.SR))
+        tt_ = np.linspace(0, 1, n)
+        noise = rng.standard_normal(n).astype(np.float32)
+        # rising band-passed noise (whoosh) into the cut, then a low boom
+        from scipy.signal import butter, sosfilt
+        w = np.zeros(n, np.float32)
+        for j in range(6):
+            a, b = int(j * n / 6), int((j + 1) * n / 6)
+            fc = 300 + 5000 * (j / 5) ** 2
+            seg = sosfilt(butter(2, [fc * 0.6 / (music.SR / 2), min(0.95, fc * 1.6 / (music.SR / 2))], "band", output="sos"), noise)
+            w[a:b] = seg[a:b]
+        w *= (tt_ ** 2.2) * 0.9
+        sfx[i0:i0 + n] += w[: len(sfx) - i0]
+        k0 = int(fl * music.SR); m = int(0.5 * music.SR); tb = np.arange(m) / music.SR
+        boom = np.sin(2 * np.pi * (55 + 90 * np.exp(-tb * 30)) * tb) * np.exp(-tb * 7) * 0.9
+        crack = rng.standard_normal(m) * np.exp(-tb * 60) * 0.5
+        sfx[k0:k0 + m] += (boom + crack)[: len(sfx) - k0].astype(np.float32)
+    spath = os.path.join(tmp, "sfx.wav")
+    _sf.write(spath, np.clip(sfx, -1, 1), music.SR)
     audio = os.path.join(tmp, "mix.m4a")
     fc = ("[1:a]aresample=44100,volume=1.9,highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,asplit=2[v][vsc];"
           "[0:a]volume=0.55[m];[m][vsc]sidechaincompress=threshold=0.02:ratio=8:attack=10:release=250[md];"
-          "[md][v]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.2:LRA=9,aresample=44100[out]")
-    subprocess.run(f"ffmpeg -loglevel error -y -i {mpath} -i {os.path.join(tmp, 'vo.wav')} -filter_complex \"{fc}\" -map \"[out]\" -t {total:.3f} -c:a aac -b:a 256k -ar 48000 {audio}",
+          "[2:a]volume=0.8[sx];[md][v][sx]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14:TP=-1.2:LRA=9,aresample=44100[out]")
+    subprocess.run(f"ffmpeg -loglevel error -y -i {mpath} -i {os.path.join(tmp, 'vo.wav')} -i {spath} -filter_complex \"{fc}\" -map \"[out]\" -t {total:.3f} -c:a aac -b:a 256k -ar 48000 {audio}",
                    shell=True, check=True)
     subprocess.run(f"ffmpeg -loglevel error -y -i {vid} -i {audio} -c:v copy -c:a copy -shortest -movflags +faststart '{out}'", shell=True, check=True)
     print(f"done {out} {total:.1f}s")

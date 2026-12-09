@@ -1,0 +1,60 @@
+{
+ "style": "warm",
+ "bpm": 104,
+ "beats": [
+  {
+   "say": "Still selling with item codes and WhatsApp screenshots?",
+   "src": "/home/claude/w/vid/b_fashion.mp4",
+   "start": 0,
+   "end": 2.9,
+   "tag": "Before",
+   "head": "Boutique websites",
+   "accent": [
+    "screenshots"
+   ]
+  },
+  {
+   "say": "Customers want to see the piece.",
+   "src": "/home/claude/w/vid/b_fashion.mp4",
+   "start": 2.9,
+   "end": 5.3,
+   "tag": "Before"
+  },
+  {
+   "say": "Here's the upgrade.",
+   "src": "/home/claude/w/vid/a_fashion.mp4",
+   "start": 0.75,
+   "end": 1.6,
+   "tag": "After",
+   "flash": true
+  },
+  {
+   "say": "They turn the rail in 3D,",
+   "src": "/home/claude/w/vid/a_fashion.mp4",
+   "start": 1.6,
+   "end": 3.9,
+   "tag": "After",
+   "accent": [
+    "3d"
+   ]
+  },
+  {
+   "say": "and open any piece up close.",
+   "src": "/home/claude/w/vid/a_fashion.mp4",
+   "start": 3.9,
+   "end": 8.1,
+   "tag": "After",
+   "accent": [
+    "close"
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment WEBSITE for a quote.",
+  "title": "Fashion and abaya boutique websites in 3D",
+  "sub": "Comment WEBSITE",
+  "foot": "ayinhet.com  \u00b7  built by Ayinhet"
+ },
+ "voice": "am_michael",
+ "speed": 1.1
+}

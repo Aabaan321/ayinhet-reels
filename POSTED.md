@@ -8,6 +8,9 @@ Note: ai-receptionist demo is retired on the site (enabled:false), don't use it.
 Demos not yet used: real-estate scroll, sky-residences, car-configurator (WebGL, slow to capture), soda (slow), residence-tour
 Pricing on ayinhet.com: one-page landing $99 (AED 349 / ₹9,999); Basic $499 (AED 999 / ₹24,999); Advanced/Premium higher. Both $99 and $499 claims are accurate if labelled correctly.
 
+## Aabaan's instruction 2026-12-09: build your own demos too
+Reels don't have to use only the ayinhet.com demos. Build our own concept sites/UIs (self-contained HTML in demos/, captured with tools/cap2.mjs) for any niche in our line, and make them better and more dramatic than real life (bolder design, exaggerated motion, cinematic moments). Mix them with the real demos. Exaggerate the visuals, not the claims: captions say "a concept we designed", and still no invented clients, results, reviews, numbers or prices.
+
 ## Style test week (Aabaan's instruction, 2026-12-09)
 Every day until the weekend uses a COMPLETELY different style. Then double down on what wins.
 - 12-09 Wed: site-demo screen reels + 2 animated 2D stories (done above)

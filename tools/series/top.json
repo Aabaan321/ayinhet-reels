@@ -1,0 +1,10 @@
+{"voice":"am_michael","speed":1.12,"style":"bright","bpm":126,
+ "beats":[
+  {"say":"Five things that make customers leave your website.","accent":["leave"]},
+  {"say":"Five. Price? DM us.","accent":["DM"]},
+  {"say":"Four. The menu is a PDF.","accent":["PDF"]},
+  {"say":"Three. A pop-up before the page even loads.","accent":["pop-up"]},
+  {"say":"Two. Photos from twenty fourteen.","accent":["twenty"]},
+  {"say":"And one. No way to book or order.","accent":["book"]}
+ ],
+ "end":{"say":"Which one annoys you most? Comment the number.","title":"Which one annoys you most?","typed":"3","foot":"ayinhet.com  ·  built by Ayinhet"}}

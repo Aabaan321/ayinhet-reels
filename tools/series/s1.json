@@ -6,6 +6,8 @@
   {"say":"Kettle seventy one.","accent":["seventy"]},
   {"say":"Saffron, cardamom, and midnight blue.","accent":["saffron"]},
   {"say":"And a logo you can spot from the road.","accent":["logo"]},
-  {"say":"Tomorrow, the homepage. And you pick the style.","accent":["you"]}
+  {"say":"Tomorrow, the homepage. You choose between two.","accent":["two"]},
+  {"say":"A. Dark and gold.","accent":["gold"]},
+  {"say":"Or B. Warm and bright.","accent":["bright"]}
  ],
- "end":{"say":"Follow, so you don't miss part two.","title":"Part 2 drops tomorrow","mode":"follow","chip":"Day 2 · the homepage","foot":"concept brand · built live by Ayinhet"}}
+ "end":{"say":"Comment A or B. We build the winner tomorrow.","title":"Comment A or B. We build the winner.","typed":"A or B","foot":"Part 2 tomorrow · Kettle 71 is a concept brand"}}

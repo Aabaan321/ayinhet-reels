@@ -35,4 +35,4 @@ Leads 12-09: none. Inbox only has story-mention reshares from raza.in31 (friend/
 
 
 ## 2026-12-09 evening change (Aabaan): 3 lead reels + 2 reach reels every day
-12-10 final: 05:30Z interior_ba, 09:00Z watch_ba, 11:30Z resto_ba (lead) | 14:00Z kettle_day1 (series Part 1/5), 17:30Z kettle_vote (A or B poll) (reach). fashion_ba.mp4 and leads_ba.mp4 are made and UNPOSTED: use them as lead reels on a later day (captions in the Zernio history / rewrite). Series plan: SERIES.md.
+12-10 final: 05:30Z interior_ba, 09:00Z watch_ba, 11:30Z resto_ba (lead) | 14:00Z kettle_day1 (series Part 1/5, ends with the A/B vote), 17:30Z top5_leave ("5 things that make customers leave", comment the number) (reach). Aabaan disliked the separate vote reel; it was dropped. fashion_ba.mp4 and leads_ba.mp4 are made and UNPOSTED: use them as lead reels on a later day (captions in the Zernio history / rewrite). Series plan: SERIES.md.

@@ -79,9 +79,10 @@ function S1(t){bg(t);let i=0;while(i<D.length-1&&t>=starts[i+1])i++;const p=lp(t
   x.globalAlpha=e;rr(X,Y,220,320,30,c,'rgba(255,255,255,.4)',3);txt(n,X+110,Y+380,40,WH,'IB','center');txt(c,X+110,Y+430,28,DIM,'I','center');x.globalAlpha=1})}
  if(i===5){const e=eo(p*2);x.fillStyle=MB;x.beginPath();x.arc(540,800,260*eo(p*5),0,7);x.fill();x.strokeStyle=SA;x.lineWidth=6;x.beginPath();x.arc(540,800,240*eo(p*3),0,7*eo(p*2));x.stroke();
   kettle(540,790,1.6,cl(p*1.8),SA);txt('71',540,850,80,SA,'IB','center',cl(p*3-1.6));txt('KETTLE 71',540,1140,54,WH,'IB','center',cl(p*3-1.5))}
- if(i===6){const e=eo(p*2);x.save();x.filter='blur('+(22-10*p)+'px)';phoneAt(540,800,0.9,homeA,t);x.restore();x.filter='none';
-  rr(300,700,480,180,40,'rgba(11,7,22,.85)',LI,4);txt('DAY 2',540,790,90,WH,'IB','center');txt('the homepage',540,850,40,PE,'IB','center');
-  badge(150+Math.sin(t*5)*6,800,'A',GO,e,.85);badge(930-Math.sin(t*5)*6,800,'B',TC,e,.85);txt('YOU PICK',540,1460,56,WH,'IB','center',e)}
+ if(i===6){const e=eo(p*2.5);const off=(1-e)*500;txt('DAY 2 · THE HOMEPAGE',540,470,46,PE,'IB','center',e);
+  phoneAt(285-off,850,0.72,homeA,t);phoneAt(795+off,850,0.72,homeB,t);badge(285,560,'A',GO,e,1);badge(795,560,'B',TC,e,1);txt('TWO OPTIONS',540,1450,56,WH,'IB','center',e)}
+ if(i===7){const e=eo(p*2);phoneAt(540,820,0.72+0.32*e,homeA,t);badge(150,520,'A',GO,1,1+0.06*Math.sin(t*8));txt('A · DARK & GOLD',540,1450,58,GO,'IB','center',e)}
+ if(i===8){const e=eo(p*2);phoneAt(540,820,0.72+0.32*e,homeB,t);badge(930,520,'B',TC,1,1+0.06*Math.sin(t*8));txt('B · WARM & BRIGHT',540,1450,58,TC,'IB','center',e)}
 }
 function AB(t){bg(t);let i=0;while(i<D.length-1&&t>=starts[i+1])i++;const p=lp(t,i);cam(t,i,p);
  txt('KETTLE 71 · HOMEPAGE',540,330,46,PE,'IB','center');
@@ -93,5 +94,26 @@ function AB(t){bg(t);let i=0;while(i<D.length-1&&t>=starts[i+1])i++;const p=lp(t
  if(i===1){const e=eo(p*2);phoneAt(540,800,0.66+0.38*e,homeA,t);badge(150,500,'A',GO,e,1);txt('LATE-NIGHT GOLD',540,1460,56,GO,'IB','center',e)}
  if(i===2){const e=eo(p*2);phoneAt(540,800,0.66+0.38*e,homeB,t);badge(930,500,'B',TC,e,1);txt('MORNING WARMTH',540,1460,56,TC,'IB','center',e)}
 }
-window.render=(t)=>{(R==='s1'?S1:AB)(t);};
+
+function rank(n,e){x.save();x.translate(540,380);const sc=0.6+0.4*e;x.scale(sc,sc);x.shadowColor=VI;x.shadowBlur=50;txt('#'+n,0,60,200,WH,'IB','center',e);x.restore();x.shadowBlur=0}
+function leaver(t,p){for(let k=0;k<3;k++){const q=cl(p*1.4-k*.18);if(q<=0)continue;const X=760+q*420;person(X,1060,0.9,RED,1-q*.6)}}
+function scr(fn){phone(540,790,0.82,(X,Y,W,H)=>{x.fillStyle='#fff';x.fillRect(X,Y,W,H);fn(X,Y,W,H)})}
+function TOP(t){bg(t);let i=0;while(i<D.length-1&&t>=starts[i+1])i++;const p=lp(t,i);cam(t,i,p);const e=eo(p*3);
+ if(i===0){[5,4,3,2,1].forEach((n,k)=>{const q=eo(cl(p*2.5-k*.25));txt(String(n),180+k*180,640-(1-q)*300,220,k===4?PE:WH,'IB','center',q)});
+  txt('THINGS THAT MAKE',540,840,72,WH,'IB','center',e);txt('CUSTOMERS LEAVE',540,930,72,RED,'IB','center',e);leaver(t,p);txt('YOUR WEBSITE',540,1450,50,PE,'IB','center',e);return}
+ const n=6-i;rank(n,e);
+ if(i===1){scr((X,Y,W,H)=>{x.fillStyle='#e9e4dc';x.fillRect(X+20,Y+60,W-40,300);txt('Silk abaya',X+30,Y+410,34,'#222','IB');txt('Price: DM us',X+30,Y+460,34,RED,'IB');
+   rr(X+30,Y+500,W-60,70,35,'#222',null);txt('Message us for price',X+70,Y+545,26,'#fff','I')});txt('"PRICE? DM US."',540,1450,58,WH,'IB','center',e)}
+ if(i===2){scr((X,Y,W,H)=>{txt('menu_final_v3.pdf',X+30,Y+120,30,'#222','IB');txt('18.4 MB',X+30,Y+165,26,'#888','I');rr(X+30,Y+200,W-60,26,13,'#eee',null);rr(X+30,Y+200,(W-60)*(0.05+0.07*p),26,13,'#e0663a',null);
+   x.strokeStyle='#bbb';x.lineWidth=8;x.beginPath();x.arc(X+W/2,Y+420,60,t*5,t*5+4.5);x.stroke();txt('Downloading…',X+W/2,Y+540,30,'#888','I','center')});txt('THE MENU IS A PDF',540,1450,58,WH,'IB','center',e)}
+ if(i===3){scr((X,Y,W,H)=>{for(let k=0;k<6;k++)rr(X+30,Y+80+k*95,W-60-(k%2)*80,50,12,'#eee',null);
+   if(p>0.25){const q=eo((p-.25)*4);const sh=Math.sin(t*60)*6*(1-cl((p-.25)*3));x.fillStyle='rgba(0,0,0,'+(0.55*q)+')';x.fillRect(X,Y,W,H);rr(X+40+sh,Y+200+(1-q)*400,W-80,380,24,'#fff',null);
+   txt('WAIT!',X+W/2+sh,Y+300+(1-q)*400,64,'#e0663a','IB','center');txt('Subscribe for 10% off',X+W/2+sh,Y+360+(1-q)*400,28,'#222','I','center');rr(X+80+sh,Y+420+(1-q)*400,W-160,70,35,'#e0663a',null);txt('Sign me up',X+W/2+sh,Y+465+(1-q)*400,28,'#fff','IB','center');txt('x',X+W-70+sh,Y+235+(1-q)*400,22,'#bbb','I')}});
+   txt('POP-UP BEFORE THE PAGE',540,1450,54,WH,'IB','center',e)}
+ if(i===4){scr((X,Y,W,H)=>{const px=14;for(let yy=0;yy<360;yy+=px)for(let xx=0;xx<W-40;xx+=px){const v=((xx*7+yy*13)%40);x.fillStyle=`rgb(${120+v},${110+v},${95+v})`;x.fillRect(X+20+xx,Y+60+yy,px,px)}
+   txt("'14  06  22",X+W-200,Y+400,30,'#ffb000','IB');txt('Our shop',X+30,Y+480,36,'#222','IB');txt('Welcome to our new website!!',X+30,Y+525,24,'#0000cc','I')});txt('PHOTOS FROM 2014',540,1450,58,WH,'IB','center',e)}
+ if(i===5){scr((X,Y,W,H)=>{txt('Book a table',X+30,Y+120,40,'#222','IB');txt('For reservations please call',X+30,Y+175,26,'#666','I');rr(X+30,Y+220,W-60,80,40,p>0.35?'#999':'#2a7',null);txt(p>0.35?'Calling…':'Call us',X+W/2,Y+272,30,'#fff','IB','center');
+   if(p>0.5){txt('No answer',X+W/2,Y+400,48,RED,'IB','center',eo((p-.5)*4))}});txt('NO WAY TO BOOK OR ORDER',540,1450,52,WH,'IB','center',e)}
+ leaver(t,p)}
+window.render=(t)=>{(R==='s1'?S1:R==='top'?TOP:AB)(t);};
 </script></body></html>

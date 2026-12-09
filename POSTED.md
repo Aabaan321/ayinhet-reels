@@ -28,5 +28,5 @@ Pulled 2026-12-09 03:40Z via Zernio /analytics. Followers: 17. % non-followers i
 | 12-08 19:37 | Perfume (posted by Aabaan, "Comment PERFUME") | site demo | 31 | 14 | n/a | 8.5s / 23s (37%) | 80.0 | 6 | 0 | 0 | 0 | n/a |
 12-09 reels (perfume_v3, hotel_v3, web_reel, clinic_v3, resto_reel) were still pending at pull time; first numbers in the 12-10 run.
 Read so far (tiny sample): evening UTC posts (17:00-18:30Z) got the most reach; coffee_v2 (14s) had the most reach + shares of the 12-08 posts but the highest skip rate (82.6%) -> first second needs a stronger hook. Real-estate 3D held attention best (39%, lowest skip).
-Leads 12-09: none. Inbox only has story-mention reshares from raza.in31 (friend/follower) and Aabaan's own reference DMs. 1 comment on the real-estate reel (12-08), content not readable via API.
+Leads 12-09: none. Inbox only has story-mention reshares from raza.in31 (friend/follower) and Aabaan's own reference DMs. Only comment: "Cool" from raza.in31 on the real-estate reel (not a lead).
 

@@ -1,0 +1,11 @@
+{"voice":"am_michael","speed":1.1,"style":"dark","bpm":112,
+ "beats":[
+  {"say":"We're building a brand from zero. In five days.","accent":["zero"]},
+  {"say":"A karak café in Dubai. No name. No logo. No website.","accent":["karak"]},
+  {"say":"Day one. The name.","accent":["name"]},
+  {"say":"Kettle seventy one.","accent":["seventy"]},
+  {"say":"Saffron, cardamom, and midnight blue.","accent":["saffron"]},
+  {"say":"And a logo you can spot from the road.","accent":["logo"]},
+  {"say":"Tomorrow, the homepage. And you pick the style.","accent":["you"]}
+ ],
+ "end":{"say":"Follow, so you don't miss part two.","title":"Part 2 drops tomorrow","mode":"follow","chip":"Day 2 · the homepage","foot":"concept brand · built live by Ayinhet"}}

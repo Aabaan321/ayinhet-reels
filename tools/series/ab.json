@@ -1,0 +1,8 @@
+{"voice":"am_michael","speed":1.1,"style":"bright","bpm":124,
+ "beats":[
+  {"say":"Two homepages. Same café. Only one gets built.","accent":["one"]},
+  {"say":"A. Dark, gold, late night karak.","accent":["gold"]},
+  {"say":"B. Warm, bright, morning chai.","accent":["bright"]},
+  {"say":"You decide. The winner goes live in part two.","accent":["decide"]}
+ ],
+ "end":{"say":"Comment A or B.","title":"A or B? You pick.","typed":"A or B","foot":"Kettle 71 · concept brand · built live by Ayinhet"}}

@@ -197,19 +197,48 @@ def end_anim(e, k):
                 d.text((x, y + dy), w + " ", font=f, fill=WHITE + (int(255 * a),), stroke_width=6, stroke_fill=(0, 0, 0, int(160 * a)))
             x += d.textlength(w + " ", font=f); wi += 1
         y += 108
-    # 2) comment box slides up, WEBSITE types in, send button pulses
+    # 2a) follow mode: profile chip + Follow button that gets tapped
+    if e.get("mode") == "follow":
+        a = ease_back(max(0.0, min(1.0, (k - 0.35) / 0.35)))
+        by = int(1000 + (1 - a) * 220)
+        if a > 0:
+            al = int(255 * min(1, a))
+            d.rounded_rectangle([SAFE_L, by, SAFE_R + 60, by + 150], 40, fill=(18, 10, 34, int(235 * min(1, a))), outline=LILAC + (al,), width=3)
+            d.ellipse([SAFE_L + 30, by + 30, SAFE_L + 120, by + 120], fill=VIOLET + (al,))
+            d.text((SAFE_L + 52, by + 44), "A", font=F("InterDisplay-ExtraBold.otf", 56), fill=WHITE + (al,))
+            d.text((SAFE_L + 145, by + 38), "ayinhet", font=F("InterDisplay-ExtraBold.otf", 46), fill=WHITE + (al,))
+            d.text((SAFE_L + 145, by + 92), e.get("chip", "Part 2 tomorrow"), font=F_FOOT, fill=PEACH + (al,))
+            tapped = k > 1.05
+            press = 0.92 if 0.95 < k < 1.05 else 1.0
+            bw, bh = int(250 * press), int(84 * press)
+            bx1 = SAFE_R + 30 - bw; by1 = by + 75 - bh // 2
+            d.rounded_rectangle([bx1, by1, bx1 + bw, by1 + bh], 20,
+                                fill=((60, 44, 90) if tapped else VIOLET) + (al,))
+            lab = "Following" if tapped else "Follow"
+            fnt = F("InterDisplay-ExtraBold.otf", 40)
+            d.text((bx1 + (bw - d.textlength(lab, font=fnt)) / 2, by1 + 18), lab, font=fnt, fill=WHITE + (al,))
+            if 0.9 < k < 1.5:  # tap ripple
+                rr_ = int((k - 0.9) * 260); ra = int(200 * (1 - (k - 0.9) / 0.6))
+                cx, cy = bx1 + bw // 2, by1 + bh // 2
+                d.ellipse([cx - rr_, cy - rr_, cx + rr_, cy + rr_], outline=LILAC + (max(0, ra),), width=6)
+        fa = max(0.0, min(1.0, (k - 0.9) / 0.3))
+        if fa > 0:
+            d.text((SAFE_L, 1220), e.get("foot", "ayinhet.com"), font=F_FOOT, fill=PEACH + (int(255 * fa),))
+        return im
+    # 2) comment box slides up, the keyword types in, send button pulses
+    KW = e.get("typed", "WEBSITE")
     a = ease_back(max(0.0, min(1.0, (k - 0.35) / 0.35)))
     by = int(1010 + (1 - a) * 220)
     if a > 0:
         d.rounded_rectangle([SAFE_L, by, SAFE_R + 60, by + 130], 65, fill=(18, 10, 34, int(235 * min(1, a))), outline=LILAC + (255,), width=4)
         d.text((SAFE_L + 44, by + 34), "Add a comment…" if k < 0.75 else "", font=F_SUB, fill=(200, 190, 225, 200))
-        typed = "WEBSITE"[: max(0, int((k - 0.75) / 0.07))]
+        typed = KW[: max(0, int((k - 0.75) / 0.07))]
         if typed:
             d.text((SAFE_L + 44, by + 30), typed, font=F("InterDisplay-ExtraBold.otf", 64), fill=WHITE + (255,))
         if int(k * 3) % 2 == 0 and k > 0.7:
             tw = d.textlength(typed, font=F("InterDisplay-ExtraBold.otf", 64)) if typed else 0
             d.rectangle([SAFE_L + 50 + tw, by + 38, SAFE_L + 56 + tw, by + 98], fill=LILAC + (255,))
-        pulse = 1 + 0.08 * math.sin(k * 9) if typed == "WEBSITE" else 1
+        pulse = 1 + 0.08 * math.sin(k * 9) if typed == KW else 1
         r = int(46 * pulse); cx, cy = SAFE_R + 4, by + 65
         d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=VIOLET + (255,))
         d.polygon([(cx - 16, cy - 20), (cx + 22, cy), (cx - 16, cy + 20), (cx - 8, cy)], fill=WHITE + (255,))

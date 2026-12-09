@@ -33,3 +33,6 @@ Pulled 2026-12-09 03:40Z via Zernio /analytics. Followers: 17. % non-followers i
 Read so far (tiny sample): evening UTC posts (17:00-18:30Z) got the most reach; coffee_v2 (14s) had the most reach + shares of the 12-08 posts but the highest skip rate (82.6%) -> first second needs a stronger hook. Real-estate 3D held attention best (39%, lowest skip).
 Leads 12-09: none. Inbox only has story-mention reshares from raza.in31 (friend/follower) and Aabaan's own reference DMs. Only comment: "Cool" from raza.in31 on the real-estate reel (not a lead).
 
+
+## 2026-12-09 evening change (Aabaan): 3 lead reels + 2 reach reels every day
+12-10 final: 05:30Z interior_ba, 09:00Z watch_ba, 11:30Z resto_ba (lead) | 14:00Z kettle_day1 (series Part 1/5), 17:30Z kettle_vote (A or B poll) (reach). fashion_ba.mp4 and leads_ba.mp4 are made and UNPOSTED: use them as lead reels on a later day (captions in the Zernio history / rewrite). Series plan: SERIES.md.

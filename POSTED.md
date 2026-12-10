@@ -29,6 +29,16 @@ Pulled 2026-12-09 03:40Z via Zernio /analytics. Followers: 17. % non-followers i
 | 12-08 15:57 | Real estate 3D (Aabaan's video) | site demo, founder-made | 49 | 22 | n/a | 11.6s / 30s (39%) | 64.3 | 8 | 0 | 0 | 1 | n/a |
 | 12-08 18:27 | coffee_v2 | site demo + VO | 125 | 82 | n/a | 4.7s / 14s (34%) | 82.6 | 8 | 3 | 0 | 0 | n/a |
 | 12-08 19:37 | Perfume (posted by Aabaan, "Comment PERFUME") | site demo | 31 | 14 | n/a | 8.5s / 23s (37%) | 80.0 | 6 | 0 | 0 | 0 | n/a |
+| 12-09 05:32 | perfume_v3 (LEAD) | site demo + VO | 92 | 61 | n/a | 5.1s / 11s (46%) | 68.2 | 7 | 1 | 0 | 0 | n/a |
+| 12-09 09:03 | hotel_v3 (LEAD) | site demo + VO | 92 | 74 | n/a | 3.2s / 11s (29%) | 85.5 | 5 | 1 | 0 | 0 | n/a |
+| 12-09 11:31 | web_reel, cafe vs no website (LEAD) | animated 2D story | 153 | 119 | n/a | 3.7s / 15s (25%) | 79.5 | 6 | 0 | 0 | 0 | n/a |
+| 12-09 14:05 | clinic_v3 (LEAD) | site demo + VO | 41 | 22 | n/a | 6.2s / 8s (77%, API length 8s) | 87.5 | 4 | 1 | 0 | 0 | n/a |
+| 12-09 17:33 | resto_reel, waiter story (LEAD) | animated 2D story | 151 | 122 | n/a | 4.6s / 16s (29%) | 69.1 | 5 | 0 | 0 | 0 | n/a |
+
+Pulled 2026-12-10 03:42Z. Followers 17 (no change; API follows field is null per post). Account total views to date: 1,803 (of 2.5M target); total reach 1,201.
+Read 12-09: the two animated 2D stories (web_reel 119 reach, resto_reel 122) beat the three demo-screen reels (61 / 74 / 22). Watch % is low everywhere (25-46%), skip 68-88%. Clinic at 14:05Z collapsed (22 reach, 87.5% skip). 12-10 (before/after day) all still pending at pull time.
+Leads 12-10: none. No new comments on any reel, no new DMs since 12-08.
+
 12-09 reels (perfume_v3, hotel_v3, web_reel, clinic_v3, resto_reel) were still pending at pull time; first numbers in the 12-10 run.
 Read so far (tiny sample): evening UTC posts (17:00-18:30Z) got the most reach; coffee_v2 (14s) had the most reach + shares of the 12-08 posts but the highest skip rate (82.6%) -> first second needs a stronger hook. Real-estate 3D held attention best (39%, lowest skip).
 Leads 12-09: none. Inbox only has story-mention reshares from raza.in31 (friend/follower) and Aabaan's own reference DMs. Only comment: "Cool" from raza.in31 on the real-estate reel (not a lead).
@@ -36,3 +46,15 @@ Leads 12-09: none. Inbox only has story-mention reshares from raza.in31 (friend/
 
 ## 2026-12-09 evening change (Aabaan): 3 lead reels + 2 reach reels every day
 12-10 final: 05:30Z interior_ba, 09:00Z watch_ba, 11:30Z resto_ba (lead) | 14:00Z kettle_day1 (series Part 1/5, ends with the A/B vote), 17:30Z top5_leave ("5 things that make customers leave", comment the number) (reach). Aabaan disliked the separate vote reel; it was dropped. fashion_ba.mp4 and leads_ba.mp4 are made and UNPOSTED: use them as lead reels on a later day (captions in the Zernio history / rewrite). Series plan: SERIES.md.
+
+
+## 2026-12-11 (Fri, KINETIC TYPOGRAPHY day) scheduled 12-10 by the daily run, files pinned to commit f31e64d
+Big slammed-in words for the first 2-3s (tools/kin/scenes.js + rend.cjs, compose2 on top), then demo footage or kinetic visuals.
+- 05:30Z LEAD realestate_kin: "STOP selling off-plan with a PDF" -> sky-residences fly-through (first use of that demo). Zernio 6b1a25bdb22b1bc095ffbfb1
+- 09:00Z LEAD booking_kin: "Your receptionist goes home at nine. Your customers don't." -> clinic-booking flow (same demo as clinic_v3 on 12-09 = direct hook-style A/B). Zernio 6b1a25d0f080459bf939c276
+- 11:30Z LEAD landing99_kin: all-kinetic "$99 one-page website" (from $99 / AED 349 / ₹9,999, form + WhatsApp, own domain, about 3-5 days, all as on pricing.ts). Zernio 6b1a25d2b22b1bc095ffbff4
+- 14:00Z REACH kettle_day2_A_went (Kettle 71 Part 2/5, "we went with A"; ends with Part 3 menu choice A build-your-own-cup / B pick-from-the-shelf). Zernio 6b1a25d3b22b1bc095ffbffe. SEE SERIES.md: swap to the voted variant on the 12-11 run if Part 1 got votes.
+- 17:30Z REACH texts_same: "messages every small business gets" (Price? / Open now? / Where? / Deliver? / Menu?), comment SAME. New format (relatable). Zernio 6b1a25d61fbc291889ba8a3f
+Footage used 12-11: sky-residences scroll 0->4805 (hero, opened-up plan, glass to the sea, main bedroom, living room 360 controls), clinic-booking full flow (whitening, Dr Sara, Mon 17:00, confirm).
+Still unposted: fashion_ba.mp4, leads_ba.mp4 (made 12-09), kettle_day2_A_voted.mp4 / kettle_day2_B_voted.mp4 (swap variants).
+Environment notes for future runs: container starts empty. Kokoro model: curl from github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ into /home/claude/tts + pip install kokoro-onnx; website repo is at /home/claude/ayinhet (pnpm install, then tools/serve.sh); cap2.mjs needs /home/claude/rec/node_modules/playwright-core -> symlink to /opt/npm-tools/node_modules/playwright-core. ayinhet.com itself is blocked from the container. tools/sheet.py makes contact sheets + black-frame check.

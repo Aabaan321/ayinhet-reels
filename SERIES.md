@@ -10,3 +10,10 @@ Kettle 71 is OUR concept brand; always say "concept brand" in captions. Brand: n
 Every part: "Part N/5" visible at the top in the first frame, recap in 1 line, new reveal, cliffhanger for the next part, Follow ending (compose2 end mode "follow", chip "Day N+1 · <topic>").
 
 Every part ends with a clear 2-option choice for the next part (A or B), and the next part builds the option the comments picked and says the result.
+
+
+## Status after the 12-10 run
+- Part 1 (kettle_day1) posts 12-10 14:00Z. The daily run is at ~03:40Z and makes the NEXT day's reels, so Part 2 had to be built before Part 1 even went live. Fix: Part 2 was rendered in 3 variants (ready/kettle_day2_A_went.mp4 = "We went with A", kettle_day2_A_voted.mp4 = "You picked A", kettle_day2_B_voted.mp4 = "You picked B", captions specs/cap_kettle_day2_{wA,vA,vB}.txt). The "went with A" one is scheduled for 12-11 14:00Z (Zernio 6b1a25d3b22b1bc095ffbffe).
+- >>> 12-11 RUN, FIRST THING: count A/B comments on the Part 1 reel (posted 12-10 14:00Z). If A wins -> swap post 6b1a25d3b22b1bc095ffbffe to kettle_day2_A_voted.mp4 + cap vA. If B wins -> kettle_day2_B_voted.mp4 + cap vB. Zero votes or a tie -> leave "went with A". Swap = PUT /posts/<id> with new mediaItems + content, or DELETE and re-POST at 14:00Z (media URL pinned to commit f31e64d). Never claim votes that did not happen.
+- Part 2 ends with the Part 3 choice: A = build your own cup (sugar / saffron / size sliders), B = pick from the shelf (grid of 6 cups). Part 3 (12-12) has the same timing problem: build BOTH A and B menu versions on the 12-11 run (each with "you picked" / "we went with" opener as needed), schedule the default, swap on the 12-12 run after counting Part 2 votes.
+- Homepage visuals live in tools/kin/scenes.js (site(), buildCup(), shelf(), TH themes A/B). Kettle 71 = concept brand, always say so.

@@ -1,0 +1,89 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "dark",
+ "bpm": 116,
+ "beats": [
+  {
+   "say": "Part two. Yesterday Kettle 71 got a name, colours and a logo.",
+   "speak": "Part two. Yesterday, Kettle seventy one got a name, colours, and a logo.",
+   "accent": [
+    "two"
+   ],
+   "src": "work/anim_k2wA.mp4",
+   "start": 0
+  },
+  {
+   "say": "We went with A. Dark and gold.",
+   "accent": [
+    "went"
+   ],
+   "src": "work/anim_k2wA.mp4",
+   "start": 4.601
+  },
+  {
+   "say": "Here's the homepage.",
+   "accent": [
+    "homepage"
+   ],
+   "src": "work/anim_k2wA.mp4",
+   "start": 6.61,
+   "flash": true
+  },
+  {
+   "say": "The karak pours as you scroll.",
+   "accent": [
+    "pours"
+   ],
+   "src": "work/anim_k2wA.mp4",
+   "start": 7.905
+  },
+  {
+   "say": "Three signature cups, one tap to order.",
+   "accent": [
+    "tap"
+   ],
+   "src": "work/anim_k2wA.mp4",
+   "start": 9.756
+  },
+  {
+   "say": "And a map that opens straight to the café.",
+   "accent": [
+    "map"
+   ],
+   "src": "work/anim_k2wA.mp4",
+   "start": 12.332
+  },
+  {
+   "say": "Part three is the menu. You choose how it works.",
+   "accent": [
+    "choose"
+   ],
+   "src": "work/anim_k2wA.mp4",
+   "start": 14.606,
+   "flash": true
+  },
+  {
+   "say": "A. Build your own cup.",
+   "accent": [
+    "build"
+   ],
+   "src": "work/anim_k2wA.mp4",
+   "start": 17.554
+  },
+  {
+   "say": "B. Pick from the shelf.",
+   "accent": [
+    "shelf"
+   ],
+   "src": "work/anim_k2wA.mp4",
+   "start": 18.898
+  }
+ ],
+ "end": {
+  "say": "Comment A or B. We build the winner.",
+  "title": "Comment A or B. We build the winner.",
+  "typed": "A or B",
+  "foot": "Part 3 tomorrow · Kettle 71 is a concept brand"
+ }
+}

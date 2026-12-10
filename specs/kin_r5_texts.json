@@ -1,0 +1,77 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "warm",
+ "bpm": 110,
+ "beats": [
+  {
+   "say": "Every small business owner gets these messages.",
+   "accent": [
+    "these"
+   ],
+   "src": "work/anim_txt.mp4",
+   "start": 0
+  },
+  {
+   "say": "Price?",
+   "accent": [
+    "price"
+   ],
+   "gap": 0.35,
+   "src": "work/anim_txt.mp4",
+   "start": 3.005
+  },
+  {
+   "say": "Are you open now?",
+   "accent": [
+    "open"
+   ],
+   "gap": 0.3,
+   "src": "work/anim_txt.mp4",
+   "start": 3.965
+  },
+  {
+   "say": "Where are you exactly?",
+   "accent": [
+    "where"
+   ],
+   "gap": 0.3,
+   "src": "work/anim_txt.mp4",
+   "start": 5.377
+  },
+  {
+   "say": "Do you deliver?",
+   "accent": [
+    "deliver"
+   ],
+   "gap": 0.3,
+   "src": "work/anim_txt.mp4",
+   "start": 6.849
+  },
+  {
+   "say": "Can you send the menu?",
+   "accent": [
+    "menu"
+   ],
+   "gap": 0.3,
+   "src": "work/anim_txt.mp4",
+   "start": 8.011
+  },
+  {
+   "say": "Every. Single. Day.",
+   "accent": [
+    "day"
+   ],
+   "src": "work/anim_txt.mp4",
+   "start": 9.515,
+   "flash": true
+  }
+ ],
+ "end": {
+  "say": "Had all five? Comment SAME.",
+  "speak": "Had all five? Comment same.",
+  "title": "Had all five? Comment SAME.",
+  "typed": "SAME",
+  "foot": "Follow for more small business stuff · ayinhet"
+ }
+}

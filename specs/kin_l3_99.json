@@ -1,0 +1,73 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "style": "bright",
+ "bpm": 128,
+ "beats": [
+  {
+   "say": "Ninety-nine dollars.",
+   "accent": [
+    "ninety-nine"
+   ],
+   "src": "work/anim_l99.mp4",
+   "start": 0
+  },
+  {
+   "say": "For a one-page website, custom designed.",
+   "accent": [
+    "one-page"
+   ],
+   "src": "work/anim_l99.mp4",
+   "start": 1.494
+  },
+  {
+   "say": "Contact form and a WhatsApp button.",
+   "accent": [
+    "whatsapp"
+   ],
+   "src": "work/anim_l99.mp4",
+   "start": 4.105
+  },
+  {
+   "say": "On your own domain.",
+   "accent": [
+    "domain"
+   ],
+   "src": "work/anim_l99.mp4",
+   "start": 6.293
+  },
+  {
+   "say": "Ready in about three to five days.",
+   "accent": [
+    "five"
+   ],
+   "src": "work/anim_l99.mp4",
+   "start": 7.556
+  },
+  {
+   "say": "AED 349 in the UAE.",
+   "speak": "Three hundred forty-nine dirhams in the U.A.E.",
+   "accent": [
+    "349"
+   ],
+   "src": "work/anim_l99.mp4",
+   "start": 9.738,
+   "flash": true
+  },
+  {
+   "say": "₹9,999 in India.",
+   "speak": "Nine thousand, nine hundred and ninety-nine rupees in India.",
+   "accent": [
+    "₹9,999"
+   ],
+   "src": "work/anim_l99.mp4",
+   "start": 12.886
+  }
+ ],
+ "end": {
+  "say": "Comment WEBSITE and we'll send you the details.",
+  "title": "One-page websites from $99",
+  "typed": "WEBSITE",
+  "foot": "AED 349 · ₹9,999 · ayinhet.com"
+ }
+}

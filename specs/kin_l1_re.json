@@ -1,0 +1,67 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "dark",
+ "bpm": 104,
+ "beats": [
+  {
+   "say": "Stop selling off-plan homes with a PDF.",
+   "accent": [
+    "pdf"
+   ],
+   "src": "work/anim_hre.mp4",
+   "start": 0
+  },
+  {
+   "say": "Buyers want to walk the home before it's built.",
+   "accent": [
+    "walk"
+   ],
+   "src": "work/anim_hre.mp4",
+   "start": 2.593
+  },
+  {
+   "say": "So scroll, and fly in from the marina.",
+   "accent": [
+    "fly"
+   ],
+   "src": "work/foot_sky.mp4",
+   "start": 0.5,
+   "end": 4.0,
+   "flash": true
+  },
+  {
+   "say": "The whole home opens up, room by room.",
+   "accent": [
+    "opens"
+   ],
+   "src": "work/foot_sky.mp4",
+   "start": 4.0,
+   "end": 7.0
+  },
+  {
+   "say": "Wake up to the sea from the bedroom.",
+   "accent": [
+    "sea"
+   ],
+   "src": "work/foot_sky.mp4",
+   "start": 9.8,
+   "end": 11.6
+  },
+  {
+   "say": "Every room, day or night, in three sixty.",
+   "accent": [
+    "night"
+   ],
+   "src": "work/foot_sky.mp4",
+   "start": 11.6,
+   "end": 13.9
+  }
+ ],
+ "end": {
+  "say": "Comment WEBSITE and we'll send you a quote.",
+  "title": "Real estate websites built for off-plan",
+  "typed": "WEBSITE",
+  "foot": "Concept demo by Ayinhet · ayinhet.com"
+ }
+}

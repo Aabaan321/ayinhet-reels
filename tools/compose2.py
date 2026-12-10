@@ -257,7 +257,7 @@ def main(spec, out):
     # 1) voice per beat -> durations
     clips, t = [], 0.0
     for b in beats + ([end] if end else []):
-        s, sr = tts(b["say"], voice, speed)
+        s, sr = tts(b.get("speak", b["say"]), voice, speed)
         gap = b.get("gap", 0.12)
         dur = len(s) / sr + gap
         clips.append((s, sr, t, dur))

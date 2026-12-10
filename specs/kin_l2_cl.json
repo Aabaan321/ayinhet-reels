@@ -1,0 +1,58 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "bright",
+ "bpm": 120,
+ "beats": [
+  {
+   "say": "Your receptionist goes home at nine.",
+   "accent": [
+    "nine"
+   ],
+   "src": "work/anim_hcl.mp4",
+   "start": 0
+  },
+  {
+   "say": "Your customers don't.",
+   "accent": [
+    "don't"
+   ],
+   "src": "work/anim_hcl.mp4",
+   "start": 1.989
+  },
+  {
+   "say": "So this page books them instead. Pick the treatment,",
+   "accent": [
+    "books"
+   ],
+   "src": "work/foot_clinic.mp4",
+   "start": 0.2,
+   "end": 2.0,
+   "flash": true
+  },
+  {
+   "say": "the specialist, the day and the time,",
+   "accent": [
+    "time"
+   ],
+   "src": "work/foot_clinic.mp4",
+   "start": 2.0,
+   "end": 5.1
+  },
+  {
+   "say": "and it's confirmed while you sleep.",
+   "accent": [
+    "sleep"
+   ],
+   "src": "work/foot_clinic.mp4",
+   "start": 5.1,
+   "end": 9.05
+  }
+ ],
+ "end": {
+  "say": "Comment WEBSITE and we'll send you a quote.",
+  "title": "Booking websites for clinics, salons and gyms",
+  "typed": "WEBSITE",
+  "foot": "Concept demo by Ayinhet · ayinhet.com"
+ }
+}

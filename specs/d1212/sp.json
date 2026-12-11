@@ -1,0 +1,58 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "bright",
+ "bpm": 132,
+ "beats": [
+  {
+   "say": "How many mistakes can you spot on this website?",
+   "accent": [
+    "mistakes"
+   ]
+  },
+  {
+   "say": "You've got five seconds.",
+   "accent": [
+    "five"
+   ],
+   "gap": 3.8
+  },
+  {
+   "say": "Here they are.",
+   "accent": [
+    "here"
+   ],
+   "flash": true
+  },
+  {
+   "say": "One. No prices.",
+   "accent": [
+    "prices"
+   ]
+  },
+  {
+   "say": "Two. No way to order online.",
+   "accent": [
+    "order"
+   ]
+  },
+  {
+   "say": "Three. A pop-up blocks everything.",
+   "accent": [
+    "pop-up"
+   ]
+  },
+  {
+   "say": "Four. No opening hours.",
+   "accent": [
+    "hours"
+   ]
+  }
+ ],
+ "end": {
+  "say": "How many did you get? Comment the number.",
+  "title": "How many did you spot? Comment the number.",
+  "typed": "3",
+  "foot": "ayinhet.com \u00b7 made-up example site"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "dark",
+ "bpm": 112,
+ "beats": [
+  {
+   "say": "Part three. Yesterday, the dark and gold homepage.",
+   "accent": [
+    "three"
+   ]
+  },
+  {
+   "say": "We went with A. Build your own cup.",
+   "accent": [
+    "picked",
+    "went"
+   ]
+  },
+  {
+   "say": "Here's the menu.",
+   "accent": [
+    "menu"
+   ],
+   "flash": true
+  },
+  {
+   "say": "Slide the sugar.",
+   "accent": [
+    "sugar",
+    "six"
+   ]
+  },
+  {
+   "say": "Add saffron. Pick your size.",
+   "accent": [
+    "saffron",
+    "tap"
+   ]
+  },
+  {
+   "say": "Add to cart. Done.",
+   "accent": [
+    "cart"
+   ]
+  },
+  {
+   "say": "Part four. Where does your order go?",
+   "accent": [
+    "four"
+   ],
+   "flash": true
+  },
+  {
+   "say": "A. Straight to WhatsApp.",
+   "accent": [
+    "whatsapp"
+   ]
+  },
+  {
+   "say": "B. A live screen in the kitchen.",
+   "accent": [
+    "kitchen"
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment A or B. We build the winner.",
+  "title": "Comment A or B. We build the winner.",
+  "typed": "A or B",
+  "foot": "Part 4 tomorrow \u00b7 Kettle 71 is a concept brand"
+ }
+}

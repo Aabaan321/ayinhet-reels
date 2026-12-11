@@ -1,0 +1,53 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "bright",
+ "bpm": 124,
+ "beats": [
+  {
+   "say": "She called your salon three times. You were mid-haircut.",
+   "accent": [
+    "three"
+   ]
+  },
+  {
+   "say": "So she booked somewhere else.",
+   "accent": [
+    "somewhere"
+   ]
+  },
+  {
+   "say": "Now picture this.",
+   "accent": [
+    "picture"
+   ],
+   "flash": true
+  },
+  {
+   "say": "She finds your website at eleven at night.",
+   "accent": [
+    "eleven"
+   ]
+  },
+  {
+   "say": "Picks the service, the stylist, the time.",
+   "accent": [
+    "service",
+    "stylist",
+    "time"
+   ]
+  },
+  {
+   "say": "Booked. You see it in the morning.",
+   "accent": [
+    "booked"
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment website and we'll send you a quote for your salon.",
+  "title": "Your salon, bookable all night.",
+  "typed": "WEBSITE",
+  "foot": "ayinhet.com \u00b7 concept design"
+ }
+}

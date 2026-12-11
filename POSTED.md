@@ -35,6 +35,17 @@ Pulled 2026-12-09 03:40Z via Zernio /analytics. Followers: 17. % non-followers i
 | 12-09 14:05 | clinic_v3 (LEAD) | site demo + VO | 41 | 22 | n/a | 6.2s / 8s (77%, API length 8s) | 87.5 | 4 | 1 | 0 | 0 | n/a |
 | 12-09 17:33 | resto_reel, waiter story (LEAD) | animated 2D story | 151 | 122 | n/a | 4.6s / 16s (29%) | 69.1 | 5 | 0 | 0 | 0 | n/a |
 
+| 12-10 05:32 | interior_ba (LEAD) | before -> after | 56 | 44 | n/a | 2.8s / 13s (21%) | 88.9 | 2 | 0 | 0 | 0 | n/a |
+| 12-10 09:03 | watch_ba (LEAD) | before -> after | 75 | 62 | n/a | 4.0s / 11s (37%) | 73.4 | 5 | 0 | 0 | 0 | n/a |
+| 12-10 11:31 | resto_ba (LEAD) | before -> after | 142 | 117 | n/a | 3.4s / 11s (30%) | 81.1 | 4 | 1 | 0 | 0 | n/a |
+| 12-10 14:02 | kettle_day1, Kettle 71 Part 1/5 (REACH) | animated 2D series | 82 | 64 | n/a | 4.4s / 23s (19%) | 87.0 | 7 | 2 | 0 | 3 (all "A") | n/a |
+| 12-10 17:33 | top5_leave countdown (REACH) | animated countdown list | 67 | 55 | n/a | 3.9s / 15s (26%) | 75.4 | 7 | 0 | 0 | 0 | n/a |
+| 12-10 21:58 | "Comment CAN to get your DEMO" (posted by Aabaan himself) | his own edit | 129 | 105 | n/a | 3.8s / 12s (32%) | 72.9 | 4 | 0 | 1 | 0 | n/a |
+
+Pulled 2026-12-11 03:42Z. Followers 18 (+1 since 12-10). Account total views 2,417 (of 2.5M), total reach 1,697. 12-10 day: 551 views / 447 reach across 6 reels. Updated 12-09 figures: perfume_v3 101/69, hotel_v3 95/77, web_reel 166/129, clinic_v3 45/26, resto_reel 176/142.
+Read 12-10: the 11:30Z slot won again (resto_ba 117 reach; 12-09 web_reel 129). 05:30Z is the weakest slot two days running (69, 44). Avg watch is stuck at 3-4.5s whatever the length, skip 73-89% -> the first 2 seconds decide everything; long reels (Part 1 at 23s) just get a lower %. Kettle Part 1 was the only reel with comments: 3 x "A" (raza.in31 + Aabaan's two personal accounts aabaangr73/aabaanrg73), 0 x "B". Part 2 swapped to "You picked A" (kettle_day2_A_voted.mp4, same 14:00Z slot, post 6b1a25d3b22b1bc095ffbffe).
+Leads 12-11: none. No WEBSITE comments, no price questions. Inbox: only Aabaan's own account sharing two reference posts (NEXIVO agency post 12-10 14:25Z; a Shopify teddy-bear store reel 12-10 21:55Z), logged in REFERENCES.md.
+
 Pulled 2026-12-10 03:42Z. Followers 17 (no change; API follows field is null per post). Account total views to date: 1,803 (of 2.5M target); total reach 1,201.
 Read 12-09: the two animated 2D stories (web_reel 119 reach, resto_reel 122) beat the three demo-screen reels (61 / 74 / 22). Watch % is low everywhere (25-46%), skip 68-88%. Clinic at 14:05Z collapsed (22 reach, 87.5% skip). 12-10 (before/after day) all still pending at pull time.
 Leads 12-10: none. No new comments on any reel, no new DMs since 12-08.
@@ -58,3 +69,13 @@ Big slammed-in words for the first 2-3s (tools/kin/scenes.js + rend.cjs, compose
 Footage used 12-11: sky-residences scroll 0->4805 (hero, opened-up plan, glass to the sea, main bedroom, living room 360 controls), clinic-booking full flow (whitening, Dr Sara, Mon 17:00, confirm).
 Still unposted: fashion_ba.mp4, leads_ba.mp4 (made 12-09), kettle_day2_A_voted.mp4 / kettle_day2_B_voted.mp4 (swap variants).
 Environment notes for future runs: container starts empty. Kokoro model: curl from github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/ into /home/claude/tts + pip install kokoro-onnx; website repo is at /home/claude/ayinhet (pnpm install, then tools/serve.sh); cap2.mjs needs /home/claude/rec/node_modules/playwright-core -> symlink to /opt/npm-tools/node_modules/playwright-core. ayinhet.com itself is blocked from the container. tools/sheet.py makes contact sheets + black-frame check.
+
+
+## 2026-12-12 (Sat, ANIMATED 2D MINI-STORIES for new niches) scheduled 12-11 by the daily run
+Renderer: tools/kin/sat.js (scenes sal, gym, car, k3, sp) appended to kin.html by tools/kin/build.sh; one-shot pipeline tools/kin/make.py spec scene out [query]. Specs in specs/d1212/.
+- 05:30Z LEAD salon_story: missed call x3 mid-haircut -> she books elsewhere -> 11:04pm she books service/stylist/time on your site -> "New booking" in the morning.
+- 09:00Z LEAD gym_story: wants to join at midnight -> "DM for prices" -> no reply -> site shows every plan, trial class, sign-up -> "New member".
+- 11:30Z LEAD carrental_story: tourist lands in Dubai -> "call for availability", no answer -> next result -> site with fleet, dates, WhatsApp confirm -> booked before baggage claim.
+- 14:00Z REACH kettle_day3_A_went (Part 3/5, the menu; "we went with A" default). Variants kettle_day3_A_voted / kettle_day3_B_voted made; swap on the 12-12 run after counting Part 2 votes. Ends with the Part 4 choice: A = order goes straight to WhatsApp, B = a live kitchen screen.
+- 17:30Z REACH spot_mistakes: "How many mistakes can you spot?" made-up bakery site, 5-second countdown, 4 answers (no prices, no online ordering, pop-up, no hours); comment the number. New format.
+Still unposted: fashion_ba.mp4, leads_ba.mp4.

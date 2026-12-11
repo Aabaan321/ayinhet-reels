@@ -6,3 +6,6 @@
 5. aakashrautofficial "Client paid Rs 1,20,000 for this 3D home website": founder at desk + 3D walkthrough. Same format as our $2,500 reel (validated). Founder shot adds trust.
 6. wearebrand.w: cinematic 3D architectural interior. -> Use real-estate/residence demos with slow camera moves.
 Common threads: a number or a business owner's problem in the first second; one keyword CTA; 2 of 6 show a founder face (trust).
+
+7. (12-10, from Aabaan's account) NEXIVO agency post "Your website is your first impression. Make it count." polished multi-industry showcase (real estate, clinics, SaaS). -> Agency-showcase carousel/reel of several of our concept sites, one line each.
+8. (12-10, sent from @ayinhet) Shopify store design reel for a teddy-bear brand ("Made for cuddles, designed to steal hearts"). -> E-commerce store concepts for cute/gift product brands; product-led hero, soft palette.

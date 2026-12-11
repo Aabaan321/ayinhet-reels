@@ -1,0 +1,52 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "dark",
+ "bpm": 128,
+ "beats": [
+  {
+   "say": "He wanted to join your gym at midnight.",
+   "accent": [
+    "midnight"
+   ]
+  },
+  {
+   "say": "Your page said: DM for prices.",
+   "accent": [
+    "prices"
+   ],
+   "speak": "Your page said, D M for prices."
+  },
+  {
+   "say": "He messaged. No reply. He gave up.",
+   "accent": [
+    "gave"
+   ]
+  },
+  {
+   "say": "With a website, he sees every plan,",
+   "accent": [
+    "every"
+   ],
+   "flash": true
+  },
+  {
+   "say": "books a trial class,",
+   "accent": [
+    "trial"
+   ]
+  },
+  {
+   "say": "and signs up before you wake up.",
+   "accent": [
+    "signs"
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment website and we'll send you a quote for your gym.",
+  "title": "Your gym, open for sign-ups 24/7.",
+  "typed": "WEBSITE",
+  "foot": "ayinhet.com \u00b7 concept design"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "warm",
+ "bpm": 118,
+ "beats": [
+  {
+   "say": "Tourists land in Dubai and search for a car.",
+   "accent": [
+    "dubai"
+   ]
+  },
+  {
+   "say": "Your page says: call for availability.",
+   "accent": [
+    "call"
+   ]
+  },
+  {
+   "say": "No answer. They book the next result.",
+   "accent": [
+    "next"
+   ]
+  },
+  {
+   "say": "Your website shows every car,",
+   "accent": [
+    "every"
+   ],
+   "flash": true
+  },
+  {
+   "say": "the dates, and a WhatsApp button to confirm.",
+   "accent": [
+    "whatsapp"
+   ]
+  },
+  {
+   "say": "Booked before they leave the airport.",
+   "accent": [
+    "booked"
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment website and we'll send you a quote for your car rental.",
+  "title": "Car rental websites that take bookings.",
+  "typed": "WEBSITE",
+  "foot": "ayinhet.com \u00b7 concept design"
+ }
+}

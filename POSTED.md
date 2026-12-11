@@ -78,4 +78,6 @@ Renderer: tools/kin/sat.js (scenes sal, gym, car, k3, sp) appended to kin.html b
 - 11:30Z LEAD carrental_story: tourist lands in Dubai -> "call for availability", no answer -> next result -> site with fleet, dates, WhatsApp confirm -> booked before baggage claim.
 - 14:00Z REACH kettle_day3_A_went (Part 3/5, the menu; "we went with A" default). Variants kettle_day3_A_voted / kettle_day3_B_voted made; swap on the 12-12 run after counting Part 2 votes. Ends with the Part 4 choice: A = order goes straight to WhatsApp, B = a live kitchen screen.
 - 17:30Z REACH spot_mistakes: "How many mistakes can you spot?" made-up bakery site, 5-second countdown, 4 answers (no prices, no online ordering, pop-up, no hours); comment the number. New format.
-Still unposted: fashion_ba.mp4, leads_ba.mp4.
+Files pinned to commit 53253aa. Zernio post ids: salon 6b1b75610134532c0b1f3df6, gym 6b1b7570d588f4bd6c68b10e, car 6b1b7572d588f4bd6c68b11b, Kettle Part 3 6b1b757455b44d2d6f91d5fa, spot 6b1b75760134532c0b1f3e59.
+Still unposted: fashion_ba.mp4, leads_ba.mp4, kettle_day3_A_voted / B_voted (swap variants).
+Next: from 12-14 double down on 2D stories (best reach two days running) if 12-12 confirms; consider moving the 05:30Z slot later (weakest two days running).

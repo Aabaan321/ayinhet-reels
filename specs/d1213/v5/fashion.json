@@ -1,0 +1,18 @@
+{
+ "voice": "af_heart", "speed": 1.08, "style": "warm", "bpm": 94,
+ "beats": [
+  {"say": "If I ran a boutique in Dubai,", "src": "/home/claude/work/v5/fashion.mp4", "start": 1.2, "end": 3.0,
+   "head": "Flat photos|don't sell abayas", "accent": ["flat"]},
+  {"say": "I'd never sell from flat photos again.", "src": "/home/claude/work/v5/mocks/flat_grid.jpg", "cap_y": 1560, "accent": ["flat"]},
+  {"say": "Every piece looks the same in a grid. People message for the price, and by the time you reply, they've bought somewhere else.",
+   "speak": "Every piece looks the same in a grid. People message for the price, and by the time you reply, they've bought somewhere else.",
+   "src": "/home/claude/work/v5/chat_fashion.mp4", "start": 0.3, "end": 6.8, "cap_y": 1560, "accent": ["price,", "somewhere"]},
+  {"say": "So I'd put my whole rail online.", "src": "/home/claude/work/v5/fashion.mp4", "start": 3.0, "end": 4.8, "flash": true, "accent": ["rail"]},
+  {"say": "They turn it, piece by piece, then switch to abayas.", "src": "/home/claude/work/v5/fashion.mp4", "start": 4.8, "end": 8.5, "accent": ["turn", "abayas."]},
+  {"say": "Tap one, and it lifts off the rail. Then zoom right into the fabric.", "src": "/home/claude/work/v5/fashion.mp4", "start": 8.5, "end": 12.6, "cap_y": 880, "taps": [0.05], "accent": ["lifts", "fabric."]},
+  {"say": "Switch the colour, and add it to the bag.", "src": "/home/claude/work/v5/fashion.mp4", "start": 13.6, "end": 18.9, "cap_y": 880, "taps": [0.2, 1.4], "accent": ["colour,", "bag."]}
+ ],
+ "end": {"say": "Comment RAIL, and we'll send you this live demo to try on your phone, plus a price for your store.",
+         "speak": "Comment rail, and we'll send you this live demo to try on your phone, plus a price for your store.",
+         "speed": 1.06, "title": "Want this for your store?", "typed": "RAIL", "foot": "Live demo + a price · ayinhet.com"}
+}

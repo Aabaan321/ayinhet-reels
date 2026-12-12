@@ -358,7 +358,7 @@ def main(spec, out):
         lastp = parts[-1]
         p = os.path.join(tmp, "end.mp4")
         subprocess.run(f"ffmpeg -loglevel error -y -sseof -0.05 -i {lastp} -frames:v 1 {tmp}/last.png", shell=True, check=True)
-        from PIL import ImageFilter, ImageStat
+        from PIL import ImageStat
         bg = Image.open(f"{tmp}/last.png").convert("RGB").filter(ImageFilter.GaussianBlur(9))
         lum = ImageStat.Stat(bg.convert("L")).mean[0] / 255
         k = min(0.85, 0.20 / max(lum, 0.01))          # same darkness whatever the footage

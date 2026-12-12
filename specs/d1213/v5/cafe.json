@@ -1,0 +1,107 @@
+{
+ "voice": "af_heart",
+ "speed": 1.08,
+ "style": "warm",
+ "bpm": 96,
+ "beats": [
+  {
+   "say": "If I owned a café in Dubai,",
+   "src": "/home/claude/work/v5/coffee.mp4",
+   "start": 12.6,
+   "end": 14.6,
+   "head": "Your menu photo|is losing you customers",
+   "accent": [
+    "losing"
+   ],
+   "cap_y": 1640
+  },
+  {
+   "say": "I'd never send people to a blurry menu photo with no prices.",
+   "src": "/home/claude/work/v5/mocks/menu_photo.jpg",
+   "grey": true,
+   "accent": [
+    "blurry",
+    "prices."
+   ]
+  },
+  {
+   "say": "They message you at nine at night to ask what things cost, you reply the next morning, and they've already gone next door.",
+   "speak": "They message you at nine at night to ask what things cost. You reply the next morning, and they've already gone next door.",
+   "src": "/home/claude/work/v5/chat_cafe.mp4",
+   "start": 0.3,
+   "end": 7.3,
+   "cap_y": 1560,
+   "accent": [
+    "next",
+    "door."
+   ]
+  },
+  {
+   "say": "So I'd give them this.",
+   "src": "/home/claude/work/v5/coffee.mp4",
+   "start": 0.2,
+   "end": 2.0,
+   "flash": true,
+   "cap_y": 900,
+   "accent": [
+    "this."
+   ]
+  },
+  {
+   "say": "Every scroll roasts the beans, green to gold.",
+   "src": "/home/claude/work/v5/coffee.mp4",
+   "start": 7.6,
+   "end": 10.6,
+   "accent": [
+    "roasts",
+    "gold."
+   ],
+   "cap_y": 1640
+  },
+  {
+   "say": "The espresso pours, and the iced latte builds, layer by layer.",
+   "src": "/home/claude/work/v5/coffee.mp4",
+   "start": 10.8,
+   "end": 15.3,
+   "accent": [
+    "pours,",
+    "layer"
+   ],
+   "cap_y": 1640
+  },
+  {
+   "say": "Latte art, right there on their phone.",
+   "src": "/home/claude/work/v5/coffee.mp4",
+   "start": 15.6,
+   "end": 17.8,
+   "cap_y": 1600,
+   "accent": [
+    "phone."
+   ]
+  },
+  {
+   "say": "Then they pick oat milk, a large, and order ahead in one tap. No queue. No DMs.",
+   "speak": "Then they pick oat milk, a large, and order ahead in one tap. No queue. No D.M.s.",
+   "src": "/home/claude/work/v5/coffee.mp4",
+   "start": 21.0,
+   "end": 32.8,
+   "cap_y": 1600,
+   "taps": [
+    0.4,
+    1.4
+   ],
+   "accent": [
+    "one",
+    "tap."
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment CAFE, and we'll send you this live demo to try on your phone, plus a price for your café.",
+  "speak": "Comment café, and we'll send you this live demo to try on your phone, plus a price for your café.",
+  "speed": 1.06,
+  "title": "Want this for your café?",
+  "typed": "CAFE",
+  "foot": "Live demo + a price · ayinhet.com"
+ }
+}

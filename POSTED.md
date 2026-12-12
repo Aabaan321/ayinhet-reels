@@ -138,3 +138,8 @@ Same Zernio post ids, updated in place with PUT. Built with tools/compose4.py (V
 - 16:00Z (8pm) LEAD watch_final_ig.mp4 (commit a675f2f), keyword WATCH, watch stores. Zernio 6b1b75760134532c0b1f3e59
 - 14:00Z Kettle Part 3 left as it was.
 - 18:30Z (10:30pm) LEAD soda_final_ig.mp4 (commit 37e5a1a), keyword DRINK, drink brands (SPIRA concept brand). Zernio 6b1b7572d588f4bd6c68b11b
+
+## 2026-12-12 ~23:10Z: Dec 13 remakes made, waiting on Aabaan's yes (NOT swapped)
+Aabaan (22:08Z) asked for Sunday's 5 reels made properly; (22:31Z) strong captions, and hide the like count on each reel (Zernio/Graph API can't set that, he taps ••• > Hide like count in the app after it posts).
+Remakes in ready/d1213/v5 (specs + captions in specs/d1213/v5): cafe.mp4 (CAFE), hotel.mp4 (VIEW), interior.mp4 (reach, comment 1-5), fashion.mp4 (RAIL). Kettle Part 4 stays kettle_day4_wA.mp4 (Part 3's only vote was from @ayinhet itself).
+The scheduled Dec 13 Zernio posts are still the OLD versions. Do NOT swap or change them until he says yes in the thread; the thread that made these does the swap.

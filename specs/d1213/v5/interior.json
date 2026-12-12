@@ -1,0 +1,107 @@
+{
+ "voice": "af_heart",
+ "speed": 1.08,
+ "style": "warm",
+ "bpm": 100,
+ "beats": [
+  {
+   "say": "This isn't a video. It's a website.",
+   "src": "/home/claude/work/v5/interior_pad.mp4",
+   "start": 0.6,
+   "end": 2.35,
+   "head": "This isn't a video.|It's a website.",
+   "accent": [
+    "website."
+   ],
+   "cap_y": 760
+  },
+  {
+   "say": "Tap a style, and the whole room changes.",
+   "src": "/home/claude/work/v5/interior_pad.mp4",
+   "start": 2.35,
+   "end": 4.15,
+   "head": "2 · Scandinavian",
+   "accent": [
+    "whole"
+   ],
+   "cap_y": 760,
+   "taps": [
+    0.1
+   ]
+  },
+  {
+   "say": "Japandi.",
+   "src": "/home/claude/work/v5/interior_pad.mp4",
+   "start": 4.15,
+   "end": 6.25,
+   "head": "3 · Japandi",
+   "cap_y": 760,
+   "taps": [
+    0.1
+   ],
+   "gap": 0.6
+  },
+  {
+   "say": "Classic.",
+   "src": "/home/claude/work/v5/interior_pad.mp4",
+   "start": 6.5,
+   "end": 8.5,
+   "head": "4 · Classic",
+   "cap_y": 760,
+   "taps": [
+    0.1
+   ],
+   "gap": 0.6
+  },
+  {
+   "say": "Or an Arabic majlis.",
+   "src": "/home/claude/work/v5/interior_pad.mp4",
+   "start": 8.5,
+   "end": 10.7,
+   "head": "5 · Arabic majlis",
+   "cap_y": 760,
+   "taps": [
+    0.1
+   ],
+   "accent": [
+    "majlis."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Even the light, from afternoon to evening.",
+   "src": "/home/claude/work/v5/interior_pad.mp4",
+   "start": 10.7,
+   "end": 12.7,
+   "head": "5 · Arabic majlis",
+   "cap_y": 760,
+   "accent": [
+    "evening."
+   ]
+  },
+  {
+   "say": "Which one would you live in?",
+   "src": "/home/claude/work/v5/interior_pad.mp4",
+   "start": 12.7,
+   "end": 14.35,
+   "head": "5 · Arabic majlis",
+   "cap_y": 760,
+   "accent": [
+    "you"
+   ]
+  },
+  {
+   "say": "Comment one to five, and send this to someone who's redoing their home.",
+   "src": "/home/claude/work/v5/interior_pad.mp4",
+   "start": 14.45,
+   "end": 18.5,
+   "head": "1 · Modern",
+   "cap_y": 760,
+   "accent": [
+    "one",
+    "five,",
+    "send"
+   ]
+  }
+ ]
+}

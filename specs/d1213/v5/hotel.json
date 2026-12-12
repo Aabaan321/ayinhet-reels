@@ -1,0 +1,91 @@
+{
+ "voice": "af_heart",
+ "speed": 1.08,
+ "style": "warm",
+ "bpm": 92,
+ "beats": [
+  {
+   "say": "Every hotel says it has a sea view.",
+   "src": "/home/claude/work/v5/hotel_vr.mp4",
+   "start": 10.9,
+   "end": 12.6,
+   "head": "Every hotel says|\"sea view\"",
+   "accent": [
+    "view",
+    "view\""
+   ]
+  },
+  {
+   "say": "Guests stopped believing it.",
+   "src": "/home/claude/work/v5/hotel.mp4",
+   "start": 0.2,
+   "end": 1.6,
+   "grey": true,
+   "accent": [
+    "believing"
+   ]
+  },
+  {
+   "say": "They ask for a video from the balcony, get a vague reply, and book whoever's cheapest. And you pay the commission.",
+   "src": "/home/claude/work/v5/chat_hotel.mp4",
+   "start": 0.3,
+   "end": 7.3,
+   "cap_y": 1560,
+   "accent": [
+    "cheapest.",
+    "commission."
+   ]
+  },
+  {
+   "say": "So I'd let them stand on the balcony before they book.",
+   "src": "/home/claude/work/v5/hotel_vr.mp4",
+   "start": 7.8,
+   "end": 10.4,
+   "flash": true,
+   "accent": [
+    "balcony"
+   ]
+  },
+  {
+   "say": "They walk into the room,",
+   "src": "/home/claude/work/v5/hotel_vr.mp4",
+   "start": 4.9,
+   "end": 7.4,
+   "accent": [
+    "room,"
+   ]
+  },
+  {
+   "say": "then see the view at sunrise, and at sunset.",
+   "src": "/home/claude/work/v5/hotel_vr.mp4",
+   "start": 11.0,
+   "end": 13.7,
+   "accent": [
+    "sunrise,",
+    "sunset."
+   ]
+  },
+  {
+   "say": "Then they pick their nights, add breakfast, an airport transfer or the spa, and book direct, with you.",
+   "src": "/home/claude/work/v5/hotel.mp4",
+   "start": 17.0,
+   "end": 22.9,
+   "cap_y": 1600,
+   "taps": [
+    2.0,
+    2.8
+   ],
+   "accent": [
+    "direct,"
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment VIEW, and we'll send you this live demo to try on your phone, plus a price for your hotel.",
+  "speak": "Comment view, and we'll send you this live demo to try on your phone, plus a price for your hotel.",
+  "speed": 1.06,
+  "title": "Want this for your hotel?",
+  "typed": "VIEW",
+  "foot": "Live demo + a price · ayinhet.com"
+ }
+}

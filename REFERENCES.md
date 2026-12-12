@@ -11,7 +11,7 @@ Common threads: a number or a business owner's problem in the first second; one 
 8. (12-10, sent from @ayinhet) Shopify store design reel for a teddy-bear brand ("Made for cuddles, designed to steal hearts"). -> E-commerce store concepts for cute/gift product brands; product-led hero, soft palette.
 
 ## Full list from the @ayinhet DM thread with @aabaanrg73 (read 2026-12-12 08:47Z through Zernio GET /inbox/conversations/977658981870448/messages)
-Videos can't be watched from the run's computer (Instagram needs a login and its media host is blocked), so each entry is the reel's own caption text plus what the earlier browser review saw. 11 shares in all:
+Videos can't be watched from the run's computer (Instagram needs a login and its media host is blocked), so each entry is the reel's own caption text plus what the earlier browser review saw. 12 shares in all:
 | # | Sent (UTC) | Reel | First line / hook | CTA |
 |---|---|---|---|---|
 | A | 12-08 16:18 | DgpMeofx1R2, 3D home tour (XpertStim) | "A model flat that takes months to build. A brochure that shows nothing." | DM "3D Home" |
@@ -25,6 +25,7 @@ Videos can't be watched from the run's computer (Instagram needs a login and its
 | I | 12-10 14:25 | NEXIVO post (= #7) | "Your website is your first impression. Make it count." | DM |
 | J | 12-10 21:55 | Dfmpr1jTCsr, Shopify teddy-bear store (= #8) | "Made for cuddles, designed to steal hearts." | none |
 | K | 12-12 08:43 (NEW, sent with his "see all the reels I've sent" message) | DgxVDnPBhkA, café loyalty card | "If I opened a coffee shop, I'd never have a quiet afternoon, and not with discounts." Then: stamp card in the phone wallet, no app, "a coffee shop makes money per regular". | Comment CARD (free card) |
+| L | 12-12 08:51 (NEW) | reel id 18117577067110075, no link or caption in the API, so unknown | - | - |
 
 ### What the successful ones share (12-12 synthesis)
 Two families:

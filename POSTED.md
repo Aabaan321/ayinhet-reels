@@ -84,6 +84,15 @@ Still unposted: fashion_ba.mp4, leads_ba.mp4, kettle_day3_A_voted / B_voted (swa
 Next: from 12-14 double down on 2D stories (best reach two days running) if 12-12 confirms; consider moving the 05:30Z slot later (weakest two days running).
 
 
+## 2026-12-12 CHANGES v2 made 12-12 ~00:55Z (Aabaan: "you're making very horrible reels"; keep the good ones and Kettle, replace the rest)
+Kept: Kettle Part 3 (14:00Z, unchanged). Replaced the gym, salon, spot-the-mistakes and car-rental reels (retired 2D/kinetic look) with 4 new premium device reels made with tools/stage.py from real browser footage of our demo sites. Same Zernio post ids, updated in place with PUT; read-back GET /posts?status=scheduled shows exactly 5. Files pinned to commit 5858f12 (ready/v2/), captions in specs/d1212/v2/.
+- 08:30Z LEAD car_v2 (car-configurator on laptop), hook "This isn't a video. It's a website." Zernio 6b1b7570d588f4bd6c68b10e
+- 11:30Z LEAD res_v2 (residence-tour), hook "Walk through the flat before it's built." Zernio 6b1b75610134532c0b1f3df6
+- 14:00Z REACH Kettle Part 3, unchanged. Zernio 6b1b757455b44d2d6f91d5fa
+- 16:00Z REACH watch_v2 (luxury-watch scroll story), hook "Rate this website from 1 to 10." Zernio 6b1b75760134532c0b1f3e59
+- 18:30Z LEAD soda_v2 (soda spiral), hook "Your product deserves a website like this." Zernio 6b1b7572d588f4bd6c68b11b
+Env note for filming demos: no system Chrome here and the Playwright CDN is blocked. A working headless Chrome downloads from https://storage.googleapis.com/chrome-for-testing-public/131.0.6778.85/linux64/chrome-headless-shell-linux64.zip ; symlink its chrome-headless-shell to /usr/bin/google-chrome and link /opt/node-tools/node_modules/playwright-core to /home/claude/rec/node_modules/playwright-core, then tools/serve.sh + tools/cap2.mjs work. Car configurator takes ~4.5s per frame (about 20 min for 9s); start captures early. Demos need 35-50s warm and the first ~1-2.5s of soda/watch frames are still loading, so use --start.
+
 ## 2026-12-12 CHANGES made 12-11 ~20:45Z (Aabaan asked for 1,000-2,000 views per reel; see VIEWS.md)
 All 5 posts were re-cut with tools/hook.py (bold yellow claim from frame 1, zoom punch, impact hit), given new captions (hook as first line, "send this to..." line) and moved to new times. Same Zernio post ids, updated in place with PUT, so nothing posts twice. Files pinned to commit 08e6e02 (ready/hk/), captions in specs/d1212/hk/.
 - 08:30Z (12:30pm Dubai) LEAD gym_story_hk, hook '"DM FOR PRICES" IS COSTING YOUR GYM MEMBERS'. Zernio 6b1b7570d588f4bd6c68b10e

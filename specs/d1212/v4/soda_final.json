@@ -1,0 +1,115 @@
+{
+ "voice": "af_heart",
+ "speed": 1.08,
+ "style": "warm",
+ "bpm": 100,
+ "beats": [
+  {
+   "say": "If I launched a drink brand,",
+   "src": "/home/claude/work/v2/soda_m.mp4",
+   "start": 4.0,
+   "rate": 0.6,
+   "speed": 1.08,
+   "head": "Drink brands,|stop selling from a shelf",
+   "accent": [
+    "shelf"
+   ],
+   "cap_y": 1120
+  },
+  {
+   "say": "I'd never sell it from a page that looks like a supermarket shelf.",
+   "src": "/home/claude/work/v2/shop_m.mp4",
+   "start": 0.3,
+   "rate": 1.0,
+   "grey": true,
+   "speed": 1.08,
+   "accent": [
+    "supermarket"
+   ]
+  },
+  {
+   "say": "Every can looks the same, so they close the page and grab the drink they already know.",
+   "src": "/home/claude/work/v2/shop_m.mp4",
+   "start": "cont",
+   "end": 8.6,
+   "grey": true,
+   "speed": 1.06,
+   "accent": [
+    "same,",
+    "close"
+   ]
+  },
+  {
+   "say": "So I'd make every flavour feel alive.",
+   "src": "/home/claude/work/v2/soda_m.mp4",
+   "start": 4.6,
+   "end": 6.4,
+   "flash": true,
+   "speed": 1.06,
+   "accent": [
+    "alive."
+   ],
+   "taps": [
+    0.3
+   ],
+   "cap_y": 1120
+  },
+  {
+   "say": "Swipe or tap, and the whole page turns that flavour's colour.",
+   "src": "/home/claude/work/v2/soda_m2.mp4",
+   "start": 7.3,
+   "end": 10.1,
+   "speed": 1.08,
+   "taps": [
+    0.0,
+    1.4
+   ],
+   "accent": [
+    "colour."
+   ],
+   "cap_y": 1120
+  },
+  {
+   "say": "Scroll, and it tells the story. Ice cold, right to the last sip.",
+   "src": "/home/claude/work/v2/soda_m2.mp4",
+   "start": 13.0,
+   "end": 16.8,
+   "speed": 1.06,
+   "accent": [
+    "story.",
+    "cold,"
+   ],
+   "cap_y": 1060
+  },
+  {
+   "say": "Real fruit, pressed into every can.",
+   "src": "/home/claude/work/v2/soda_m2.mp4",
+   "start": 19.4,
+   "end": 21.0,
+   "speed": 1.06,
+   "accent": [
+    "fruit,"
+   ],
+   "cap_y": 1060
+  },
+  {
+   "say": "So they pick a favourite before they've even tasted it.",
+   "src": "/home/claude/work/v2/soda_m.mp4",
+   "start": 5.6,
+   "end": 7.3,
+   "speed": 1.06,
+   "accent": [
+    "favourite"
+   ],
+   "cap_y": 1120
+  }
+ ],
+ "end": {
+  "say": "Comment DRINK, and we'll send you this live demo to try on your phone, plus a price for your brand.",
+  "speak": "Comment drink, and we'll send you this live demo to try on your phone, plus a price for your brand.",
+  "speed": 1.06,
+  "title": "Want this for your brand?",
+  "typed": "DRINK",
+  "foot": "Live demo + a price \u00b7 ayinhet.com"
+ }
+}

@@ -131,3 +131,9 @@ Inbox 12-12: he shared 2 new references today: 08:43Z café loyalty-card reel Dg
 
 - 12-12 ~09:30Z: sample #2 ready/v4/offplan_vo.mp4 (voiceover, 35s) sent for review. Not scheduled. Today's 11:30Z/16:00Z/18:30Z reels untouched.
 - 12-12 ~09:55Z: sample #3 ready/v4/offplan_vo3.mp4 sent for review. Not scheduled.
+
+## 2026-12-12 ~10:30Z onward: today's evening reels remade in the voiceover style (Aabaan 10:24Z: "improve it with these ones... 3-4 notches up")
+Same Zernio post ids, updated in place with PUT. Built with tools/compose4.py (VIEWS.md "TODAY'S STANDARD").
+- 11:30Z (3:30pm) LEAD res_final_ig.mp4 (commit f38948c), keyword TOUR, off-plan developers. Zernio 6b1b75610134532c0b1f3df6
+- 16:00Z (8pm) LEAD watch_final_ig.mp4 (commit a675f2f), keyword WATCH, watch stores. Zernio 6b1b75760134532c0b1f3e59
+- 14:00Z Kettle Part 3 left as it was.

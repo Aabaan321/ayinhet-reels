@@ -349,7 +349,7 @@ def main(spec, out):
             inp = f"-loop 1 -t {b['_dur']:.3f} -i '{b['src']}'"; sp = ""
         else:
             inp = f"-ss {b.get('start', 0)} -t {src_len:.3f} -i '{b['src']}'"; sp = f",setpts=PTS/{rate}" if rate != 1 else ""
-        gr = ",hue=s=0.05,eq=brightness=-0.2:contrast=0.82,colorbalance=bs=0.06:bm=0.04" if b.get("grey") else ",eq=saturation=1.06:contrast=1.03"
+        gr = ",hue=s=0.05,eq=brightness=-0.2:contrast=0.82,colorbalance=bs=0.06:bm=0.04" if b.get("grey") else ",eq=saturation=1.12:contrast=1.06:gamma=0.97,colorbalance=rh=0.03:bs=0.02"
         vf = f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H}{sp}{gr},tpad=stop_mode=clone:stop_duration=2,fps={FPS},format=yuv420p"
         subprocess.run(f"ffmpeg -loglevel error -y {inp} -vf \"{vf}\" -t {b['_dur']:.3f} -an -c:v libx264 -preset veryfast -crf 14 {p}",
                        shell=True, check=True)

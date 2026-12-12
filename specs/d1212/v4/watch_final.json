@@ -1,0 +1,118 @@
+{
+ "voice": "af_heart",
+ "speed": 1.08,
+ "style": "warm",
+ "bpm": 96,
+ "beats": [
+  {
+   "say": "If I sold luxury watches,",
+   "src": "/home/claude/work/v2/watch_m2.mp4",
+   "start": 4.0,
+   "rate": 0.55,
+   "speed": 1.08,
+   "head": "Watch stores,|stop selling from thumbnails",
+   "accent": [
+    "thumbnails"
+   ]
+  },
+  {
+   "say": "I would never put them in a grid of tiny photos.",
+   "src": "/home/claude/work/v2/cat_m.mp4",
+   "start": 0.3,
+   "rate": 1.0,
+   "grey": true,
+   "speed": 1.08,
+   "accent": [
+    "tiny"
+   ]
+  },
+  {
+   "say": "Nobody falls for a watch they can't see properly.",
+   "src": "/home/claude/work/v2/cat_m.mp4",
+   "start": "cont",
+   "end": 5.8,
+   "grey": true,
+   "speed": 1.04,
+   "accent": [
+    "see"
+   ]
+  },
+  {
+   "say": "So they message you for more photos, ask the price, and then go quiet.",
+   "src": "/home/claude/work/v2/chat_w.mp4",
+   "start": 0.2,
+   "end": 6.9,
+   "speed": 1.06,
+   "cap_y": 1560,
+   "accent": [
+    "quiet."
+   ]
+  },
+  {
+   "say": "So I'd let them hold it, on my website.",
+   "src": "/home/claude/work/v2/watch_b.mp4",
+   "start": 4.6,
+   "end": 6.5,
+   "flash": true,
+   "speed": 1.08,
+   "accent": [
+    "hold"
+   ],
+   "cap_y": 1080
+  },
+  {
+   "say": "Every scroll turns the watch. The dial, up close.",
+   "src": "/home/claude/work/v2/watch_m2.mp4",
+   "start": 3.5,
+   "end": 5.7,
+   "speed": 1.1,
+   "accent": [
+    "turns",
+    "dial,"
+   ]
+  },
+  {
+   "say": "Tonight's moon phase. And the way it glows in the dark.",
+   "src": "/home/claude/work/v2/watch_b.mp4",
+   "start": 0.0,
+   "end": 4.4,
+   "speed": 1.08,
+   "accent": [
+    "moon",
+    "glows"
+   ]
+  },
+  {
+   "say": "They swap the strap in one tap, then turn it over to see the movement.",
+   "src": "/home/claude/work/v2/watch_b.mp4",
+   "start": 6.6,
+   "end": 8.6,
+   "speed": 1.1,
+   "taps": [
+    0.6
+   ],
+   "accent": [
+    "strap",
+    "movement."
+   ]
+  },
+  {
+   "say": "It feels like holding it in your shop, from anywhere in the world.",
+   "src": "/home/claude/work/v2/watch_b.mp4",
+   "start": 8.7,
+   "end": 10.5,
+   "speed": 1.06,
+   "accent": [
+    "holding"
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment WATCH, and we'll send you this live demo to try on your phone, plus a price for your store.",
+  "speak": "Comment watch, and we'll send you this live demo to try on your phone, plus a price for your store.",
+  "speed": 1.06,
+  "title": "Want this for your store?",
+  "typed": "WATCH",
+  "foot": "Live demo + a price \u00b7 ayinhet.com"
+ }
+}

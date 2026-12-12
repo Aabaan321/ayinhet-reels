@@ -22,7 +22,8 @@ const step = async (n, fn) => { for (let i = 0; i < n; i++) { if (fn) await fn(i
 const ease = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
 for (const a of plan.actions) {
   const n = Math.round((a.sec || 1) * FPS);
-  if (a.type === 'hold') await step(n);
+  if (a.type === 'jump') { await page.evaluate(y => window.scrollTo(0, y), a.to); for (let i = 0; i < 45; i++) await page.clock.runFor(DT); }
+  else if (a.type === 'hold') await step(n);
   else if (a.type === 'scroll') {
     const sel = a.el;
     const y0 = await page.evaluate(s => s ? document.querySelector(s).scrollTop : window.scrollY, sel);

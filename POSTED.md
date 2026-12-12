@@ -42,6 +42,29 @@ Pulled 2026-12-09 03:40Z via Zernio /analytics. Followers: 17. % non-followers i
 | 12-10 14:02 | kettle_day1, Kettle 71 Part 1/5 (REACH) | animated 2D series | 82 | 64 | n/a | 4.4s / 23s (19%) | 87.0 | 7 | 2 | 0 | 3 (all "A") | n/a |
 | 12-10 17:33 | top5_leave countdown (REACH) | animated countdown list | 67 | 55 | n/a | 3.9s / 15s (26%) | 75.4 | 7 | 0 | 0 | 0 | n/a |
 | 12-10 21:58 | "Comment CAN to get your DEMO" (posted by Aabaan himself) | his own edit | 129 | 105 | n/a | 3.8s / 12s (32%) | 72.9 | 4 | 0 | 1 | 0 | n/a |
+| 12-11 05:31 | realestate_kin (LEAD) | kinetic typography | 80 | 69 | n/a | 2.7s / 16s (17%) | 87.3 | 8 | 0 | 0 | 0 | n/a |
+| 12-11 09:03 | booking_kin (LEAD) | kinetic typography | 64 | 47 | n/a | 4.9s / 12s (41%) | 78.7 | 5 | 0 | 0 | 0 | n/a |
+| 12-11 11:31 | landing99_kin (LEAD) | kinetic typography | 45 | 36 | n/a | 4.8s / 19s (25%) | 86.1 | 4 | 0 | 0 | 0 | n/a |
+| 12-11 14:04 | kettle_day2_A_voted, Part 2/5 (REACH) | animated 2D series | 126 | 103 | n/a | 3.1s / 22s (14%) | 85.3 | 6 | 1 | 1 | 2 (A 1, B 1; both Aabaan's own accounts) | n/a |
+| 12-11 17:31 | texts_same (REACH) | relatable list | 43 | 26 | n/a | 4.0s / 12s (33%) | 87.1 | 2 | 0 | 0 | 0 | n/a |
+
+
+Pulled 2026-12-12 03:42Z (Zernio sync 01:25Z, so 12-11 evening reels may still grow). Followers 18 (no change). Account total views 2,875 (+458 since 12-11; 0.11% of 2.5M), reach sum about 2,060. 12-11 day: 358 views / 281 reach across 5 reels, down from 551 / 447 on 12-10. Updated 12-10 figures: interior_ba 59/46, watch_ba 94/75, resto_ba 149/122, Kettle Part 1 91/72, top5_leave 96/79, Aabaan's CAN reel 140/109.
+Read 12-11: kinetic-typography lead reels were the weakest style so far (avg 63 views, skip 79-87%). Kettle Part 2 was the best reel of the day (126 views, 103 reach) and the only one with comments, a save or a share; the series is now the most consistent reach format (Part 1 91, Part 2 126). texts_same flopped (43). 11:30Z did NOT win on 12-11 (landing99_kin 45), so slot effects are smaller than content effects. Avg watch still 2.7-4.9s everywhere.
+Part 2 votes: A 1 (aabaanrg73), B 1 (aabaangr73), both Aabaan's own accounts -> tie -> Part 3 stays "we went with A" (already scheduled, no swap).
+Leads 12-12: none. No WEBSITE comments, no price questions, no new DMs (latest inbox activity is Aabaan's own reference share on 12-10).
+
+## 2026-12-13 (Sun, SATISFYING UI SHOWCASES in the premium stage.py look) scheduled 12-12 by the daily run, files pinned to commit 4440df0 (ready/d1213/, captions specs/d1213/)
+Caption rule used: first line = hook + the ask together (meets both the daily-run rule "ask in the first line" and VIEWS.md "first line = hook").
+- 08:30Z LEAD coffee_pour (coffee scroll story on laptop, 6.0s), hook "Scroll down. Watch it pour." Zernio 6b1cc8419037a87b5cf1009e
+- 11:30Z LEAD hotel_view (hotel balcony view, sunrise/day/sunset/night toggles, cropped to the view panel, 8.2s), hook "Check the view before you book." Zernio 6b1cc8519037a87b5cf100d2
+- 14:00Z REACH kettle_day4_wA (Kettle 71 Part 4/5, "we went with A" = WhatsApp order; ends with the Part 5 choice A loyalty card / B pre-order countdown, 21.3s). Zernio 6b1cc853a14080cab26ee562. Swap variants kettle_day4_vA / kettle_day4_vB (see SERIES.md).
+- 16:00Z REACH pick_room (interior room planner, 5 styles numbered 1-5 under the laptop, "Pick your room. Comment 1 to 5.", 8.1s). New format: pick-one. Zernio 6b1cc855a14080cab26ee56b
+- 18:30Z LEAD fashion_rail (boutique 3D rail, dresses -> abayas & kaftans -> open a piece, 7.6s), hook "Shop the rail like you're in the store." Zernio 6b1cc85779707dd6aaa00c99
+Footage used 12-13: coffee scroll 0->~3200 (hero, roast, shot, iced latte layers, rosetta), hotel Lagoon Room in-room/balcony + 4 times of day, interior-design 5 style cards in the living room, fashion rail dresses (Noor, Zahra, Dune, Rima) -> Abayas (Layla, Sahar) -> Sahar detail panel.
+Still unposted: fashion_ba.mp4, leads_ba.mp4 (retired-era look, probably skip now).
+Demos not yet filmed in the new look: perfume, sky-residences, restaurant, clinic-booking, real-estate.
+Env notes 12-12: storage.googleapis.com (chrome-for-testing) is now BLOCKED. Use the pre-installed Chromium instead: ln -sf /opt/pw-browsers/chromium-1243/chrome-linux64/chrome /usr/bin/google-chrome and ln -sfn /opt/npm-tools/node_modules/playwright-core /home/claude/rec/node_modules/playwright-core. compose2 needs pip install soundfile. Only 2 CPUs: run at most 2 captures at once (hotel ~3 min, coffee ~3 min, interior ~8 min, fashion ~10 min at 1440x900 dpr1).
 
 Pulled 2026-12-11 03:42Z. Followers 18 (+1 since 12-10). Account total views 2,417 (of 2.5M), total reach 1,697. 12-10 day: 551 views / 447 reach across 6 reels. Updated 12-09 figures: perfume_v3 101/69, hotel_v3 95/77, web_reel 166/129, clinic_v3 45/26, resto_reel 176/142.
 Read 12-10: the 11:30Z slot won again (resto_ba 117 reach; 12-09 web_reel 129). 05:30Z is the weakest slot two days running (69, 44). Avg watch is stuck at 3-4.5s whatever the length, skip 73-89% -> the first 2 seconds decide everything; long reels (Part 1 at 23s) just get a lower %. Kettle Part 1 was the only reel with comments: 3 x "A" (raza.in31 + Aabaan's two personal accounts aabaangr73/aabaanrg73), 0 x "B". Part 2 swapped to "You picked A" (kettle_day2_A_voted.mp4, same 14:00Z slot, post 6b1a25d3b22b1bc095ffbffe).

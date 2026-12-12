@@ -124,3 +124,7 @@ All 5 posts were re-cut with tools/hook.py (bold yellow claim from frame 1, zoom
 - 16:00Z (8pm) REACH spot_mistakes_hk, hook 'YOU HAVE 5 SECONDS'. Zernio 6b1b75760134532c0b1f3e59
 - 18:30Z (10:30pm) LEAD carrental_story_hk, hook 'WHY TOURISTS SKIP YOUR CAR RENTAL'. Zernio 6b1b7572d588f4bd6c68b11b
 The 12-13 run: judge these against 12-09..12-11 on avg watch (target over 5s) and skip rate (target under 65%), not only views.
+
+## 2026-12-12 ~09:10Z: structure sample (NOT scheduled)
+Aabaan (08:53Z): reels are too short and fast, no clear problem or solution, "just DM us" gives no reason. He asked for ONE sample first (08:56Z). Made ready/v3/res_story.mp4 (22.3s, tools/story.py, spec specs/d1212/v3/res_story.json): problem (PDF brochure) -> why it costs -> 3 steps on the residence tour -> why it works -> "Comment TOUR, we'll send you the live demo + a price". Waiting for his review; nothing swapped. Also made ready/d1213/v3/coffee_menu.mp4 (re-hooked café showcase, old short format), not used.
+Inbox 12-12: he shared 2 new references today: 08:43Z café loyalty-card reel DgxVDnPBhkA ("If I opened a coffee shop..."), 08:51Z reel id 18117577067110075 with no link or caption in the API.

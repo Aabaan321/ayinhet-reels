@@ -9,3 +9,25 @@ Common threads: a number or a business owner's problem in the first second; one 
 
 7. (12-10, from Aabaan's account) NEXIVO agency post "Your website is your first impression. Make it count." polished multi-industry showcase (real estate, clinics, SaaS). -> Agency-showcase carousel/reel of several of our concept sites, one line each.
 8. (12-10, sent from @ayinhet) Shopify store design reel for a teddy-bear brand ("Made for cuddles, designed to steal hearts"). -> E-commerce store concepts for cute/gift product brands; product-led hero, soft palette.
+
+## Full list from the @ayinhet DM thread with @aabaanrg73 (read 2026-12-12 08:47Z through Zernio GET /inbox/conversations/977658981870448/messages)
+Videos can't be watched from the run's computer (Instagram needs a login and its media host is blocked), so each entry is the reel's own caption text plus what the earlier browser review saw. 11 shares in all:
+| # | Sent (UTC) | Reel | First line / hook | CTA |
+|---|---|---|---|---|
+| A | 12-08 16:18 | DgpMeofx1R2, 3D home tour (XpertStim) | "A model flat that takes months to build. A brochure that shows nothing." | DM "3D Home" |
+| B | 12-08 18:45 | DgseAzoOPWV, restaurant QR ordering (= #1 above) | "Your waiter can't be at every table at once. Your website can." Then a story: Eric sits at table one, scans, orders, calls the waiter. | Comment CARAFE |
+| C | 12-08 18:48 | DgskLgPIjZW, jhonnypiardi (= #4) | "Day 3 of making websites till they hire me" | tags the business |
+| D | 12-08 18:54 | 360dxb post (= #2) + his note "This but for website if you had one and didn't, starting at 99 usd / 349 aed / 9999 inr" | "Same budget. Two businesses. Very different results." | WhatsApp |
+| E | 12-08 18:57 | reel 18145680409722645, no link or caption in the API (earlier review: = #5 aakashraut, client-paid 3D home) | - | - |
+| F | 12-08 18:59 | DgslQa4Ry27, 3D web designer's prompt library | "Stop explaining your vision to AI over and over and getting something else." | Comment LIBRARY |
+| G | 12-08 18:59 | reel 18080106908748645, no link or caption in the API (earlier review: = #3 cathweb or #6 wearebrand.w) | - | - |
+| H | 12-08 19:04 | DgqieerOg92, web agency | caption: "Comment WEBSITE and we'll help you create a stronger first impression" | Comment WEBSITE |
+| I | 12-10 14:25 | NEXIVO post (= #7) | "Your website is your first impression. Make it count." | DM |
+| J | 12-10 21:55 | Dfmpr1jTCsr, Shopify teddy-bear store (= #8) | "Made for cuddles, designed to steal hearts." | none |
+| K | 12-12 08:43 (NEW, sent with his "see all the reels I've sent" message) | DgxVDnPBhkA, café loyalty card | "If I opened a coffee shop, I'd never have a quiet afternoon, and not with discounts." Then: stamp card in the phone wallet, no app, "a coffee shop makes money per regular". | Comment CARD (free card) |
+
+### What the successful ones share (12-12 synthesis)
+Two families:
+1. **Problem -> fix story (A, B, D, K, and F):** line 1 is the OWNER's problem or a bold "if I ran your business" claim in plain words; then 3-4 short beats that show one feature solving it from the customer's side (scan, order, call the waiter / walk in before it's built / stamp in the wallet); then one line on why it makes money ("per regular", "works day and night"). This family has the most specific hooks and is the one we have NOT been making.
+2. **Cinematic showcase (G/cathweb, wearebrand, I, J):** the site itself is the hook, one short line, 6-8s, loops. Our stage.py reels already match this family.
+Across both: one feature per reel, not a tour; a SPECIFIC comment keyword tied to that feature (3D Home, CARAFE, CARD, LIBRARY), often with something free; captions read like a spoken script (short lines); industry named in the first line; founder face in 2 of 11 (C, E).

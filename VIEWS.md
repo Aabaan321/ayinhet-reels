@@ -6,6 +6,16 @@ Written 2026-12-11 after Aabaan asked for 1,000-2,000 views on every reel. Rules
 - Best reach so far: the two brand teasers (178, 251 reach) and the animated 2D stories (119-142). The 05:30Z slot was the worst three days running.
 - At 18 followers, nearly every view is a non-follower test audience. Instagram shows a new reel to a small batch, then widens it only if that batch watches past the first seconds, rewatches and SENDS it. Sends (DM shares) are the strongest signal for reaching non-followers; likes barely matter.
 
+## THE STRUCTURE (core rule, Aabaan 12-12 08:53Z, his words: "they explain the problem, the solution... when you make it, it's very short, I don't understand anything... just DM us, why are they going to message us?")
+Every lead reel tells a story and runs to the end. 18-25 seconds, never a 6-8s flash. Build it with `tools/story.py spec.json out.mp4` (spec example: specs/d1212/v3/res_story.json):
+1. **The problem** (3-4s): the owner's problem in plain words, with the problem on screen (a plain PDF, a flat shop page, a catalogue that says "price on request": specs/problem_mocks/). Bold first-person opener works ("If I sold off-plan flats, I'd never send a PDF.", modeled on his 12-12 coffee-shop reference).
+2. **Why it costs them** (3s): one sentence on what they lose.
+3. **The fix, step by step** (8-10s): the real demo, 2-3 steps, one caption per step ("Step 1: they open your website and tap Start the tour."). Slow the footage (rate 0.8-0.85) so each step is readable.
+4. **Why it works** (3s): the payoff, true and with no invented numbers.
+5. **Comment KEYWORD + what they get** (3.5s): a concrete reason, e.g. "We'll send you this live demo to try on your phone, plus a price for your project." Never a bare "DM us".
+Readability: every caption on screen at least 2.8s, at most ~16 words; headlines at most 7 words a line; nothing flashes by.
+Status 12-12 09:10Z: sample res_story.mp4 sent to Aabaan for review. Do NOT roll this out to scheduled posts until he approves the sample; then remake the remaining lead reels this way.
+
 ## The look (quality bar, set 12-12 after Aabaan said the reels "look very bad")
 Retired: the purple 2D line-art stories, kinetic-text reels and the yellow hook.py block. They read as cheap and AI-made. Every new reel must look like it came from a studio:
 - **Real footage of our real 3D demo sites** (ayinhet.com/demos), filmed in a real browser with `tools/cap2.mjs` (desktop 1440x900, dpr 1), then staged with `tools/stage.py`: dark brand stage (void/night/violet), laptop or phone, screen light spill, floor reflection, grain, slow camera push-in, Sora headline with a lavender-to-peach accent line, Geist small type, Ayinhet mark at the bottom.
@@ -23,6 +33,13 @@ Instagram and YouTube can't be opened from the run's computer, so these come fro
 3. **"Rate this website from 1 to 10."** Gorgeous scroll story, comment a number. Reach.
 4. **"Your product deserves a website like this."** Product brand sites (soda, perfume, watch). Lead.
 5. **Kettle 71 build series** keeps its own look until Part 5.
+6. **Problem -> fix story (added 12-12 from Aabaan's reference reels, REFERENCES.md "Full list", A/B/D/K). The one we were missing.** Same stage.py look, but the headline is the owner's problem and the reel walks through ONE feature in 3 beats, with a short on-screen line per beat (use --sub, or render 3 segments and concat), 8-11s:
+   - Line 1 (frame 0): the owner's problem in their words. "Your waiter can't be at every table." / "Buyers can't visit a flat that isn't built." / "Guests book the hotel with the better view." / "Your regulars forget you after one visit."
+   - Beats: the customer does the thing on the real demo (scan and order / walk in / switch sunset to night / get the stamp).
+   - Payoff line: why it earns money, true and with no invented numbers ("Every table can order at once.").
+   - Caption reads like a spoken script, short lines, same order.
+   From 12-14: at least 2 of the 3 lead reels a day use this format; showcase (1, 2, 4) fills the rest. Judge after 3 days on avg watch, sends and keyword comments.
+7. **"If I ran a [business], I'd ..." (reference K).** Bold first-person idea for one industry, then the feature on the demo. Good fit for café, salon, clinic, gym. Only offer something FREE if Aabaan has said yes to that offer.
 Unused demo sites still to film: perfume, hotel, coffee, interior-design, sky-residences, restaurant, fashion, clinic-booking.
 
 ## Every reel, every day (the daily run does all of this)
@@ -32,9 +49,9 @@ Unused demo sites still to film: perfume, hotel, coffee, interior-design, sky-re
    Hook text rules: 2-3 short lines, a tension or a challenge the viewer recognises ("\"DM for prices\" is costing your gym members", "You have 5 seconds", "Why tourists skip your car rental"). It must be true to the reel. No invented numbers or results. Never a slow intro, logo, "Part 3." alone or a greeting.
 2. **Under 12 seconds where you can.** Avg watch is 3-5s; a 9-11s reel that people finish and rewatch beats an 18s one. New reels: cut the story to the problem, the fix, the payoff. Keep the CTA end card to about 1.5s.
 3. **Loop.** Make the last frame flow back into the first (same background, the hook line answered at the end) so the replay is seamless.
-4. **Caption first line = the hook, as searchable words** (Instagram search reads captions). The "Comment WEBSITE" ask goes in the 2nd or 3rd paragraph, not the first line. 3-5 specific hashtags.
+4. **Caption first line = the hook, as searchable words** (Instagram search reads captions), naming the industry. Lead reels may put the keyword ask in the first line right after the hook. 3-5 specific hashtags.
 5. **Ask for the send, not the like.** One line like "Send this to a salon owner who misses calls all day." on every reel.
-6. **One clear interaction.** Lead reels: Comment WEBSITE. Reach reels: comment a number / A or B.
+6. **One clear interaction, with a specific keyword.** Lead reels: one word tied to that reel's feature, like the references do (TOUR, VIEW, CAFE, RAIL, MENU), written as "Comment VIEW and we'll send you a quote for your hotel." Log the keyword next to the reel in POSTED.md, and when checking leads count WEBSITE and every keyword in use. Reach reels: comment a number / A or B.
 
 ## Posting times (UTC, Dubai = UTC+4)
 - Do NOT use 05:30Z (9:30am Dubai). Weakest slot three days running.

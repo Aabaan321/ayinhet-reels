@@ -1,0 +1,10 @@
+{"device":"laptop","eyebrow":"Concept site · Dubai residences",
+ "scenes":[
+  {"frames":"/home/claude/work/cap/p_brochure","start":0,"n":110,"label":"The problem","head":"If I sold off-plan flats,|I'd never send a PDF.","accent":2,"cap":"Buyers can't visit a flat that isn't built, so most get a 24-page brochure."},
+  {"frames":"same","n":70,"hold_last":0.8,"label":"Why it costs you","head":"Nobody falls in love|with a floor plan.","accent":2,"cap":"Buyers can't picture living there, so they wait or keep looking."},
+  {"frames":"/home/claude/work/cap/res","start":0,"n":14,"hold_last":1.9,"label":"The fix","head":"Let them walk in|from their phone.","accent":2,"cap":"Step 1: they open your website and tap Start the tour."},
+  {"frames":"/home/claude/work/cap/res","start":36,"n":84,"rate":0.85,"label":"The fix","head":"Let them walk in|from their phone.","accent":2,"cap":"Step 2: they walk room to room and look around every corner."},
+  {"frames":"same","n":80,"rate":0.85,"label":"The fix","head":"Let them walk in|from their phone.","accent":2,"cap":"Step 3: they see where they are on the plan, then tap Enquire."},
+  {"frames":"same","n":34,"hold_last":1.9,"label":"Why it works","head":"Your flat is open|day and night.","accent":2,"cap":"Every buyer, in any city, can walk through it before they ever call you."},
+  {"frames":"/home/claude/work/cap/res","start":233,"n":1,"hold_last":3.6,"label":"Want this for your project?","head":"Comment TOUR","accent":1,"cap":"We'll send you this live demo to try on your phone, plus a price for your project."}
+ ]}

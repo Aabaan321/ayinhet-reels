@@ -130,3 +130,4 @@ Aabaan (08:53Z): reels are too short and fast, no clear problem or solution, "ju
 Inbox 12-12: he shared 2 new references today: 08:43Z café loyalty-card reel DgxVDnPBhkA ("If I opened a coffee shop..."), 08:51Z reel id 18117577067110075 with no link or caption in the API.
 
 - 12-12 ~09:30Z: sample #2 ready/v4/offplan_vo.mp4 (voiceover, 35s) sent for review. Not scheduled. Today's 11:30Z/16:00Z/18:30Z reels untouched.
+- 12-12 ~09:55Z: sample #3 ready/v4/offplan_vo3.mp4 sent for review. Not scheduled.

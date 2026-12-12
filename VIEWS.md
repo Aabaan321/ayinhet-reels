@@ -9,7 +9,8 @@ Written 2026-12-11 after Aabaan asked for 1,000-2,000 views on every reel. Rules
 ## VOICEOVER RULE (Aabaan 12-12 09:09Z rejected the silent story sample)
 - Every story reel is voiceover-led: the voice starts in the first frame and tells the whole problem -> why it costs -> fix -> ask, first person ("If I sold off-plan flats, I'd never...").
 - Built with tools/compose3.py (Kokoro voice af_heart, free and local; Sora sentence-case captions on a soft shade; problem shots greyed; vignette + grain; warm music under the voice).
-- Sample: ready/v4/offplan_vo.mp4 (35s). Not rolled out until he approves it.
+- Sample 2: ready/v4/offplan_vo.mp4 (35s): "ok but I want it even better".
+- Sample 3: ready/v4/offplan_vo3.mp4 (34s) with tools/compose4.py: animated hook with a strike on the key word, per-beat voice speed, word-reveal captions with a violet pill on the spoken word, zoom-blur ease on cuts, whoosh on cuts, UI taps, key clicks, music muffled until the reveal then opens. Problem shown as a buyer chat going quiet after the PDF. Not rolled out until he approves.
 
 ## THE STRUCTURE (core rule, Aabaan 12-12 08:53Z, his words: "they explain the problem, the solution... when you make it, it's very short, I don't understand anything... just DM us, why are they going to message us?")
 Every lead reel tells a story and runs to the end. 18-25 seconds, never a 6-8s flash. Build it with `tools/story.py spec.json out.mp4` (spec example: specs/d1212/v3/res_story.json):

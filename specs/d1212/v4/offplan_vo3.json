@@ -1,0 +1,123 @@
+{
+ "voice": "af_heart",
+ "speed": 1.08,
+ "style": "warm",
+ "bpm": 100,
+ "beats": [
+  {
+   "say": "If I sold off-plan flats in Dubai, I would never send a PDF brochure again.",
+   "src": "/home/claude/work/v2/br2.mp4",
+   "start": 0,
+   "rate": 1.0,
+   "grey": true,
+   "speed": 1.1,
+   "head": "Off-plan developers,|stop sending PDFs",
+   "accent": [
+    "pdfs",
+    "pdf"
+   ]
+  },
+  {
+   "say": "Here's why. Nobody falls in love with a floor plan.",
+   "src": "/home/claude/work/v2/br2.mp4",
+   "start": "cont",
+   "grey": true,
+   "speed": 1.04,
+   "accent": [
+    "love"
+   ],
+   "end": 8.0
+  },
+  {
+   "say": "Buyers can't picture living there. So they wait. Or they buy somewhere else.",
+   "src": "/home/claude/work/v2/chat.mp4",
+   "start": 0.2,
+   "end": 6.9,
+   "grey": false,
+   "speed": 1.06,
+   "accent": [
+    "wait."
+   ],
+   "cap_y": 1530
+  },
+  {
+   "say": "So I'd put the whole flat on my website.",
+   "src": "/home/claude/work/v2/res_m.mp4",
+   "start": 0.2,
+   "rate": 0.7,
+   "flash": true,
+   "speed": 1.1,
+   "accent": [
+    "whole",
+    "flat"
+   ]
+  },
+  {
+   "say": "One tap, and they're standing inside.",
+   "src": "/home/claude/work/v2/res_m.mp4",
+   "start": 1.6,
+   "end": 5.4,
+   "speed": 1.12,
+   "taps": [
+    0.2
+   ],
+   "accent": [
+    "inside."
+   ]
+  },
+  {
+   "say": "They walk into the living room. They check the sea view.",
+   "src": "/home/claude/work/v2/res_m.mp4",
+   "start": 6.4,
+   "end": 11.0,
+   "speed": 1.12,
+   "accent": [
+    "sea",
+    "view."
+   ]
+  },
+  {
+   "say": "They pick their floor, see the price,",
+   "src": "/home/claude/work/v2/res_pick.mp4",
+   "start": 6.9,
+   "end": 9.3,
+   "speed": 1.12,
+   "taps": [
+    0.3
+   ],
+   "accent": [
+    "price,"
+   ]
+  },
+  {
+   "say": "and enquire on that exact home.",
+   "src": "/home/claude/work/v2/res_pick.mp4",
+   "start": 3.9,
+   "end": 6.3,
+   "speed": 1.12,
+   "accent": [
+    "exact",
+    "home."
+   ]
+  },
+  {
+   "say": "A show flat takes months to build. This one is open day and night, for buyers anywhere in the world.",
+   "src": "/home/claude/work/v2/res_m.mp4",
+   "start": 14.3,
+   "end": 17.5,
+   "speed": 1.08,
+   "accent": [
+    "day",
+    "night,"
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment TOUR, and we'll send you this live demo to try on your phone, plus a price for your project.",
+  "speak": "Comment tour, and we'll send you this live demo to try on your phone, plus a price for your project.",
+  "speed": 1.06,
+  "title": "Want this for your project?",
+  "typed": "TOUR",
+  "foot": "Live demo + a price \u00b7 ayinhet.com"
+ }
+}

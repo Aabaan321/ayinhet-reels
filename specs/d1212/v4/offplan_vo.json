@@ -1,0 +1,97 @@
+{
+ "voice": "af_heart",
+ "speed": 1.05,
+ "style": "warm",
+ "bpm": 96,
+ "beats": [
+  {
+   "say": "If I sold off-plan flats in Dubai, I'd never send another PDF brochure.",
+   "src": "/home/claude/work/v2/br2.mp4",
+   "start": 0,
+   "rate": 0.9,
+   "grey": true,
+   "head": "Off-plan developers,|stop sending PDFs",
+   "accent": [
+    "pdf"
+   ]
+  },
+  {
+   "say": "Nobody falls in love with a floor plan. So buyers wait, or buy from someone else.",
+   "src": "/home/claude/work/v2/br2.mp4",
+   "start": "cont",
+   "end": 8.0,
+   "grey": true,
+   "accent": [
+    "love",
+    "wait,"
+   ]
+  },
+  {
+   "say": "So I'd put the whole flat on my website.",
+   "src": "/home/claude/work/v2/res_m.mp4",
+   "start": 0,
+   "rate": 0.8,
+   "flash": true,
+   "accent": [
+    "whole",
+    "flat"
+   ]
+  },
+  {
+   "say": "They tap start the tour, and they're standing inside.",
+   "src": "/home/claude/work/v2/res_m.mp4",
+   "start": 1.8,
+   "end": 5.6,
+   "accent": [
+    "inside."
+   ]
+  },
+  {
+   "say": "They look around, walk into the living room, and check the sea view.",
+   "src": "/home/claude/work/v2/res_m.mp4",
+   "start": 6.4,
+   "end": 11.0,
+   "accent": [
+    "sea",
+    "view."
+   ]
+  },
+  {
+   "say": "Then they pick their floor and see the price,",
+   "src": "/home/claude/work/v2/res_pick.mp4",
+   "start": 6.9,
+   "end": 9.3,
+   "accent": [
+    "floor",
+    "price,"
+   ]
+  },
+  {
+   "say": "and enquire about that exact home, in one tap.",
+   "src": "/home/claude/work/v2/res_pick.mp4",
+   "start": 3.9,
+   "end": 6.3,
+   "accent": [
+    "one",
+    "tap."
+   ]
+  },
+  {
+   "say": "A show flat takes months to build. This one is open day and night, for buyers in any city.",
+   "src": "/home/claude/work/v2/res_m.mp4",
+   "start": 14.3,
+   "end": 17.5,
+   "accent": [
+    "day",
+    "night,"
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment TOUR, and we'll send you this live demo to try on your phone, plus a price for your project.",
+  "speak": "Comment tour, and we'll send you this live demo to try on your phone, plus a price for your project.",
+  "title": "Want this for your project?",
+  "typed": "TOUR",
+  "foot": "Live demo + a price \u00b7 ayinhet.com"
+ }
+}

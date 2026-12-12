@@ -6,6 +6,11 @@ Written 2026-12-11 after Aabaan asked for 1,000-2,000 views on every reel. Rules
 - Best reach so far: the two brand teasers (178, 251 reach) and the animated 2D stories (119-142). The 05:30Z slot was the worst three days running.
 - At 18 followers, nearly every view is a non-follower test audience. Instagram shows a new reel to a small batch, then widens it only if that batch watches past the first seconds, rewatches and SENDS it. Sends (DM shares) are the strongest signal for reaching non-followers; likes barely matter.
 
+## VOICEOVER RULE (Aabaan 12-12 09:09Z rejected the silent story sample)
+- Every story reel is voiceover-led: the voice starts in the first frame and tells the whole problem -> why it costs -> fix -> ask, first person ("If I sold off-plan flats, I'd never...").
+- Built with tools/compose3.py (Kokoro voice af_heart, free and local; Sora sentence-case captions on a soft shade; problem shots greyed; vignette + grain; warm music under the voice).
+- Sample: ready/v4/offplan_vo.mp4 (35s). Not rolled out until he approves it.
+
 ## THE STRUCTURE (core rule, Aabaan 12-12 08:53Z, his words: "they explain the problem, the solution... when you make it, it's very short, I don't understand anything... just DM us, why are they going to message us?")
 Every lead reel tells a story and runs to the end. 18-25 seconds, never a 6-8s flash. Build it with `tools/story.py spec.json out.mp4` (spec example: specs/d1212/v3/res_story.json):
 1. **The problem** (3-4s): the owner's problem in plain words, with the problem on screen (a plain PDF, a flat shop page, a catalogue that says "price on request": specs/problem_mocks/). Bold first-person opener works ("If I sold off-plan flats, I'd never send a PDF.", modeled on his 12-12 coffee-shop reference).

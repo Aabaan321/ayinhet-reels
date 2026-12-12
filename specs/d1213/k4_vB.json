@@ -1,0 +1,77 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "dark",
+ "bpm": 116,
+ "beats": [
+  {
+   "say": "Part four. Where does your order go?",
+   "accent": [
+    "four",
+    "order"
+   ]
+  },
+  {
+   "say": "You picked B. A live kitchen screen.",
+   "accent": [
+    "went",
+    "picked",
+    "whatsapp",
+    "kitchen"
+   ]
+  },
+  {
+   "say": "Place the order.",
+   "accent": [
+    "order"
+   ],
+   "flash": true
+  },
+  {
+   "say": "It pops up on the kitchen screen.",
+   "accent": [
+    "kitchen"
+   ]
+  },
+  {
+   "say": "Tap it. Brewing. The customer gets a ping.",
+   "accent": [
+    "brewing",
+    "ping"
+   ]
+  },
+  {
+   "say": "No phone calls. Nothing on a napkin.",
+   "accent": [
+    "calls",
+    "napkin"
+   ]
+  },
+  {
+   "say": "Part five. How do we launch?",
+   "accent": [
+    "five",
+    "launch"
+   ],
+   "flash": true
+  },
+  {
+   "say": "A. A loyalty card.",
+   "accent": [
+    "loyalty"
+   ]
+  },
+  {
+   "say": "B. A pre-order countdown.",
+   "accent": [
+    "countdown"
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment A or B. We build the winner.",
+  "title": "Comment A or B. We build the winner.",
+  "typed": "A or B",
+  "foot": "Part 5 tomorrow \u00b7 Kettle 71 is a concept brand"
+ }
+}

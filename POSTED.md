@@ -1,5 +1,6 @@
 # Posted / scheduled reels (@ayinhet)
 >>> READ VIEWS.md FIRST (since 2026-12-11): every reel goes through tools/hook.py before scheduling, new posting slots (no 05:30Z), caption first line = hook, ask for the send. <<<
+>>> 12-14 RUN (Mon): 4 of today's 5 slots are ALREADY SCHEDULED by Aabaan's request (12-13 10:05Z). Make and schedule ONLY the 14:00Z Kettle Part 5 (see SERIES.md). Do NOT add posts at 08:30Z, 11:30Z, 16:00Z or 18:30Z and do not change these four: 08:30Z cafe (Zernio 6b1e6dd0a6cc656570301e1f), 11:30Z hotel (6b1e6de20a5304b577ed7167), 16:00Z interior (6b1e6de5a6cc656570301e45), 18:30Z fashion (6b1e6de70a5304b577ed717d), all ready/d1213/v5 pinned to 7b5e00a. <<<
 - 2026-12-08 real estate 3D site (user's own video)
 - 2026-12-08 cafe (Ember) - coffee_v2
 - 2026-12-09 (all v3: new music, animated comment-box ending) scheduled: 05:30Z perfume_v3, 09:00Z hotel_v3, 11:30Z web_reel (cafe vs no website, from $99), 14:00Z clinic_v3, 17:30Z resto_reel. Old v2 schedules for perfume/hotel/clinic were cancelled. coffee_v3 made but NOT posted (coffee_v2 already posted 12-08).
@@ -143,3 +144,5 @@ Same Zernio post ids, updated in place with PUT. Built with tools/compose4.py (V
 Aabaan (22:08Z) asked for Sunday's 5 reels made properly; (22:31Z) strong captions, and hide the like count on each reel (Zernio/Graph API can't set that, he taps ••• > Hide like count in the app after it posts).
 Remakes in ready/d1213/v5 (specs + captions in specs/d1213/v5): cafe.mp4 (CAFE), hotel.mp4 (VIEW), interior.mp4 (reach, comment 1-5), fashion.mp4 (RAIL). Kettle Part 4 stays kettle_day4_wA.mp4 (Part 3's only vote was from @ayinhet itself).
 The scheduled Dec 13 Zernio posts are still the OLD versions. Do NOT swap or change them until he says yes in the thread; the thread that made these does the swap.
+
+- 12-13 10:05Z: Aabaan (10:04Z) kept Sunday's posts as originally scheduled and asked for the v5 remakes TOMORROW. Scheduled Mon 12-14: 08:30Z cafe (CAFE) 6b1e6dd0a6cc656570301e1f, 11:30Z hotel (VIEW) 6b1e6de20a5304b577ed7167, 16:00Z interior (1-5) 6b1e6de5a6cc656570301e45, 18:30Z fashion (RAIL) 6b1e6de70a5304b577ed717d. Captions from specs/d1213/v5/cap_*.txt. 14:00Z left for Kettle Part 5. He hides the like count by hand after each posts.

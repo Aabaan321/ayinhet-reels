@@ -150,3 +150,6 @@ The scheduled Dec 13 Zernio posts are still the OLD versions. Do NOT swap or cha
 ## 2026-12-14 13:52-13:54Z: HIRING stories (Aabaan OK'd at 13:49Z)
 5 Instagram stories posted now via Zernio (platformSpecificData contentType "story"), files ready/hiring/*.jpg pinned to e24b917. No stickers (API can't add them). Zernio ids: 6b1ff478a9b1e81f7f9c24db, 6b1ff4a55d1c1e0a527808b7, 6b1ff4c94ffc7a3cbf1325d7, 6b1ff4f24c9f29effd1d9cac, 6b1ff51a2293d480d7f973e7. All status published.
 Hiring reel (comment HIRING) made, waiting on his OK before scheduling for 12-15. Not scheduled.
+
+## 2026-12-15 06:00Z (10 AM Dubai): HIRING v2 "Tag a friend" (Blender + Video Studio; Aabaan's go-ahead 12-14 18:06Z to schedule the hiring reels for 12-15)
+Zernio id 6b204ce7203f43a154ea1b0a, scheduled. Media ready/hiring/v2/tag_a_friend.mp4 pinned to 305b14e. Caption: /mnt/project-files/hiring/final/t2_friend_caption.txt. Like count: he hides it in the app (API can't). Comments on.

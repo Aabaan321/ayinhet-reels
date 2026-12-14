@@ -153,3 +153,6 @@ Hiring reel (comment HIRING) made, waiting on his OK before scheduling for 12-15
 
 ## 2026-12-15 06:00Z (10 AM Dubai): HIRING v2 "Tag a friend" (Blender + Video Studio; Aabaan's go-ahead 12-14 18:06Z to schedule the hiring reels for 12-15)
 Zernio id 6b204ce7203f43a154ea1b0a, scheduled. Media ready/hiring/v2/tag_a_friend.mp4 pinned to 305b14e. Caption: /mnt/project-files/hiring/final/t2_friend_caption.txt. Like count: he hides it in the app (API can't). Comments on.
+
+## 2026-12-15 08:00Z (12 PM Dubai): HIRING v2 "Strangers" (Blender + Video Studio v2 pass; same go-ahead)
+Zernio id 6b2079f0f546e61834ed5743, scheduled. Media ready/hiring/v2/strangers.mp4 pinned to 3123c77. Caption: /mnt/project-files/hiring/final/r5_strangers_caption.txt. Like count hidden by him in the app.

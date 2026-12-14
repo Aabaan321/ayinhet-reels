@@ -146,3 +146,7 @@ Remakes in ready/d1213/v5 (specs + captions in specs/d1213/v5): cafe.mp4 (CAFE),
 The scheduled Dec 13 Zernio posts are still the OLD versions. Do NOT swap or change them until he says yes in the thread; the thread that made these does the swap.
 
 - 12-13 10:05Z: Aabaan (10:04Z) kept Sunday's posts as originally scheduled and asked for the v5 remakes TOMORROW. Scheduled Mon 12-14: 08:30Z cafe (CAFE) 6b1e6dd0a6cc656570301e1f, 11:30Z hotel (VIEW) 6b1e6de20a5304b577ed7167, 16:00Z interior (1-5) 6b1e6de5a6cc656570301e45, 18:30Z fashion (RAIL) 6b1e6de70a5304b577ed717d. Captions from specs/d1213/v5/cap_*.txt. 14:00Z left for Kettle Part 5. He hides the like count by hand after each posts.
+
+## 2026-12-14 13:52-13:54Z: HIRING stories (Aabaan OK'd at 13:49Z)
+5 Instagram stories posted now via Zernio (platformSpecificData contentType "story"), files ready/hiring/*.jpg pinned to e24b917. No stickers (API can't add them). Zernio ids: 6b1ff478a9b1e81f7f9c24db, 6b1ff4a55d1c1e0a527808b7, 6b1ff4c94ffc7a3cbf1325d7, 6b1ff4f24c9f29effd1d9cac, 6b1ff51a2293d480d7f973e7. All status published.
+Hiring reel (comment HIRING) made, waiting on his OK before scheduling for 12-15. Not scheduled.

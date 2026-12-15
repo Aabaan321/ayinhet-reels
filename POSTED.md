@@ -198,3 +198,6 @@ All voiceover am_michael via tools/compose2.py (now takes per-beat "cap_y" and "
 - 18:30Z LEAD clinic_book (16.3s): experiment, clinic booking flow inside a phone mockup on the brand stage; VO "If I ran a clinic, I'd never make patients call to book". Ask WEBSITE (clinic). Zernio 6b20c01bb3ffa05d530ff56f
 Footage used 12-16: restaurant 3D card (4 dishes), real-estate tower -> floor 18 -> 18C -> night, clinic-booking whitening / Dr Sara / Thu 17 16:15 / form / confirmed.
 Demos not yet filmed in the phone look: perfume (Aabaan posted his own 12-13), sky-residences, real-estate walk/lift (the "Walk the home" click fails in cap2; needs a js click).
+
+## 2026-12-15 16:00Z (8 PM Dubai): HIRING v2 "Easy money" (no pay amounts; Blender + Video Studio v2; same go-ahead)
+Zernio id 6b20d90d0c2eba32b2eb9538, scheduled. Media ready/hiring/v2/easy_money.mp4 pinned to 9f10746. Caption: /mnt/project-files/hiring/final/em1_easy_money_caption.txt. Like count hidden by him in the app.

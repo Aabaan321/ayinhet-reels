@@ -201,3 +201,6 @@ Demos not yet filmed in the phone look: perfume (Aabaan posted his own 12-13), s
 
 ## 2026-12-15 16:00Z (8 PM Dubai): HIRING v2 "Easy money" (no pay amounts; Blender + Video Studio v2; same go-ahead)
 Zernio id 6b20d90d0c2eba32b2eb9538, scheduled. Media ready/hiring/v2/easy_money.mp4 pinned to 9f10746. Caption: /mnt/project-files/hiring/final/em1_easy_money_caption.txt. Like count hidden by him in the app.
+
+## 2026-12-15 18:00Z (10 PM Dubai): HIRING v2 "One call" (no pay amounts; Blender + Video Studio v2; same go-ahead)
+Zernio id 6b20d9e78f49f866d684d018, scheduled. Media ready/hiring/v2/one_call.mp4 pinned to 50f96cd. Caption: /mnt/project-files/hiring/final/em2_one_call_caption.txt. Like count hidden by him in the app.

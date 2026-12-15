@@ -162,3 +162,6 @@ Zernio id 6b208b3c089b54882c8a6484, scheduled. Media ready/hiring/v2/right_answe
 
 ## 2026-12-15 12:00Z (4 PM Dubai): HIRING v2 "Hate phone calls" (Blender + Video Studio v2 pass; same go-ahead)
 Zernio id 6b20917c20048060fd52b39f, scheduled. Media ready/hiring/v2/hate_calls.mp4 pinned to f7042bf. Caption: /mnt/project-files/hiring/final/r1_hiring_caption.txt. Like count hidden by him in the app.
+
+## 2026-12-15 14:00Z (6 PM Dubai): HIRING v2 "Phone all day" (Blender + Video Studio v2 pass; same go-ahead)
+Zernio id 6b209a835c808473b1035d1b, scheduled. Media ready/hiring/v2/phone_all_day.mp4 pinned to 04164d8. Caption: /mnt/project-files/hiring/final/r3_phone_caption.txt. Like count hidden by him in the app.

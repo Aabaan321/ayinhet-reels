@@ -188,3 +188,13 @@ Zernio id 6b20917c20048060fd52b39f, scheduled. Media ready/hiring/v2/hate_calls.
 
 ## 2026-12-15 14:00Z (6 PM Dubai): HIRING v2 "Phone all day" (Blender + Video Studio v2 pass; same go-ahead)
 Zernio id 6b209a835c808473b1035d1b, scheduled. Media ready/hiring/v2/phone_all_day.mp4 pinned to 04164d8. Caption: /mnt/project-files/hiring/final/r3_phone_caption.txt. Like count hidden by him in the app.
+
+## 2026-12-16 (Wed) scheduled 12-15 by the daily run; files pinned to commit 2a6f229 (ready/d1216/, captions specs/d1216/cap_*.txt)
+All voiceover am_michael via tools/compose2.py (now takes per-beat "cap_y" and "head_y"), tools/music.py, burned word captions, comment-box end. Phone captures with tools/cap2.mjs (new "js" action), fps 20, dpr 2.
+- 08:30Z LEAD menu3d (20.3s): satisfying showcase, the winning style (coffee_pour 696). Restaurant demo cropped to the 3D dish card: croissant, carrot cake, strawberry cake, olives turning. Ask WEBSITE (café). Zernio 6b20c0046f4f3bfe48ebe14c
+- 11:30Z LEAD offplan_tower (21.3s): VO problem->fix ("If I sold off-plan flats, I'd never send buyers a PDF"), real-estate demo: tap floor 18 -> flats with prices -> Apartment 18C details -> night mode. Ask WEBSITE (project). Zernio 6b20c014bafb24699f23a570
+- 14:00Z REACH kettle_day5_wA (23.3s): Kettle 71 Part 5/5, "we went with A" (loyalty card), prices as on the site, ends with the Series 2 choice A salon / B gym. Zernio 6b20c017b3ffa05d530ff54a
+- 16:00Z REACH guess_business (22.2s): NEW format "Guess the business from one close-up", 3 rounds (clinic, café, off-plan tower), comment 0-3. Zernio 6b20c018b3ffa05d530ff555
+- 18:30Z LEAD clinic_book (16.3s): experiment, clinic booking flow inside a phone mockup on the brand stage; VO "If I ran a clinic, I'd never make patients call to book". Ask WEBSITE (clinic). Zernio 6b20c01bb3ffa05d530ff56f
+Footage used 12-16: restaurant 3D card (4 dishes), real-estate tower -> floor 18 -> 18C -> night, clinic-booking whitening / Dr Sara / Thu 17 16:15 / form / confirmed.
+Demos not yet filmed in the phone look: perfume (Aabaan posted his own 12-13), sky-residences, real-estate walk/lift (the "Walk the home" click fails in cap2; needs a js click).

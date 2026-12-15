@@ -156,3 +156,6 @@ Zernio id 6b204ce7203f43a154ea1b0a, scheduled. Media ready/hiring/v2/tag_a_frien
 
 ## 2026-12-15 08:00Z (12 PM Dubai): HIRING v2 "Strangers" (Blender + Video Studio v2 pass; same go-ahead)
 Zernio id 6b2079f0f546e61834ed5743, scheduled. Media ready/hiring/v2/strangers.mp4 pinned to 3123c77. Caption: /mnt/project-files/hiring/final/r5_strangers_caption.txt. Like count hidden by him in the app.
+
+## 2026-12-15 10:00Z (2 PM Dubai): HIRING v2 "Right answer" (Blender + Video Studio v2 pass; same go-ahead)
+Zernio id 6b208b3c089b54882c8a6484, scheduled. Media ready/hiring/v2/right_answer.mp4 pinned to 3217aa7. Caption: /mnt/project-files/hiring/final/r4_answer_caption.txt. Like count hidden by him in the app.

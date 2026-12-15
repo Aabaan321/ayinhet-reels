@@ -204,3 +204,8 @@ Zernio id 6b20d90d0c2eba32b2eb9538, scheduled. Media ready/hiring/v2/easy_money.
 
 ## 2026-12-15 18:00Z (10 PM Dubai): HIRING v2 "One call" (no pay amounts; Blender + Video Studio v2; same go-ahead)
 Zernio id 6b20d9e78f49f866d684d018, scheduled. Media ready/hiring/v2/one_call.mp4 pinned to 50f96cd. Caption: /mnt/project-files/hiring/final/em2_one_call_caption.txt. Like count hidden by him in the app.
+
+## Dec 15 2026 (13:03Z) short hiring reels, AI label on
+- 2026-12-16 06:00Z (10 AM Dubai) phone_job.mp4, Zernio 6b213a6e7ebe69074724b1fb, isAiGenerated true, commit c55c6f0
+- 2026-12-17 06:00Z (10 AM Dubai) next_notification.mp4, Zernio 6b213a7b7ebe69074724b230, isAiGenerated true, commit c55c6f0
+- isAiGenerated set on today's phone_all_day (14Z), easy_money (16Z), one_call (18Z); #ayinhet removed from their captions at 10:43Z

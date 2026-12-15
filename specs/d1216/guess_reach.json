@@ -1,0 +1,95 @@
+{
+ "voice": "am_michael",
+ "speed": 1.12,
+ "style": "dark",
+ "bpm": 128,
+ "beats": [
+  {
+   "say": "Guess the business from one close-up. Three rounds.",
+   "src": "/home/claude/work/guess/intro.mp4",
+   "start": 0.0,
+   "end": 4.2,
+   "head": "Guess the business",
+   "accent": [
+    "guess",
+    "close-up."
+   ]
+  },
+  {
+   "say": "Round one.",
+   "gap": 1.5,
+   "src": "/home/claude/work/guess/r0.mp4",
+   "start": 0.0,
+   "end": 3.2,
+   "head": "Round 1 of 3",
+   "accent": [
+    "one."
+   ]
+  },
+  {
+   "say": "A dental clinic. Patients book online.",
+   "src": "/home/claude/work/guess/r0.mp4",
+   "start": 3.2,
+   "end": 6.8,
+   "flash": true,
+   "cap_y": 1500,
+   "accent": [
+    "dental",
+    "online."
+   ]
+  },
+  {
+   "say": "Round two.",
+   "gap": 1.5,
+   "src": "/home/claude/work/guess/r1.mp4",
+   "start": 0.0,
+   "end": 3.2,
+   "head": "Round 2 of 3",
+   "accent": [
+    "two."
+   ]
+  },
+  {
+   "say": "A caf\u00e9. The croissant turns in 3D.",
+   "src": "/home/claude/work/guess/r1.mp4",
+   "start": 3.2,
+   "end": 6.8,
+   "flash": true,
+   "cap_y": 880,
+   "accent": [
+    "caf\u00e9.",
+    "3d."
+   ]
+  },
+  {
+   "say": "Round three. This one's hard.",
+   "gap": 1.3,
+   "src": "/home/claude/work/guess/r2.mp4",
+   "start": 0.0,
+   "end": 3.2,
+   "head": "Round 3 of 3",
+   "accent": [
+    "hard."
+   ]
+  },
+  {
+   "say": "An off-plan tower. The gold windows are flats for sale.",
+   "src": "/home/claude/work/guess/r2.mp4",
+   "start": 3.2,
+   "end": 6.8,
+   "flash": true,
+   "cap_y": 700,
+   "accent": [
+    "tower.",
+    "gold"
+   ]
+  }
+ ],
+ "end": {
+  "say": "How many did you get? Comment 0 to 3.",
+  "speak": "How many did you get? Comment zero to three.",
+  "title": "How many did you get? Comment 0 to 3.",
+  "typed": "3",
+  "foot": "All three are concept sites we built \u00b7 ayinhet.com"
+ }
+}

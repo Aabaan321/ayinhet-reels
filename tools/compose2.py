@@ -73,7 +73,7 @@ def draw_text_stroke(d, xy, txt, f, fill, stroke=8):
     d.text(xy, txt, font=f, fill=fill, stroke_width=stroke, stroke_fill=(0, 0, 0, 255))
 
 
-def caption_img(group, active_i, accent):
+def caption_img(group, active_i, accent, y=1180):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     words = [g[0] for g in group]
@@ -82,7 +82,6 @@ def caption_img(group, active_i, accent):
         f = F("InterDisplay-ExtraBold.otf", f.size - 6)
     total = d.textlength(" ".join(words), font=f)
     x = (SAFE_L + SAFE_R) / 2 - total / 2
-    y = 1180
     pill = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(pill).rounded_rectangle([x - 34, y - 18, x + total + 34, y + f.size * 1.18 + 14], 28, fill=(8, 4, 18, 185))
     im.alpha_composite(pill)
@@ -331,13 +330,14 @@ def main(spec, out):
     cap_events = []
     for b in beats:
         acc = set(a.lower() for a in b.get("accent", []))
+        cy = b.get("cap_y", spec.get("cap_y", 1180))
         for grp in chunks(word_times(b["say"], b["_dur"] - b.get("gap", 0.12))):
             g0, g1 = grp[0][1], grp[-1][2]
             for j, (wd, w0, w1) in enumerate(grp):
-                cap_events.append((b["_t0"] + w0, b["_t0"] + (w1 if j < len(grp) - 1 else max(w1, g1 + 0.05)), grp, j, acc))
+                cap_events.append((b["_t0"] + w0, b["_t0"] + (w1 if j < len(grp) - 1 else max(w1, g1 + 0.05)), grp, j, acc, cy))
     cap_cache = {}
     heads = [(b["_t0"], b["_t0"] + b["_dur"], tag_img(b["tag"])) for b in beats if b.get("tag")]
-    heads += [(b["_t0"], b["_t0"] + b["_dur"], head_img(b["head"], set(a.lower() for a in b.get("accent", [])), 360 if b.get("tag") else None)) for b in beats if b.get("head")]
+    heads += [(b["_t0"], b["_t0"] + b["_dur"], head_img(b["head"], set(a.lower() for a in b.get("accent", [])), b.get("head_y", 360 if b.get("tag") else None))) for b in beats if b.get("head")]
     flashes = [b["_t0"] for b in beats if b.get("flash")]
     starts = [b["_t0"] for b in beats] + ([end["_t0"]] if end else [])
     dec = subprocess.Popen(f"ffmpeg -loglevel error -i {base} -f rawvideo -pix_fmt rgb24 -", shell=True, stdout=subprocess.PIPE)
@@ -368,11 +368,11 @@ def main(spec, out):
             for t0, t1, im in heads:
                 if t0 <= tt < t1:
                     fr.alpha_composite(im)
-            for c0, c1, grp, j, acc in cap_events:
+            for c0, c1, grp, j, acc, cy in cap_events:
                 if c0 <= tt < c1:
                     key = (id(grp), j)
                     if key not in cap_cache:
-                        cap_cache[key] = caption_img(grp, j, acc)
+                        cap_cache[key] = caption_img(grp, j, acc, cy)
                     fr.alpha_composite(cap_cache[key])
                     break
         if in_end:

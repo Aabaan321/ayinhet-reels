@@ -1,0 +1,84 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "bright",
+ "bpm": 120,
+ "cap_y": 1500,
+ "beats": [
+  {
+   "say": "This caf\u00e9 menu is 3D. Drag your finger and the croissant turns.",
+   "src": "/home/claude/work/rest_crop.mp4",
+   "start": 0.6,
+   "end": 3.2,
+   "head": "A menu you can turn in 3D",
+   "accent": [
+    "3d.",
+    "turns."
+   ],
+   "head_y": 280
+  },
+  {
+   "say": "Tap the carrot cake,",
+   "src": "/home/claude/work/rest_crop.mp4",
+   "start": 3.1,
+   "end": 5.0,
+   "accent": [
+    "carrot"
+   ]
+  },
+  {
+   "say": "spin it, see the frosting.",
+   "src": "/home/claude/work/rest_crop.mp4",
+   "start": 5.0,
+   "end": 7.0,
+   "accent": [
+    "frosting."
+   ]
+  },
+  {
+   "say": "Strawberry and dark chocolate.",
+   "src": "/home/claude/work/rest_crop.mp4",
+   "start": 7.0,
+   "end": 8.9,
+   "flash": true,
+   "accent": [
+    "strawberry"
+   ]
+  },
+  {
+   "say": "Every dish shows its price, what's in it, and the allergens.",
+   "src": "/home/claude/work/rest_crop.mp4",
+   "start": 8.8,
+   "end": 10.8,
+   "accent": [
+    "price,",
+    "allergens."
+   ]
+  },
+  {
+   "say": "Even the olives.",
+   "src": "/home/claude/work/rest_crop.mp4",
+   "start": 10.8,
+   "end": 13.0,
+   "accent": [
+    "olives."
+   ]
+  },
+  {
+   "say": "No blurry menu photos. Just tap, turn, and order.",
+   "src": "/home/claude/work/rest_crop.mp4",
+   "start": 13.0,
+   "end": 16.2,
+   "accent": [
+    "blurry",
+    "order."
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment WEBSITE and we'll send you a quote for your caf\u00e9.",
+  "title": "Want a menu like this for your caf\u00e9?",
+  "typed": "WEBSITE",
+  "foot": "Saffron & Salt is a concept caf\u00e9 \u00b7 ayinhet.com"
+ }
+}

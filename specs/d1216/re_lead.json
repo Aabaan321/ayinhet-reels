@@ -1,0 +1,83 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "warm",
+ "bpm": 94,
+ "cap_y": 720,
+ "beats": [
+  {
+   "say": "If I sold off-plan flats, I'd never send buyers a PDF.",
+   "src": "/home/claude/work/re.mp4",
+   "start": 0.0,
+   "end": 2.4,
+   "head": "Stop sending buyers a PDF",
+   "accent": [
+    "pdf",
+    "pdf."
+   ]
+  },
+  {
+   "say": "I'd let them tap their floor, right on the tower,",
+   "src": "/home/claude/work/re.mp4",
+   "start": 2.0,
+   "end": 3.6,
+   "accent": [
+    "floor,"
+   ]
+  },
+  {
+   "say": "see every flat on it, with the price,",
+   "src": "/home/claude/work/re.mp4",
+   "start": 3.2,
+   "end": 5.0,
+   "accent": [
+    "price,"
+   ]
+  },
+  {
+   "say": "then open the one they want. Size, view, handover, payment plan.",
+   "src": "/home/claude/work/re.mp4",
+   "start": 5.0,
+   "end": 8.4,
+   "accent": [
+    "view,",
+    "payment"
+   ]
+  },
+  {
+   "say": "And at night, the whole tower lights up.",
+   "src": "/home/claude/work/re.mp4",
+   "start": 8.4,
+   "end": 11.2,
+   "flash": true,
+   "accent": [
+    "night,",
+    "lights"
+   ]
+  },
+  {
+   "say": "Buyers pick their home",
+   "src": "/home/claude/work/re.mp4",
+   "start": 11.2,
+   "end": 13.0,
+   "accent": [
+    "pick"
+   ]
+  },
+  {
+   "say": "before they ever call you.",
+   "src": "/home/claude/work/re.mp4",
+   "start": 5.6,
+   "end": 7.0,
+   "accent": [
+    "call"
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment WEBSITE and we'll send you a quote for your project.",
+  "title": "Want this for your off-plan project?",
+  "typed": "WEBSITE",
+  "foot": "Maraya is a concept project \u00b7 ayinhet.com"
+ }
+}

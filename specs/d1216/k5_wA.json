@@ -1,0 +1,81 @@
+{
+ "voice": "am_michael",
+ "speed": 1.17,
+ "style": "dark",
+ "bpm": 112,
+ "beats": [
+  {
+   "say": "Part five. Launch day.",
+   "accent": [
+    "five",
+    "launch"
+   ]
+  },
+  {
+   "say": "So far: name, homepage, menu, WhatsApp orders.",
+   "accent": [
+    "name",
+    "homepage",
+    "menu",
+    "whatsapp"
+   ]
+  },
+  {
+   "say": "We went with A. A loyalty card.",
+   "accent": [
+    "went",
+    "loyalty"
+   ],
+   "flash": true
+  },
+  {
+   "say": "Every cup earns a stamp, right on their phone.",
+   "accent": [
+    "stamp",
+    "phone."
+   ]
+  },
+  {
+   "say": "Fill the card, the next karak's on us.",
+   "accent": [
+    "fill",
+    "on",
+    "us."
+   ]
+  },
+  {
+   "say": "What would it cost? One page from $99. A full site from $499.",
+   "speak": "What would it cost? One page from ninety-nine dollars. A full site from four ninety-nine.",
+   "accent": [
+    "$99",
+    "$499"
+   ]
+  },
+  {
+   "say": "Next series. What do we build from zero?",
+   "accent": [
+    "next",
+    "zero?"
+   ],
+   "flash": true
+  },
+  {
+   "say": "A. A hair salon.",
+   "accent": [
+    "salon."
+   ]
+  },
+  {
+   "say": "B. A gym.",
+   "accent": [
+    "gym."
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment A or B. We build the winner.",
+  "title": "Comment A or B. We build the winner.",
+  "typed": "A or B",
+  "foot": "Series 2 starts tomorrow \u00b7 concept brands"
+ }
+}

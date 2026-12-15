@@ -24,6 +24,7 @@ for (const a of plan.actions) {
   const n = Math.round((a.sec || 1) * FPS);
   if (a.type === 'jump') { await page.evaluate(y => window.scrollTo(0, y), a.to); for (let i = 0; i < 45; i++) await page.clock.runFor(DT); }
   else if (a.type === 'hold') await step(n);
+  else if (a.type === 'js') { try { await page.evaluate(a.code); } catch (e) { console.log('js fail', e.message); } await step(n); }
   else if (a.type === 'scroll') {
     const sel = a.el;
     const y0 = await page.evaluate(s => s ? document.querySelector(s).scrollTop : window.scrollY, sel);

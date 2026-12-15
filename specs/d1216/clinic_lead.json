@@ -1,0 +1,85 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "bright",
+ "bpm": 122,
+ "cap_y": 1560,
+ "beats": [
+  {
+   "say": "If I ran a clinic, I'd never make patients call to book.",
+   "src": "/home/claude/work/clinic_mock.mp4",
+   "start": 0.0,
+   "end": 1.9,
+   "head": "Stop making patients call to book",
+   "head_y": 1340,
+   "accent": [
+    "call",
+    "book."
+   ]
+  },
+  {
+   "say": "They pick the treatment,",
+   "src": "/home/claude/work/clinic_mock.mp4",
+   "start": 0.9,
+   "end": 2.2,
+   "accent": [
+    "treatment,"
+   ]
+  },
+  {
+   "say": "the doctor,",
+   "src": "/home/claude/work/clinic_mock.mp4",
+   "start": 2.1,
+   "end": 3.3,
+   "accent": [
+    "doctor,"
+   ]
+  },
+  {
+   "say": "the day and the time,",
+   "src": "/home/claude/work/clinic_mock.mp4",
+   "start": 3.2,
+   "end": 5.1,
+   "accent": [
+    "day",
+    "time,"
+   ]
+  },
+  {
+   "say": "type their name and number,",
+   "src": "/home/claude/work/clinic_mock.mp4",
+   "start": 6.0,
+   "end": 8.8,
+   "accent": [
+    "name",
+    "number,"
+   ]
+  },
+  {
+   "say": "and it's booked.",
+   "src": "/home/claude/work/clinic_mock.mp4",
+   "start": 8.8,
+   "end": 10.0,
+   "flash": true,
+   "accent": [
+    "booked."
+   ]
+  },
+  {
+   "say": "It goes straight into your calendar. Nobody had to pick up the phone.",
+   "src": "/home/claude/work/clinic_mock.mp4",
+   "start": 10.0,
+   "end": 12.4,
+   "accent": [
+    "calendar.",
+    "phone."
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment WEBSITE and we'll send you a quote for your clinic.",
+  "title": "Want online booking for your clinic?",
+  "typed": "WEBSITE",
+  "foot": "Lumen Clinic is a concept site \u00b7 ayinhet.com"
+ }
+}

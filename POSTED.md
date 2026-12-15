@@ -48,6 +48,29 @@ Pulled 2026-12-09 03:40Z via Zernio /analytics. Followers: 17. % non-followers i
 | 12-11 11:31 | landing99_kin (LEAD) | kinetic typography | 45 | 36 | n/a | 4.8s / 19s (25%) | 86.1 | 4 | 0 | 0 | 0 | n/a |
 | 12-11 14:04 | kettle_day2_A_voted, Part 2/5 (REACH) | animated 2D series | 126 | 103 | n/a | 3.1s / 22s (14%) | 85.3 | 6 | 1 | 1 | 2 (A 1, B 1; both Aabaan's own accounts) | n/a |
 | 12-11 17:31 | texts_same (REACH) | relatable list | 43 | 26 | n/a | 4.0s / 12s (33%) | 87.1 | 2 | 0 | 0 | 0 | n/a |
+| 12-12 08:31 | car_v2 (LEAD) | stage.py showcase, no VO | 200 | 145 | n/a | 4.8s / 8s (59%) | 60.8 | 9 | 0 | 2 | 0 | n/a |
+| 12-12 11:32 | res_final, off-plan PDF story (LEAD) | compose4 VO problem->fix | 176 | 137 | n/a | 4.3s / 32s (13%) | 79.9 | 6 | 2 | 1 | 0 | n/a |
+| 12-12 14:05 | Kettle Part 3/5 (REACH) | animated 2D series | 88 | 74 | n/a | 3.7s / 18s (20%) | 80.5 | 6 | 0 | 0 | 2 (only @ayinhet itself) | n/a |
+| 12-12 16:04 | watch_final, watch story (LEAD) | compose4 VO problem->fix | 270 | 220 | n/a | 8.4s / 30s (28%) | 57.2 | 8 | 1 | 1 | 0 | n/a |
+| 12-12 18:31 | soda_final, drink story (LEAD) | compose4 VO problem->fix | 108 | 94 | n/a | 5.2s / 28s (18%) | 79.6 | 9 | 1 | 2 | 1 ("🔥🔥", not a lead) | n/a |
+| 12-13 07:32 | Perfume "Comment PERFUME" (posted by Aabaan) | his own edit | 169 | 126 | n/a | 5.1s / 23s (22%) | 69.5 | 11 | 0 | 0 | 0 | n/a |
+| 12-13 08:31 | coffee_pour (LEAD) | satisfying scroll showcase | 696 | 506 | n/a | 4.0s / 6s (66%) | 73.8 | 21 | 3 | 13 | 0 | n/a |
+| 12-13 11:32 | hotel_view (LEAD) | satisfying showcase | 63 | 53 | n/a | 2.7s / 8s (34%) | 80.0 | 4 | 1 | 0 | 0 | n/a |
+| 12-13 14:04 | Kettle Part 4/5 (REACH) | animated 2D series | 79 | 64 | n/a | 3.4s / 21s (16%) | 88.1 | 4 | 0 | 0 | 0 | n/a |
+| 12-13 16:03 | pick_room 1-5 (REACH) | pick-one showcase | 144 | 106 | n/a | 3.4s / 8s (43%) | 90.4 | 4 | 0 | 0 | 0 | n/a |
+| 12-13 18:31 | fashion_rail (LEAD) | satisfying showcase | 108 | 78 | n/a | 4.0s / 7s (57%) | 80.7 | 6 | 1 | 2 | 0 | n/a |
+| 12-14 08:31 | v5 cafe (LEAD) | compose4 VO problem->fix | 78 | 62 | n/a | 6.3s / 32s (20%) | 88.5 | 6 | 2 | 0 | 0 | n/a |
+| 12-14 11:31 | v5 hotel (LEAD) | compose4 VO problem->fix | 46 | 39 | n/a | 3.0s / 26s (12%) | 87.2 | 3 | 0 | 2 | 0 | n/a |
+| 12-14 13:52 | 5 hiring stories (Aabaan OK'd) | stories | 201 / 17 / 19 / 17 / 14 | 118 / 12 / 12 / 12 / 10 | n/a | n/a | n/a | 0 | 1 | 0 | 2 story replies (zahidon_zaza: "Hi", "I am interested") | n/a |
+| 12-14 16:02 | v5 interior 1-5 (REACH) | showcase + VO | 87 | 66 | n/a | 3.3s / 16s (20%) | 87.1 | 4 | 2 | 0 | 0 | n/a |
+| 12-14 18:32 | v5 fashion (LEAD) | compose4 VO problem->fix | 29 | 21 | n/a | 5.4s / 26s (21%) | 79.2 | 3 | 1 | 0 | 0 | n/a |
+
+
+Pulled 2026-12-15 03:43Z (Zernio sync 02:36Z). Followers 18 (no change since 12-11). Account total views 5,602 across all 48 posts incl. stories (0.22% of 2.5M), total reach 4,045. 12-14 reels: 240 views across 4 reels (cafe 78, hotel 46, interior 87, fashion 29) + 268 on the hiring stories. 12-13 day: 1,259 views (coffee_pour 696 alone). 12-12 day: 842 views.
+NOTE: no Kettle Part 5 went out on 12-14 (the 12-14 run's Part 5 never got scheduled; 14:00Z that day was the hiring stories). Part 5 is scheduled for 12-16 14:00Z instead.
+Read 12-15: the two clear winners since 12-12 are (1) the short satisfying scroll showcase (coffee_pour 696 views, 13 saves, 21 likes: best reel ever, 08:30Z) and (2) the product-brand VO story (watch_final 270, 8.4s avg watch, 57% skip). The v5 remakes on 12-14 (32s/26s VO stories) did worst of the week (29-87 views) even with the best avg watch (6.3s on cafe): long VO stories hold the few who stay but don't get pushed. Kettle Parts 3-4 fell to 79-88 views (Part 2 was 140), below the single reels' average. Short (6-8s) showcases had the lowest skip rates (car 61%, watch 57%, coffee 74%).
+Part 4 votes: 0 comments -> Part 5 = "we went with A" (loyalty card).
+Leads 12-15: no WEBSITE comments or price questions. HIRING: zahidon_zaza (shaiks, follower) replied to a hiring story 12-14 15:00Z: "Hi" / "I am interested" (unanswered; Aabaan to reply). Inbox otherwise: Aabaan's own reference shares (SEO/AEO/GEO carousel posts 12-13 and 12-14).
 
 
 Pulled 2026-12-12 03:42Z (Zernio sync 01:25Z, so 12-11 evening reels may still grow). Followers 18 (no change). Account total views 2,875 (+458 since 12-11; 0.11% of 2.5M), reach sum about 2,060. 12-11 day: 358 views / 281 reach across 5 reels, down from 551 / 447 on 12-10. Updated 12-10 figures: interior_ba 59/46, watch_ba 94/75, resto_ba 149/122, Kettle Part 1 91/72, top5_leave 96/79, Aabaan's CAN reel 140/109.

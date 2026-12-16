@@ -1,0 +1,92 @@
+{
+ "voice": "am_michael",
+ "speed": 1.17,
+ "style": "dark",
+ "bpm": 114,
+ "cap_y": 1300,
+ "beats": [
+  {
+   "say": "Part one. We're building a hair salon from zero.",
+   "accent": [
+    "zero."
+   ]
+  },
+  {
+   "say": "Last series, a karak caf\u00e9. Done.",
+   "accent": [
+    "karak"
+   ]
+  },
+  {
+   "say": "You picked A. The salon. Here it is.",
+   "accent": [
+    "went",
+    "picked",
+    "a",
+    "salon.",
+    "gym."
+   ],
+   "flash": true
+  },
+  {
+   "say": "A Dubai salon. No name, no logo, no website.",
+   "accent": [
+    "no"
+   ]
+  },
+  {
+   "say": "First, the name.",
+   "accent": [
+    "name."
+   ]
+  },
+  {
+   "say": "Lune.",
+   "speak": "Loon.",
+   "accent": [
+    "lune.",
+    "forge"
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "Rose, cream, and deep plum.",
+   "accent": [
+    "rose,",
+    "plum.",
+    "volt"
+   ]
+  },
+  {
+   "say": "And a logo that works tiny.",
+   "accent": [
+    "logo"
+   ]
+  },
+  {
+   "say": "Part two, the homepage. You choose.",
+   "accent": [
+    "homepage.",
+    "choose."
+   ]
+  },
+  {
+   "say": "A. Dark and luxe.",
+   "accent": [
+    "dark"
+   ]
+  },
+  {
+   "say": "Or B. Soft and bright.",
+   "accent": [
+    "bright."
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment A or B. We build the winner.",
+  "title": "Comment A or B. We build the winner.",
+  "typed": "A or B",
+  "foot": "Part 2 tomorrow \u00b7 Lune is a concept brand"
+ }
+}

@@ -1,0 +1,11 @@
+{"voice":"am_michael","speed":1.15,"style":"bright","bpm":124,"cap_y":1500,
+ "beats":[
+  {"say":"Same bakery. Same words. Watch the glow-up.","accent":["glow-up."]},
+  {"say":"First, the header.","accent":["header."],"flash":true},
+  {"say":"Then a photo that makes you hungry.","accent":["hungry."]},
+  {"say":"A menu you can actually read.","accent":["read."]},
+  {"say":"And a button that says order.","accent":["order."]},
+  {"say":"Before. After.","accent":["after."],"gap":0.9},
+  {"say":"Be honest. Rate it.","accent":["rate"],"flash":true}
+ ],
+ "end":{"say":"Comment a number from one to ten.","title":"Rate the glow-up from 1 to 10","typed":"1 to 10","foot":"Crumb & Co. is a made-up bakery · ayinhet.com"}}

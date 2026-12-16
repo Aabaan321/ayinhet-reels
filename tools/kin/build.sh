@@ -6,4 +6,5 @@ cat $D/scenes.js >> $D/kin.html
 [ -f $D/sat.js ] && cat $D/sat.js >> $D/kin.html
 [ -f $D/k4.js ] && cat $D/k4.js >> $D/kin.html
 [ -f $D/k5.js ] && cat $D/k5.js >> $D/kin.html
+[ -f $D/s2.js ] && cat $D/s2.js >> $D/kin.html
 echo '</script></body></html>' >> $D/kin.html

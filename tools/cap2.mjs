@@ -14,7 +14,7 @@ const url = plan.url || `http://localhost:3123/demos/${plan.slug}`;
 await page.goto(url, { waitUntil: 'load', timeout: 180000 });
 await page.waitForTimeout(plan.warm ?? 8000);
 await page.clock.install();
-await page.clock.pauseAt(Date.now() + 1000);
+await page.clock.pauseAt(Math.max(Date.now(), await page.evaluate(() => Date.now())) + 5000);
 await page.clock.fastForward(plan.pre || 1000); await page.clock.runFor(100);
 let f = 0;
 const shot = async () => { await page.screenshot({ path: `${out}/f${String(f).padStart(5, '0')}.jpg`, type: 'jpeg', quality: 92 }); f++; };

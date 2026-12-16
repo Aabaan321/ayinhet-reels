@@ -1,0 +1,10 @@
+{"voice":"am_michael","speed":1.12,"style":"dark","bpm":104,"cap_y":1360,
+ "beats":[
+  {"say":"If I sold perfume, I'd never sell it from a flat photo.","src":"/home/claude/work/perf.mp4","start":0.0,"end":2.3,"head":"Perfume brands, stop selling from flat photos","accent":["flat","photo."]},
+  {"say":"Tap a bottle, and it opens its own story.","src":"/home/claude/work/perf.mp4","start":2.0,"end":4.0,"accent":["story."]},
+  {"say":"Scroll, and the scent comes alive.","src":"/home/claude/work/perf.mp4","start":9.9,"end":11.4,"flash":true,"accent":["alive."]},
+  {"say":"The opening. Bergamot and pink pepper.","src":"/home/claude/work/perf.mp4","start":11.4,"end":12.7,"accent":["bergamot","pepper."]},
+  {"say":"The heart. Labdanum and tobacco leaf.","src":"/home/claude/work/perf.mp4","start":12.7,"end":13.9,"accent":["labdanum","tobacco"]},
+  {"say":"They feel it before they buy it.","src":"/home/claude/work/perf.mp4","start":13.9,"end":14.65,"accent":["feel"]}
+ ],
+ "end":{"say":"Comment WEBSITE and we'll send you a quote for your perfume brand.","title":"Want a website like this for your perfume brand?","typed":"WEBSITE","foot":"Écrin is a concept brand · ayinhet.com"}}

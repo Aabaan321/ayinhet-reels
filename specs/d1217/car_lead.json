@@ -1,0 +1,11 @@
+{"voice":"am_michael","speed":1.1,"style":"dark","bpm":128,"cap_y":1380,
+ "beats":[
+  {"say":"This isn't a video. It's a website.","src":"/home/claude/work/car.mp4","start":0.0,"end":1.3,"head":"This isn't a video. It's a website.","head_y":560,"accent":["website."]},
+  {"say":"Tap, and the paint changes.","src":"/home/claude/work/car.mp4","start":1.2,"end":2.5,"accent":["paint"]},
+  {"say":"Midnight blue. Solar yellow.","src":"/home/claude/work/car.mp4","start":2.5,"end":4.6,"accent":["midnight","yellow."]},
+  {"say":"Spin it round.","src":"/home/claude/work/car.mp4","start":4.6,"end":6.0,"accent":["spin"]},
+  {"say":"Open the doors.","src":"/home/claude/work/car.mp4","start":6.0,"end":7.8,"flash":true,"accent":["doors."]},
+  {"say":"Then sit in the driver's seat.","src":"/home/claude/work/car.mp4","start":9.0,"end":11.3,"accent":["driver's"]},
+  {"say":"Buyers build their car before they visit the showroom.","src":"/home/claude/work/car.mp4","start":7.0,"end":8.9,"accent":["build","showroom."]}
+ ],
+ "end":{"say":"Comment WEBSITE and we'll send you a quote for your car showroom.","title":"Want a website like this for your showroom?","typed":"WEBSITE","foot":"Veloce is a concept car brand · ayinhet.com"}}

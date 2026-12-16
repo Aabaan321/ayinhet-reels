@@ -1,0 +1,12 @@
+{"voice":"am_michael","speed":1.12,"style":"bright","bpm":120,"cap_y":1560,
+ "beats":[
+  {"say":"If I ran a business, I'd never let an enquiry wait till Monday.","src":"/home/claude/work/auto.mp4","start":0.0,"end":1.6,"head":"Your enquiries shouldn't wait till Monday","head_y":1150,"accent":["monday."]},
+  {"say":"A customer asks for a price at eleven at night.","src":"/home/claude/work/auto.mp4","start":1.6,"end":4.6,"accent":["price","night."]},
+  {"say":"They hit send.","src":"/home/claude/work/auto.mp4","start":4.6,"end":5.3,"flash":true,"accent":["send."]},
+  {"say":"The lead is captured and scored.","src":"/home/claude/work/auto.mp4","start":5.3,"end":7.4,"accent":["captured","scored."]},
+  {"say":"It goes into your CRM.","src":"/home/claude/work/auto.mp4","start":7.4,"end":8.6,"accent":["crm."]},
+  {"say":"They get a reply on WhatsApp and email, straight away.","src":"/home/claude/work/auto.mp4","start":8.6,"end":10.2,"accent":["whatsapp","away."]},
+  {"say":"Your team gets pinged, and the follow-ups are booked.","src":"/home/claude/work/auto.mp4","start":10.2,"end":12.0,"accent":["team","follow-ups"]},
+  {"say":"Nobody had to touch a thing.","src":"/home/claude/work/auto.mp4","start":12.0,"end":13.5,"accent":["nobody"]}
+ ],
+ "end":{"say":"Comment WEBSITE and we'll send you a quote for your business.","title":"Want replies that go out while you sleep?","typed":"WEBSITE","foot":"Demo with made-up details · ayinhet.com"}}

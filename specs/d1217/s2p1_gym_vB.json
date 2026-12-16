@@ -1,0 +1,92 @@
+{
+ "voice": "am_michael",
+ "speed": 1.17,
+ "style": "bright",
+ "bpm": 126,
+ "cap_y": 1300,
+ "beats": [
+  {
+   "say": "Part one. We're building a gym from zero.",
+   "accent": [
+    "zero."
+   ]
+  },
+  {
+   "say": "Last series, a karak caf\u00e9. Done.",
+   "accent": [
+    "karak"
+   ]
+  },
+  {
+   "say": "You picked B. The gym. Here it is.",
+   "accent": [
+    "went",
+    "picked",
+    "b",
+    "salon.",
+    "gym."
+   ],
+   "flash": true
+  },
+  {
+   "say": "A Dubai gym. No name, no logo, no website.",
+   "accent": [
+    "no"
+   ]
+  },
+  {
+   "say": "First, the name.",
+   "accent": [
+    "name."
+   ]
+  },
+  {
+   "say": "Forge twenty four.",
+   "speak": "Forge twenty-four.",
+   "accent": [
+    "lune.",
+    "forge"
+   ],
+   "gap": 0.55
+  },
+  {
+   "say": "Volt green, carbon, and steel.",
+   "accent": [
+    "rose,",
+    "plum.",
+    "volt"
+   ]
+  },
+  {
+   "say": "And a logo that works tiny.",
+   "accent": [
+    "logo"
+   ]
+  },
+  {
+   "say": "Part two, the homepage. You choose.",
+   "accent": [
+    "homepage.",
+    "choose."
+   ]
+  },
+  {
+   "say": "A. Dark and loud.",
+   "accent": [
+    "dark"
+   ]
+  },
+  {
+   "say": "Or B. Clean and bright.",
+   "accent": [
+    "bright."
+   ]
+  }
+ ],
+ "end": {
+  "say": "Comment A or B. We build the winner.",
+  "title": "Comment A or B. We build the winner.",
+  "typed": "A or B",
+  "foot": "Part 2 tomorrow \u00b7 Forge 24 is a concept brand"
+ }
+}

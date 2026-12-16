@@ -64,7 +64,18 @@ Pulled 2026-12-09 03:40Z via Zernio /analytics. Followers: 17. % non-followers i
 | 12-14 13:52 | 5 hiring stories (Aabaan OK'd) | stories | 201 / 17 / 19 / 17 / 14 | 118 / 12 / 12 / 12 / 10 | n/a | n/a | n/a | 0 | 1 | 0 | 2 story replies (zahidon_zaza: "Hi", "I am interested") | n/a |
 | 12-14 16:02 | v5 interior 1-5 (REACH) | showcase + VO | 87 | 66 | n/a | 3.3s / 16s (20%) | 87.1 | 4 | 2 | 0 | 0 | n/a |
 | 12-14 18:32 | v5 fashion (LEAD) | compose4 VO problem->fix | 29 | 21 | n/a | 5.4s / 26s (21%) | 79.2 | 3 | 1 | 0 | 0 | n/a |
+| 12-15 06:02 | HIRING tag_a_friend (Aabaan's hiring push) | Blender/AI hiring reel | 52 | 45 | n/a | 4.3s / 21s (20%) | 80.0 | 4 | 3 | 1 | 0 | n/a |
+| 12-15 08:03 | HIRING strangers | hiring reel | 20 | 12 | n/a | 13.0s / 25s (52%) | 75.0 | 5 | 2 | 2 | 0 | n/a |
+| 12-15 10:02 | HIRING right_answer | hiring reel | 31 | 22 | n/a | 5.0s / 26s (19%) | 87.0 | 3 | 2 | 0 | 0 | n/a |
+| 12-15 12:04 | HIRING hate_calls | hiring reel | 30 | 21 | n/a | 6.2s / 24s (26%) | 90.0 | 3 | 2 | 2 | 0 | n/a |
+| 12-15 14:03 | HIRING phone_all_day | hiring reel | 20 | 12 | n/a | 8.1s / 24s (34%) | 91.7 | 5 | 2 | 0 | 0 | n/a |
+| 12-15 16:04 | HIRING easy_money | hiring reel | 19 | 11 | n/a | 9.7s / 30s (32%) | 100 | 4 | 2 | 2 | 0 | n/a |
+| 12-15 18:06 | HIRING one_call | hiring reel | 73 | 44 | n/a | 9.8s / 25s (39%) | 66.7 | 7 | 3 | 0 | 0 | n/a |
 
+Pulled 2026-12-16 03:44Z (Zernio sync 01:20Z). Followers 18 (no change since 12-11). Account total views 6,038 across 55 posts incl. stories (0.24% of 2.5M; +436 since 12-15). 12-15 was all hiring reels (7 posts, 245 views, best one_call 73); none of this routine's LEAD/REACH reels posted 12-15. Updated 12-14 figures: cafe 83/66, hotel 52/42, interior 1-5 136/111 (REACH, best of the day), fashion 67/56; hiring story 1 262/154.
+Read 12-16: hiring reels had the longest avg watch we've had (8-13s on four of them) but the smallest reach (11-45): people who see them watch, Instagram just isn't pushing them out. REACH (interior 136) beat every 12-14 LEAD (52-83) again. Short satisfying showcases are still the only thing that has broken out (coffee_pour 698). Kettle Part 5 posts 12-16 14:00Z, so no A/B count yet (Part 4 had 0 votes).
+Leads 12-16: none. No WEBSITE comments, no price questions, 0 comments on every reel since 12-13. Inbox: raza.in31 (friend) sent an attachment 12-15 16:24Z, Aabaan's own account sent attachments 12-15 (14 unread, references), zahidon_zaza's hiring reply ("I am interested", 12-14) still unanswered.
+NOTE: the 12-16 06:00Z hiring reel phone_job (Zernio 6b213a6e7ebe69074724b1fb) is no longer on the schedule and was not published (removed outside this run?). next_notification for 12-17 06:00Z is still scheduled.
 
 Pulled 2026-12-15 03:43Z (Zernio sync 02:36Z). Followers 18 (no change since 12-11). Account total views 5,602 across all 48 posts incl. stories (0.22% of 2.5M), total reach 4,045. 12-14 reels: 240 views across 4 reels (cafe 78, hotel 46, interior 87, fashion 29) + 268 on the hiring stories. 12-13 day: 1,259 views (coffee_pour 696 alone). 12-12 day: 842 views.
 NOTE: no Kettle Part 5 went out on 12-14 (the 12-14 run's Part 5 never got scheduled; 14:00Z that day was the hiring stories). Part 5 is scheduled for 12-16 14:00Z instead.
@@ -209,3 +220,13 @@ Zernio id 6b20d9e78f49f866d684d018, scheduled. Media ready/hiring/v2/one_call.mp
 - 2026-12-16 06:00Z (10 AM Dubai) phone_job.mp4, Zernio 6b213a6e7ebe69074724b1fb, isAiGenerated true, commit c55c6f0
 - 2026-12-17 06:00Z (10 AM Dubai) next_notification.mp4, Zernio 6b213a7b7ebe69074724b230, isAiGenerated true, commit c55c6f0
 - isAiGenerated set on today's phone_all_day (14Z), easy_money (16Z), one_call (18Z); #ayinhet removed from their captions at 10:43Z
+
+## 2026-12-17 (Thu) scheduled 12-16 by the daily run; files pinned to commit c59bb66 (ready/d1217/, captions specs/d1217/cap_*.txt)
+All voiceover am_michael via tools/compose2.py, tools/music.py, burned word captions, comment-box end. Phone captures with tools/cap2.mjs (fixed: clock.pauseAt now uses the page's own clock, the old line crashed with "Cannot fast-forward to the past" on slow WebGL pages).
+- 08:30Z LEAD perfume_lead (18.0s): showcase, Écrin perfume demo: the bottle wall -> Ambre Fumé story -> scroll the notes (bergamot, pink pepper, labdanum, tobacco leaf). VO "If I sold perfume, I'd never sell it from a flat photo." Ask WEBSITE (perfume brand). Zernio 6b22124353c45bec04689f1f
+- 11:30Z LEAD car_lead (16.2s): "This isn't a video. It's a website." car-configurator on phone: red -> white -> midnight blue -> solar yellow, spin, doors open, driver's seat 360. Ask WEBSITE (car showroom). Zernio 6b22124f3f79a3d0e8c0b829
+- 14:00Z REACH s2p1_salon_wA (22.6s): SERIES 2 Part 1/5, Lune Hair Studio (concept brand), "we went with A, the salon". Ends with Part 2 homepage choice A dark & luxe / B soft & bright. Zernio 6b2212513f79a3d0e8c0b830. Swap variants: s2p1_salon_vA.mp4 + cap_s2p1_vA.txt, s2p1_gym_vB.mp4 + cap_s2p1_vB.txt (see SERIES.md).
+- 16:00Z REACH glow_reach (14.2s): NEW format "glow-up": a made-up bakery site (Crumb & Co.) goes from 2009 to designed, section by section, then a before/after slider. Ask: comment 1 to 10. Zernio 6b22125ceb1cac26cbaee41a
+- 18:30Z LEAD automation_lead (22.0s): experiment, first reel on the WhatsApp/AI automation service: enquiry at 11pm -> captured, scored, CRM, WhatsApp + email reply, team pinged, follow-ups booked. Ask WEBSITE (business). Zernio 6b22125eeb1cac26cbaee425
+Footage used 12-17: perfume wall + Ambre Fumé story scroll, car-configurator paint/doors/driver view (phone, dpr 1.5 because swiftshader phone capture runs ~15s/frame at dpr 2.5), automation form -> full pipeline.
+Scenes: tools/kin/s2.js (s2: query b=salon|gym, went=1; glow), appended to kin.html by kin/build.sh; render with kin/make.py.

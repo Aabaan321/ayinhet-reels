@@ -228,5 +228,13 @@ All voiceover am_michael via tools/compose2.py, tools/music.py, burned word capt
 - 14:00Z REACH s2p1_salon_wA (22.6s): SERIES 2 Part 1/5, Lune Hair Studio (concept brand), "we went with A, the salon". Ends with Part 2 homepage choice A dark & luxe / B soft & bright. Zernio 6b2212513f79a3d0e8c0b830. Swap variants: s2p1_salon_vA.mp4 + cap_s2p1_vA.txt, s2p1_gym_vB.mp4 + cap_s2p1_vB.txt (see SERIES.md).
 - 16:00Z REACH glow_reach (14.2s): NEW format "glow-up": a made-up bakery site (Crumb & Co.) goes from 2009 to designed, section by section, then a before/after slider. Ask: comment 1 to 10. Zernio 6b22125ceb1cac26cbaee41a
 - 18:30Z LEAD automation_lead (22.0s): experiment, first reel on the WhatsApp/AI automation service: enquiry at 11pm -> captured, scored, CRM, WhatsApp + email reply, team pinged, follow-ups booked. Ask WEBSITE (business). Zernio 6b22125eeb1cac26cbaee425
+**CHANGED 12-16 20:50Z on Aabaan's word (he said: pick any good 3 cartoon reels for today, keep 2 normal reels; he'll judge before anything goes on Friday).** Final 12-17 schedule:
+- 06:00Z hiring next_notification (unchanged)
+- 08:30Z perfume_lead (kept)
+- 11:30Z glow_reach (kept, moved from 16:00Z)
+- 14:00Z CARTOON gym_price (34.8s, stick-figure comedy: gym won't give price in DMs) Zernio 6b22f959ae6ae8a2d2efc827, isAiGenerated true
+- 16:00Z CARTOON law_alimony (38.5s, client says divorce, lawyer hears alimony) Zernio 6b22f964beba6bc1352d3c51, isAiGenerated true
+- 18:30Z CARTOON dentist_hold (32.4s, toothache on hold for 2 weeks) Zernio 6b22f9663c1a0cf44d6735d3, isAiGenerated true
+Cartoon files: ready/d1217/cartoon/ (commit b3887b3). DELETED from Zernio: car_lead 6b22124f, s2p1_salon_wA 6b221251, automation_lead 6b22125e (unused; can be reused later).
 Footage used 12-17: perfume wall + Ambre Fumé story scroll, car-configurator paint/doors/driver view (phone, dpr 1.5 because swiftshader phone capture runs ~15s/frame at dpr 2.5), automation form -> full pipeline.
 Scenes: tools/kin/s2.js (s2: query b=salon|gym, went=1; glow), appended to kin.html by kin/build.sh; render with kin/make.py.

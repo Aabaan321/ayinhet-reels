@@ -50,3 +50,9 @@ Every part ends with a clear 2-option choice for the next part (A or B), and the
 - Every Part 1 variant ends with the Part 2 choice: the homepage, A = dark & luxe (salon) / dark & loud (gym), B = soft & bright (salon) / clean & bright (gym). The homepages are drawn in tools/kin/s2.js (luneA/luneB, forgeA/forgeB). Part 2 (12-18) = build the winning homepage, 3 variants again (went A / voted A / voted B), ending with the Part 3 choice (e.g. booking flow A = pick the stylist first / B = pick the service first).
 - Plan: Part 3 booking, Part 4 WhatsApp reminders / no-shows, Part 5 launch + honest Ayinhet price (one page from $99 / AED 349 / ₹9,999; Basic from $499 / AED 999 / ₹24,999).
 - Probation (from 12-15): if Part 1 and Part 2 don't beat the same day's single-reel average views, end the series after Part 2's choice and use 14:00Z for standalone reach formats.
+
+## Status after the 12-17 run
+- Kettle Part 5 (12-16 14:05Z): 37 views / 27 reach, 3.1s avg watch, 93% skip, 0 comments. No votes -> Series 2 = "we went with A", the salon (Lune Hair Studio).
+- Series 2 is still PAUSED (12-16 20:50Z). s2p1_salon_wA.mp4 is proposed for 12-18 14:00Z, waiting on Aabaan's yes with the rest of Friday's reels. Do not schedule it until he says so.
+- Series vs singles: Kettle Parts 3/4/5 = 88 / 79 / 37 views vs that day's single reels ~100-150. The series is NOT beating single reels. Probation stands: if S2 Part 1 and Part 2 don't beat the same day's single-reel average, end the series and use 14:00Z for standalone reach formats (guess_business-style quizzes had the best watch time).
+- If S2 Part 1 posts 12-18, the 12-19 run counts A/B on it (homepage: A dark & luxe / B soft & bright) and builds Part 2 (luneA/luneB in tools/kin/s2.js).

@@ -71,6 +71,25 @@ Pulled 2026-12-09 03:40Z via Zernio /analytics. Followers: 17. % non-followers i
 | 12-15 14:03 | HIRING phone_all_day | hiring reel | 20 | 12 | n/a | 8.1s / 24s (34%) | 91.7 | 5 | 2 | 0 | 0 | n/a |
 | 12-15 16:04 | HIRING easy_money | hiring reel | 19 | 11 | n/a | 9.7s / 30s (32%) | 100 | 4 | 2 | 2 | 0 | n/a |
 | 12-15 18:06 | HIRING one_call | hiring reel | 73 | 44 | n/a | 9.8s / 25s (39%) | 66.7 | 7 | 3 | 0 | 0 | n/a |
+| 12-16 08:32 | menu3d, 3D café menu (LEAD) | phone showcase + VO | 149 | 127 | n/a | 6.2s / 20s (31%) | 59.5 | 4 | 0 | 1 | 2 (1 WEBSITE lead: itsfiras2 + @ayinhet's reply) | n/a |
+| 12-16 11:32 | offplan_tower (LEAD) | VO problem->fix, phone | 102 | 75 | n/a | 4.6s / 21s (22%) | 84.1 | 4 | 0 | 0 | 0 | n/a |
+| 12-16 14:05 | Kettle Part 5/5 (REACH) | animated 2D series | 37 | 27 | n/a | 3.1s / 23s (14%) | 93.1 | 3 | 0 | 0 | 0 (no A/B votes) | n/a |
+| 12-16 16:07 | guess_business 0-3 (REACH) | quiz on demo close-ups | 42 | 34 | n/a | 6.3s / 22s (29%) | 60.6 | 3 | 0 | 0 | 0 | n/a |
+| 12-16 18:31 | clinic_book (LEAD) | phone mockup + VO | 22 | 16 | n/a | 5.5s / 16s (34%) | 85.7 | 4 | 0 | 0 | 0 | n/a |
+
+Pulled 2026-12-17 03:43Z (Zernio sync 02:19Z). Followers 19 (+1 since 12-16). Account total views 6,599 across 60 posts incl. stories (0.26% of 2.5M; +561 since 12-16). 12-16 day: 352 views over 5 reels. LEAD avg 91 views (menu3d 149, offplan 102, clinic 22), REACH avg 40 (Kettle Part 5 37, guess 42). Updated: hiring one_call 248/170.
+Read 12-16: the phone showcase (menu3d) won again and brought the FIRST real WEBSITE comment. Short showcase of a real demo = best views, best skip rate (59.5%) and the only lead. guess_business had the best watch (6.3s, 60.6% skip) but small reach. Kettle Part 5 was the worst reel of the series (37 views, 93% skip): series numbers do not beat single reels (Parts 3-5: 88 / 79 / 37).
+Kettle Part 5 votes: 0 comments -> Series 2 = "we went with A" (salon) if it resumes.
+LEADS 12-17: itsfiras2 commented "Website" on menu3d (12-16 10:40Z). @ayinhet replied "Plz check your inbox" and DM'd "Hi" + "Are you a cafe owner or planning to open one?" (13:30Z, sent by Aabaan, not this routine). No reply from itsfiras2 yet. Inbox otherwise: aabaanrg73 (Aabaan) 14 unread attachments, raza.in31 1 attachment 12-16, zahidon_zaza hiring reply still unanswered.
+
+## 2026-12-18 (Fri): MADE, NOT SCHEDULED (12-16 20:50Z note: Aabaan judges the cartoon reels before anything is scheduled for Friday)
+Files committed at 2f921cf; captions specs/d1218/cap_*.txt. Proposed slots once he says yes:
+- 08:30Z LEAD coffee_lead (ready/d1218/coffee_lead.mp4, 18.5s): phone remake of the best reel ever (coffee_pour 696): "Scroll down. Watch it pour." beans roast -> espresso over ice -> layers -> rosetta -> pick Spanish latte, oat, a little sweet -> order for pick-up. Ask WEBSITE (café). Ember = concept café.
+- 11:30Z LEAD car_lead (ready/d1217/car_lead.mp4, 16.2s, pinned c59bb66, made 12-16, never posted). cap_car.txt.
+- 14:00Z REACH s2p1_salon_wA (ready/d1217/s2p1_salon_wA.mp4, 22.6s, c59bb66): Series 2 Part 1, "we went with A" (Kettle Part 5 had 0 votes). cap_s2p1_wA.txt. On probation (see SERIES.md).
+- 16:00Z REACH myth_reach (ready/d1218/myth_reach.mp4, 24.4s): NEW format "Myth or fact?" 4 rounds (costs thousands = myth, $99 one page; bookings while you sleep = fact; Instagram is enough = myth; phones first = fact). Ask: comment 0 to 4. Scene tools/kin/myth.js.
+- 18:30Z LEAD automation_lead (ready/d1217/automation_lead.mp4, 22.0s, c59bb66, never posted). cap_automation.txt.
+If he swaps in cartoon reels, use them in the lead slots (they were made with comment/DM asks).
 
 Pulled 2026-12-16 03:44Z (Zernio sync 01:20Z). Followers 18 (no change since 12-11). Account total views 6,038 across 55 posts incl. stories (0.24% of 2.5M; +436 since 12-15). 12-15 was all hiring reels (7 posts, 245 views, best one_call 73); none of this routine's LEAD/REACH reels posted 12-15. Updated 12-14 figures: cafe 83/66, hotel 52/42, interior 1-5 136/111 (REACH, best of the day), fashion 67/56; hiring story 1 262/154.
 Read 12-16: hiring reels had the longest avg watch we've had (8-13s on four of them) but the smallest reach (11-45): people who see them watch, Instagram just isn't pushing them out. REACH (interior 136) beat every 12-14 LEAD (52-83) again. Short satisfying showcases are still the only thing that has broken out (coffee_pour 698). Kettle Part 5 posts 12-16 14:00Z, so no A/B count yet (Part 4 had 0 votes).

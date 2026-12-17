@@ -1,0 +1,100 @@
+{
+ "voice": "am_michael",
+ "speed": 1.08,
+ "style": "warm",
+ "bpm": 104,
+ "cap_y": 1500,
+ "beats": [
+  {
+   "say": "Scroll down. Watch it pour.",
+   "src": "/home/claude/work/coffee.mp4",
+   "start": 0.0,
+   "end": 2.1,
+   "head": "Scroll down. Watch it pour.",
+   "head_y": 700,
+   "accent": [
+    "pour."
+   ],
+   "cap_y": 470
+  },
+  {
+   "say": "The beans roast as you scroll.",
+   "src": "/home/claude/work/coffee.mp4",
+   "start": 2.1,
+   "end": 4.4,
+   "accent": [
+    "roast"
+   ],
+   "cap_y": 560
+  },
+  {
+   "say": "The espresso pours straight over ice.",
+   "src": "/home/claude/work/coffee.mp4",
+   "start": 4.4,
+   "end": 6.6,
+   "flash": true,
+   "accent": [
+    "pours",
+    "ice."
+   ],
+   "cap_y": 560
+  },
+  {
+   "say": "Milk swirls in, layer by layer.",
+   "src": "/home/claude/work/coffee.mp4",
+   "start": 6.6,
+   "end": 9.0,
+   "accent": [
+    "layer."
+   ],
+   "cap_y": 1000
+  },
+  {
+   "say": "Then a rosetta on top.",
+   "src": "/home/claude/work/coffee.mp4",
+   "start": 9.0,
+   "end": 11.4,
+   "accent": [
+    "rosetta"
+   ],
+   "cap_y": 1540
+  },
+  {
+   "say": "When you want one, pick your drink,",
+   "src": "/home/claude/work/coffee.mp4",
+   "start": 11.4,
+   "end": 13.9,
+   "accent": [
+    "drink,"
+   ],
+   "cap_y": 1180
+  },
+  {
+   "say": "oat milk, a little sweet,",
+   "src": "/home/claude/work/coffee.mp4",
+   "start": 13.9,
+   "end": 15.6,
+   "accent": [
+    "oat"
+   ],
+   "cap_y": 480
+  },
+  {
+   "say": "and it's ordered for pick-up. No queue.",
+   "src": "/home/claude/work/coffee.mp4",
+   "start": 15.6,
+   "end": 17.85,
+   "accent": [
+    "pick-up.",
+    "queue."
+   ],
+   "cap_y": 1690
+  }
+ ],
+ "end": {
+  "say": "Comment WEBSITE and we'll send you a quote for your caf\u00e9.",
+  "title": "Want a website like this for your caf\u00e9?",
+  "typed": "WEBSITE",
+  "foot": "Ember is a concept caf\u00e9 \u00b7 ayinhet.com"
+ }
+}

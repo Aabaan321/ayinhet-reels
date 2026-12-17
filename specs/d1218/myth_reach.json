@@ -1,0 +1,87 @@
+{
+ "voice": "am_michael",
+ "speed": 1.2,
+ "style": "bright",
+ "bpm": 126,
+ "beats": [
+  {
+   "say": "Myth or fact? Keep score.",
+   "accent": [
+    "myth",
+    "fact?"
+   ],
+   "gap": 0.25
+  },
+  {
+   "say": "A website costs thousands.",
+   "accent": [
+    "thousands."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Myth. One page starts at $99.",
+   "accent": [
+    "myth.",
+    "$99."
+   ],
+   "gap": 0.2,
+   "speak": "Myth. One page starts at ninety-nine dollars.",
+   "flash": true
+  },
+  {
+   "say": "A website takes bookings while you sleep.",
+   "accent": [
+    "sleep."
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Fact. Booked at 2am, in your calendar by morning.",
+   "accent": [
+    "fact.",
+    "calendar"
+   ],
+   "gap": 0.2,
+   "speak": "Fact. Booked at two a.m., in your calendar by morning.",
+   "flash": true
+  },
+  {
+   "say": "On Instagram? Then you don't need a website.",
+   "accent": [
+    "instagram?"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Myth. Instagram is where they find you. Your website is where they book.",
+   "accent": [
+    "myth.",
+    "book."
+   ],
+   "gap": 0.2,
+   "flash": true
+  },
+  {
+   "say": "Build it for phones first.",
+   "accent": [
+    "phones"
+   ],
+   "gap": 0.4
+  },
+  {
+   "say": "Fact. That's where your customers are.",
+   "accent": [
+    "fact."
+   ],
+   "gap": 0.2,
+   "flash": true
+  }
+ ],
+ "end": {
+  "say": "Comment a number, zero to four.",
+  "title": "How many did you get right?",
+  "typed": "0 to 4",
+  "foot": "Website prices as on ayinhet.com"
+ }
+}

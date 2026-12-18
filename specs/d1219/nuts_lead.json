@@ -1,0 +1,79 @@
+{
+ "voice": "am_michael",
+ "speed": 1.1,
+ "style": "bright",
+ "bpm": 112,
+ "cap_y": 1560,
+ "beats": [
+  {
+   "say": "Does it have nuts?",
+   "src": "/home/claude/work/nuts2.mp4",
+   "start": 1.6,
+   "end": 2.9,
+   "head": "Does it have nuts?",
+   "head_y": 262,
+   "accent": [
+    "nuts"
+   ],
+   "cap_y": 1180
+  },
+  {
+   "say": "If I ran a café, my staff would never answer that again.",
+   "src": "/home/claude/work/nuts2.mp4",
+   "start": 2.9,
+   "end": 5.7,
+   "accent": [
+    "never"
+   ],
+   "cap_y": 1180
+  },
+  {
+   "say": "Guests tap the cake and see every ingredient.",
+   "src": "/home/claude/work/nuts2.mp4",
+   "start": 5.7,
+   "end": 8.9,
+   "accent": [
+    "every"
+   ],
+   "cap_y": 1500
+  },
+  {
+   "say": "Allergens too. Yes, nuts.",
+   "src": "/home/claude/work/nuts2.mp4",
+   "start": 8.9,
+   "end": 11.6,
+   "flash": true,
+   "accent": [
+    "nuts."
+   ],
+   "cap_y": 1500
+  },
+  {
+   "say": "They add it to their order,",
+   "src": "/home/claude/work/nuts2.mp4",
+   "start": 11.6,
+   "end": 13.2,
+   "accent": [
+    "order,"
+   ],
+   "cap_y": 520
+  },
+  {
+   "say": "and send it to you on WhatsApp. Nobody waits for a waiter.",
+   "src": "/home/claude/work/nuts2.mp4",
+   "start": 13.2,
+   "end": 17.55,
+   "accent": [
+    "whatsapp.",
+    "waiter."
+   ],
+   "cap_y": 720
+  }
+ ],
+ "end": {
+  "say": "Comment WEBSITE and we'll send you a quote for your café.",
+  "title": "Want a menu like this for your café?",
+  "typed": "WEBSITE",
+  "foot": "Saffron & Salt is a concept café · ayinhet.com"
+ }
+}

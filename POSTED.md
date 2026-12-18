@@ -76,6 +76,26 @@ Pulled 2026-12-09 03:40Z via Zernio /analytics. Followers: 17. % non-followers i
 | 12-16 14:05 | Kettle Part 5/5 (REACH) | animated 2D series | 37 | 27 | n/a | 3.1s / 23s (14%) | 93.1 | 3 | 0 | 0 | 0 (no A/B votes) | n/a |
 | 12-16 16:07 | guess_business 0-3 (REACH) | quiz on demo close-ups | 42 | 34 | n/a | 6.3s / 22s (29%) | 60.6 | 3 | 0 | 0 | 0 | n/a |
 | 12-16 18:31 | clinic_book (LEAD) | phone mockup + VO | 22 | 16 | n/a | 5.5s / 16s (34%) | 85.7 | 4 | 0 | 0 | 0 | n/a |
+| 12-17 06:03 | HIRING next_notification | hiring reel | 55 | 36 | n/a | 3.3s / 11s (30%) | 89.2 | 4 | 0 | 0 | 0 | n/a |
+| 12-17 08:32 | perfume_lead (LEAD) | phone showcase + VO | 128 | 105 | n/a | 4.6s / 18s (26%) | 71.2 | 4 | 0 | 2 | 0 | n/a |
+| 12-17 11:31 | glow_reach (REACH) | glow-up before/after, rate 1-10 | 112 | 94 | n/a | 3.0s / 14s (22%) | 84.5 | 2 | 0 | 1 | 0 | n/a |
+| 12-17 14:03 | CARTOON gym_price (LEAD-ish, Aabaan's) | stick-figure comedy skit | 153 | 124 | n/a | 12.1s / 34s (36%) | 57.1 | 7 | 1 | 1 | 0 | n/a |
+| 12-17 16:06 | CARTOON law_alimony (Aabaan's) | stick-figure comedy skit | 270 | 227 | n/a | 14.2s / 38s (37%) | 47.5 | 6 | 1 | 1 | 0 | n/a |
+| 12-17 18:31 | CARTOON dentist_hold (Aabaan's) | stick-figure comedy skit | 218 | 182 | n/a | 11.7s / 32s (37%) | 44.9 | 7 | 1 | 5 | 0 | n/a |
+
+Pulled 2026-12-18 03:45Z (Zernio sync 03:06Z). Followers 19 (no change since 12-17). Account total views 7,627 across 66 posts incl. stories (0.31% of 2.5M; +1,028 since 12-17). 12-17 day: 936 views over 6 reels. Updated 12-16: menu3d 155/128, offplan 121/90, Kettle Part 5 51/39, guess 57/45, clinic 51/39.
+Read 12-17: THE CARTOON SKITS WON BY A MILE. Avg watch 11.7-14.2s (every other reel ever: 3-6s), skip 45-57% (others 71-95%), views 153-270 vs perfume 128 / glow 112 the same day. law_alimony 270 is our 2nd best reel ever; dentist got 5 saves. Story + twist + characters talking = people stay. Still 0 comments on all of them (they ask "DM us", not comment). Showcase/VO reels stay at 100-150.
+LEADS 12-18: none new. No comments on any 12-16/12-17 reel. itsfiras2 (WEBSITE lead from 12-16) has not replied to @ayinhet's DM. Inbox: raza.in31 sent an attachment 12-17 18:52Z (friend), aabaanrg73 14 unread (references), zahidon_zaza 3 unread (hiring reply, still unanswered).
+!! 12-18 (today) has NOTHING scheduled. The 12-17 evening thread made the Friday set (coffee_lead_wte + 4 cartoon reels with the "Watch till the end" pill: bakery, barber, cafe, restaurant; captions specs/d1218/cartoon/) but none was scheduled. Left for Aabaan's word (12-16 hold: he judges before Friday is scheduled). Not scheduled by the 12-18 run.
+
+## 2026-12-19 (Sat) scheduled 12-18 by the daily run; captions specs/d1219/cap_*.txt
+Cartoon reels are the clear winner, but this run can't make them (they come from Aabaan's own cartoon pipeline, no source here) and the 4 made for 12-18 are still waiting on him for TODAY, so 12-19 uses the unposted reels that are NOT in the Friday set + 1 new reel:
+- 08:30Z LEAD car_lead (ready/d1217/car_lead.mp4, 16.2s, never posted). cap_car.txt
+- 11:30Z LEAD nuts_lead NEW (ready/d1219/nuts_lead.mp4): "Does this have nuts?" -> restaurant demo on phone: carrot cake, ingredients (walnuts), allergens, add to order, send on WhatsApp. Ask WEBSITE (café). Spec specs/d1219/nuts_lead.json, capture plan in the spec dir.
+- 14:00Z REACH s2p1_salon_wA (ready/d1217/s2p1_salon_wA.mp4, never posted): Series 2 Part 1, "we went with A" (Kettle Part 5 had 0 votes). Ends with Part 2 homepage choice A dark & luxe / B soft & bright.
+- 16:00Z REACH myth_reach (ready/d1218/myth_reach.mp4, never posted): "Myth or fact?" 4 rounds, comment 0 to 4.
+- 18:30Z LEAD automation_lead (ready/d1217/automation_lead.mp4, never posted). cap_automation.txt
+Slots kept at 08:30/11:30/14:00/16:00/18:30Z (VIEWS.md; 05:30Z retired).
 
 Pulled 2026-12-17 03:43Z (Zernio sync 02:19Z). Followers 19 (+1 since 12-16). Account total views 6,599 across 60 posts incl. stories (0.26% of 2.5M; +561 since 12-16). 12-16 day: 352 views over 5 reels. LEAD avg 91 views (menu3d 149, offplan 102, clinic 22), REACH avg 40 (Kettle Part 5 37, guess 42). Updated: hiring one_call 248/170.
 Read 12-16: the phone showcase (menu3d) won again and brought the FIRST real WEBSITE comment. Short showcase of a real demo = best views, best skip rate (59.5%) and the only lead. guess_business had the best watch (6.3s, 60.6% skip) but small reach. Kettle Part 5 was the worst reel of the series (37 views, 93% skip): series numbers do not beat single reels (Parts 3-5: 88 / 79 / 37).

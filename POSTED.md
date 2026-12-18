@@ -90,12 +90,12 @@ LEADS 12-18: none new. No comments on any 12-16/12-17 reel. itsfiras2 (WEBSITE l
 
 ## 2026-12-19 (Sat) scheduled 12-18 by the daily run; captions specs/d1219/cap_*.txt
 Cartoon reels are the clear winner, but this run can't make them (they come from Aabaan's own cartoon pipeline, no source here) and the 4 made for 12-18 are still waiting on him for TODAY, so 12-19 uses the unposted reels that are NOT in the Friday set + 1 new reel:
-- 08:30Z LEAD car_lead (ready/d1217/car_lead.mp4, 16.2s, never posted). cap_car.txt
-- 11:30Z LEAD nuts_lead NEW (ready/d1219/nuts_lead.mp4): "Does this have nuts?" -> restaurant demo on phone: carrot cake, ingredients (walnuts), allergens, add to order, send on WhatsApp. Ask WEBSITE (café). Spec specs/d1219/nuts_lead.json, capture plan in the spec dir.
-- 14:00Z REACH s2p1_salon_wA (ready/d1217/s2p1_salon_wA.mp4, never posted): Series 2 Part 1, "we went with A" (Kettle Part 5 had 0 votes). Ends with Part 2 homepage choice A dark & luxe / B soft & bright.
-- 16:00Z REACH myth_reach (ready/d1218/myth_reach.mp4, never posted): "Myth or fact?" 4 rounds, comment 0 to 4.
-- 18:30Z LEAD automation_lead (ready/d1217/automation_lead.mp4, never posted). cap_automation.txt
-Slots kept at 08:30/11:30/14:00/16:00/18:30Z (VIEWS.md; 05:30Z retired).
+- 08:30Z LEAD car_lead (ready/d1217/car_lead.mp4, 16.2s, never posted). cap_car.txt. Zernio 6b24b146a45bea8807944c05
+- 11:30Z LEAD nuts_lead NEW (ready/d1219/nuts_lead.mp4): "Does this have nuts?" -> restaurant demo on phone: carrot cake, ingredients (walnuts), allergens, add to order, send on WhatsApp. Ask WEBSITE (café). Spec specs/d1219/nuts_lead.json, capture plan specs/d1219/nuts_capture_plan.json (model-viewer auto-rotate via js; drag doesn't turn it in cap2). Zernio 6b24b15743205036813d3c3b
+- 14:00Z REACH s2p1_salon_wA (ready/d1217/s2p1_salon_wA.mp4, never posted): Series 2 Part 1, "we went with A" (Kettle Part 5 had 0 votes). Ends with Part 2 homepage choice A dark & luxe / B soft & bright. Zernio 6b24b15a43205036813d3c47
+- 16:00Z REACH myth_reach (ready/d1218/myth_reach.mp4, never posted): "Myth or fact?" 4 rounds, comment 0 to 4. Zernio 6b24b15c43205036813d3c4d
+- 18:30Z LEAD automation_lead (ready/d1217/automation_lead.mp4, never posted). cap_automation.txt. Zernio 6b24b15e2eb3459d786b472e
+Slots kept at 08:30/11:30/14:00/16:00/18:30Z (VIEWS.md; 05:30Z retired). All 5 media pinned to commit 9f97646; read-back: 5 scheduled.
 
 Pulled 2026-12-17 03:43Z (Zernio sync 02:19Z). Followers 19 (+1 since 12-16). Account total views 6,599 across 60 posts incl. stories (0.26% of 2.5M; +561 since 12-16). 12-16 day: 352 views over 5 reels. LEAD avg 91 views (menu3d 149, offplan 102, clinic 22), REACH avg 40 (Kettle Part 5 37, guess 42). Updated: hiring one_call 248/170.
 Read 12-16: the phone showcase (menu3d) won again and brought the FIRST real WEBSITE comment. Short showcase of a real demo = best views, best skip rate (59.5%) and the only lead. guess_business had the best watch (6.3s, 60.6% skip) but small reach. Kettle Part 5 was the worst reel of the series (37 views, 93% skip): series numbers do not beat single reels (Parts 3-5: 88 / 79 / 37).
@@ -264,7 +264,7 @@ Zernio id 6b20d9e78f49f866d684d018, scheduled. Media ready/hiring/v2/one_call.mp
 All voiceover am_michael via tools/compose2.py, tools/music.py, burned word captions, comment-box end. Phone captures with tools/cap2.mjs (fixed: clock.pauseAt now uses the page's own clock, the old line crashed with "Cannot fast-forward to the past" on slow WebGL pages).
 - 08:30Z LEAD perfume_lead (18.0s): showcase, Écrin perfume demo: the bottle wall -> Ambre Fumé story -> scroll the notes (bergamot, pink pepper, labdanum, tobacco leaf). VO "If I sold perfume, I'd never sell it from a flat photo." Ask WEBSITE (perfume brand). Zernio 6b22124353c45bec04689f1f
 - 11:30Z LEAD car_lead (16.2s): "This isn't a video. It's a website." car-configurator on phone: red -> white -> midnight blue -> solar yellow, spin, doors open, driver's seat 360. Ask WEBSITE (car showroom). Zernio 6b22124f3f79a3d0e8c0b829
-- 14:00Z REACH s2p1_salon_wA (22.6s): SERIES 2 Part 1/5, Lune Hair Studio (concept brand), "we went with A, the salon". Ends with Part 2 homepage choice A dark & luxe / B soft & bright. Zernio 6b2212513f79a3d0e8c0b830. Swap variants: s2p1_salon_vA.mp4 + cap_s2p1_vA.txt, s2p1_gym_vB.mp4 + cap_s2p1_vB.txt (see SERIES.md).
+- 14:00Z REACH s2p1_salon_wA (22.6s): SERIES 2 Part 1/5, Lune Hair Studio (concept brand), "we went with A, the salon". Ends with Part 2 homepage choice A dark & luxe / B soft & bright. Zernio 6b24b15a43205036813d3c47 Zernio 6b2212513f79a3d0e8c0b830. Swap variants: s2p1_salon_vA.mp4 + cap_s2p1_vA.txt, s2p1_gym_vB.mp4 + cap_s2p1_vB.txt (see SERIES.md).
 - 16:00Z REACH glow_reach (14.2s): NEW format "glow-up": a made-up bakery site (Crumb & Co.) goes from 2009 to designed, section by section, then a before/after slider. Ask: comment 1 to 10. Zernio 6b22125ceb1cac26cbaee41a
 - 18:30Z LEAD automation_lead (22.0s): experiment, first reel on the WhatsApp/AI automation service: enquiry at 11pm -> captured, scored, CRM, WhatsApp + email reply, team pinged, follow-ups booked. Ask WEBSITE (business). Zernio 6b22125eeb1cac26cbaee425
 **CHANGED 12-16 20:50Z on Aabaan's word (he said: pick any good 3 cartoon reels for today, keep 2 normal reels; he'll judge before anything goes on Friday).** Final 12-17 schedule:

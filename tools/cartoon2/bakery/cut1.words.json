@@ -1,0 +1,531 @@
+{
+ "engine": "sherpa-onnx/parakeet",
+ "language": "en",
+ "duration": 38.635,
+ "word_timing": "measured",
+ "segments": [
+  {
+   "start": 0.152,
+   "end": 8.77,
+   "text": "This bakery takes every cake order by phone. Wait for the proposal kick. Hi, a cake that says happy birthday, dad. Got it.",
+   "words": [
+    {
+     "word": "This",
+     "start": 0.152,
+     "end": 0.392
+    },
+    {
+     "word": "bakery",
+     "start": 0.392,
+     "end": 0.872
+    },
+    {
+     "word": "takes",
+     "start": 0.872,
+     "end": 1.112
+    },
+    {
+     "word": "every",
+     "start": 1.112,
+     "end": 1.352
+    },
+    {
+     "word": "cake",
+     "start": 1.352,
+     "end": 1.752
+    },
+    {
+     "word": "order",
+     "start": 1.752,
+     "end": 2.152
+    },
+    {
+     "word": "by",
+     "start": 2.152,
+     "end": 2.392
+    },
+    {
+     "word": "phone.",
+     "start": 2.392,
+     "end": 3.032
+    },
+    {
+     "word": "Wait",
+     "start": 3.032,
+     "end": 3.352
+    },
+    {
+     "word": "for",
+     "start": 3.352,
+     "end": 3.512
+    },
+    {
+     "word": "the",
+     "start": 3.512,
+     "end": 3.672
+    },
+    {
+     "word": "proposal",
+     "start": 3.672,
+     "end": 4.152
+    },
+    {
+     "word": "kick.",
+     "start": 4.152,
+     "end": 4.752
+    },
+    {
+     "word": "Hi,",
+     "start": 4.872,
+     "end": 5.272
+    },
+    {
+     "word": "a",
+     "start": 5.272,
+     "end": 5.432
+    },
+    {
+     "word": "cake",
+     "start": 5.432,
+     "end": 5.752
+    },
+    {
+     "word": "that",
+     "start": 5.752,
+     "end": 5.912
+    },
+    {
+     "word": "says",
+     "start": 5.912,
+     "end": 6.232
+    },
+    {
+     "word": "happy",
+     "start": 6.232,
+     "end": 6.552
+    },
+    {
+     "word": "birthday,",
+     "start": 6.552,
+     "end": 6.952
+    },
+    {
+     "word": "dad.",
+     "start": 6.952,
+     "end": 7.462
+    },
+    {
+     "word": "Got",
+     "start": 7.592,
+     "end": 7.912
+    },
+    {
+     "word": "it.",
+     "start": 7.912,
+     "end": 8.332
+    }
+   ]
+  },
+  {
+   "start": 9.208,
+   "end": 11.81,
+   "text": "Bad. Happy retirement, Jim.",
+   "words": [
+    {
+     "word": "Bad.",
+     "start": 9.448,
+     "end": 9.958
+    },
+    {
+     "word": "Happy",
+     "start": 10.328,
+     "end": 10.648
+    },
+    {
+     "word": "retirement,",
+     "start": 10.648,
+     "end": 11.368
+    },
+    {
+     "word": "Jim.",
+     "start": 11.368,
+     "end": 11.81
+    }
+   ]
+  },
+  {
+   "start": 12.6,
+   "end": 15.65,
+   "text": "J I M. Easy, got it.",
+   "words": [
+    {
+     "word": "J",
+     "start": 12.84,
+     "end": 13.08
+    },
+    {
+     "word": "I",
+     "start": 13.08,
+     "end": 13.32
+    },
+    {
+     "word": "M.",
+     "start": 13.4,
+     "end": 13.73
+    },
+    {
+     "word": "Easy,",
+     "start": 13.96,
+     "end": 14.56
+    },
+    {
+     "word": "got",
+     "start": 14.6,
+     "end": 14.92
+    },
+    {
+     "word": "it.",
+     "start": 14.92,
+     "end": 15.34
+    }
+   ]
+  },
+  {
+   "start": 16.152,
+   "end": 17.666,
+   "text": "I have never been to a gym.",
+   "words": [
+    {
+     "word": "I",
+     "start": 16.152,
+     "end": 16.312
+    },
+    {
+     "word": "have",
+     "start": 16.312,
+     "end": 16.472
+    },
+    {
+     "word": "never",
+     "start": 16.472,
+     "end": 16.712
+    },
+    {
+     "word": "been",
+     "start": 16.712,
+     "end": 16.872
+    },
+    {
+     "word": "to",
+     "start": 16.872,
+     "end": 17.112
+    },
+    {
+     "word": "a",
+     "start": 17.112,
+     "end": 17.192
+    },
+    {
+     "word": "gym.",
+     "start": 17.192,
+     "end": 17.666
+    }
+   ]
+  },
+  {
+   "start": 18.36,
+   "end": 25.154,
+   "text": "Wrong cakes, now the big one. It's for my proposal: will you marry me, Lena? Lena totally got it.",
+   "words": [
+    {
+     "word": "Wrong",
+     "start": 18.44,
+     "end": 18.76
+    },
+    {
+     "word": "cakes,",
+     "start": 18.76,
+     "end": 19.4
+    },
+    {
+     "word": "now",
+     "start": 19.4,
+     "end": 19.56
+    },
+    {
+     "word": "the",
+     "start": 19.56,
+     "end": 19.8
+    },
+    {
+     "word": "big",
+     "start": 19.8,
+     "end": 20.04
+    },
+    {
+     "word": "one.",
+     "start": 20.04,
+     "end": 20.55
+    },
+    {
+     "word": "It's",
+     "start": 20.6,
+     "end": 20.76
+    },
+    {
+     "word": "for",
+     "start": 20.76,
+     "end": 20.92
+    },
+    {
+     "word": "my",
+     "start": 20.92,
+     "end": 21.16
+    },
+    {
+     "word": "proposal:",
+     "start": 21.16,
+     "end": 21.8
+    },
+    {
+     "word": "will",
+     "start": 21.8,
+     "end": 21.96
+    },
+    {
+     "word": "you",
+     "start": 21.96,
+     "end": 22.12
+    },
+    {
+     "word": "marry",
+     "start": 22.12,
+     "end": 22.36
+    },
+    {
+     "word": "me,",
+     "start": 22.36,
+     "end": 22.52
+    },
+    {
+     "word": "Lena?",
+     "start": 22.52,
+     "end": 23.12
+    },
+    {
+     "word": "Lena",
+     "start": 23.16,
+     "end": 23.67
+    },
+    {
+     "word": "totally",
+     "start": 23.72,
+     "end": 24.12
+    },
+    {
+     "word": "got",
+     "start": 24.12,
+     "end": 24.44
+    },
+    {
+     "word": "it.",
+     "start": 24.44,
+     "end": 24.86
+    }
+   ]
+  },
+  {
+   "start": 25.752,
+   "end": 26.434,
+   "text": "Liz Nina.",
+   "words": [
+    {
+     "word": "Liz",
+     "start": 25.832,
+     "end": 26.072
+    },
+    {
+     "word": "Nina.",
+     "start": 26.072,
+     "end": 26.434
+    }
+   ]
+  },
+  {
+   "start": 26.936,
+   "end": 27.97,
+   "text": "I can explain.",
+   "words": [
+    {
+     "word": "I",
+     "start": 26.936,
+     "end": 27.176
+    },
+    {
+     "word": "can",
+     "start": 27.176,
+     "end": 27.336
+    },
+    {
+     "word": "explain.",
+     "start": 27.336,
+     "end": 27.97
+    }
+   ]
+  },
+  {
+   "start": 28.536,
+   "end": 31.234,
+   "text": "Every misheard order is a cake you bake twice.",
+   "words": [
+    {
+     "word": "Every",
+     "start": 28.536,
+     "end": 28.776
+    },
+    {
+     "word": "misheard",
+     "start": 28.776,
+     "end": 29.336
+    },
+    {
+     "word": "order",
+     "start": 29.336,
+     "end": 29.656
+    },
+    {
+     "word": "is",
+     "start": 29.656,
+     "end": 29.816
+    },
+    {
+     "word": "a",
+     "start": 29.816,
+     "end": 29.976
+    },
+    {
+     "word": "cake",
+     "start": 29.976,
+     "end": 30.296
+    },
+    {
+     "word": "you",
+     "start": 30.296,
+     "end": 30.456
+    },
+    {
+     "word": "bake",
+     "start": 30.456,
+     "end": 30.776
+    },
+    {
+     "word": "twice.",
+     "start": 30.776,
+     "end": 31.234
+    }
+   ]
+  },
+  {
+   "start": 31.608,
+   "end": 37.954,
+   "text": "A website lets them type the name themselves, comment website, and will send you sites like these, with prices.",
+   "words": [
+    {
+     "word": "A",
+     "start": 31.608,
+     "end": 31.768
+    },
+    {
+     "word": "website",
+     "start": 31.768,
+     "end": 32.248
+    },
+    {
+     "word": "lets",
+     "start": 32.248,
+     "end": 32.488
+    },
+    {
+     "word": "them",
+     "start": 32.488,
+     "end": 32.648
+    },
+    {
+     "word": "type",
+     "start": 32.648,
+     "end": 32.888
+    },
+    {
+     "word": "the",
+     "start": 32.888,
+     "end": 33.048
+    },
+    {
+     "word": "name",
+     "start": 33.048,
+     "end": 33.368
+    },
+    {
+     "word": "themselves,",
+     "start": 33.368,
+     "end": 34.168
+    },
+    {
+     "word": "comment",
+     "start": 34.168,
+     "end": 34.648
+    },
+    {
+     "word": "website,",
+     "start": 34.648,
+     "end": 35.208
+    },
+    {
+     "word": "and",
+     "start": 35.208,
+     "end": 35.368
+    },
+    {
+     "word": "will",
+     "start": 35.368,
+     "end": 35.608
+    },
+    {
+     "word": "send",
+     "start": 35.608,
+     "end": 35.768
+    },
+    {
+     "word": "you",
+     "start": 35.768,
+     "end": 35.928
+    },
+    {
+     "word": "sites",
+     "start": 35.928,
+     "end": 36.328
+    },
+    {
+     "word": "like",
+     "start": 36.328,
+     "end": 36.568
+    },
+    {
+     "word": "these,",
+     "start": 36.568,
+     "end": 37.048
+    },
+    {
+     "word": "with",
+     "start": 37.048,
+     "end": 37.208
+    },
+    {
+     "word": "prices.",
+     "start": 37.208,
+     "end": 37.954
+    }
+   ]
+  }
+ ]
+}

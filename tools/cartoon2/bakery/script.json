@@ -1,0 +1,130 @@
+{
+ "name": "bakery",
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "This bakery takes every cake order by phone. Wait for the proposal cake.",
+   "gap": 0.35
+  },
+  {
+   "id": "l2",
+   "who": "kid",
+   "say": "Hi! A cake that says, Happy Birthday, Dad.",
+   "gap": 0.2
+  },
+  {
+   "id": "l3",
+   "who": "baker",
+   "say": "Got it!",
+   "gap": 0.9
+  },
+  {
+   "id": "l4",
+   "who": "dad",
+   "say": "Bad?",
+   "gap": 0.6
+  },
+  {
+   "id": "l5",
+   "who": "cowork",
+   "say": "Happy retirement, Jim. J-I-M.",
+   "gap": 0.2,
+   "speak": "Happy retirement, Jim. J. I. M."
+  },
+  {
+   "id": "l6",
+   "who": "baker",
+   "say": "Easy. Got it!",
+   "gap": 0.9
+  },
+  {
+   "id": "l7",
+   "who": "jim",
+   "say": "I have never been to a gym.",
+   "gap": 0.5
+  },
+  {
+   "id": "l8",
+   "who": "narr",
+   "say": "Two wrong cakes. Now, the big one.",
+   "gap": 0.4
+  },
+  {
+   "id": "l9",
+   "who": "prop",
+   "say": "It's for my proposal. Will you marry me, Lina.",
+   "gap": 0.2
+  },
+  {
+   "id": "l10",
+   "who": "baker",
+   "say": "Lina. Totally got it!",
+   "gap": 1.0
+  },
+  {
+   "id": "l11",
+   "who": "lina",
+   "say": "Who's Nina?",
+   "gap": 0.45
+  },
+  {
+   "id": "l12",
+   "who": "prop",
+   "say": "I can explain.",
+   "gap": 0.5
+  },
+  {
+   "id": "l13",
+   "who": "narr",
+   "say": "Every misheard order is a cake you bake twice.",
+   "gap": 0.35
+  },
+  {
+   "id": "l14",
+   "who": "narr",
+   "say": "A website lets them type the name themselves.",
+   "gap": 0.2
+  },
+  {
+   "id": "l15",
+   "who": "narr",
+   "say": "Comment WEBSITE and we'll send you sites like these, with prices.",
+   "gap": 0.5
+  }
+ ],
+ "voices": {
+  "narr": [
+   "am_michael",
+   1.1
+  ],
+  "baker": [
+   "bm_george",
+   1.05
+  ],
+  "kid": [
+   "af_sky",
+   1.1
+  ],
+  "dad": [
+   "am_adam",
+   0.95
+  ],
+  "cowork": [
+   "af_nicole",
+   1.0
+  ],
+  "jim": [
+   "bm_lewis",
+   1.0
+  ],
+  "prop": [
+   "am_liam",
+   1.1
+  ],
+  "lina": [
+   "af_bella",
+   1.0
+  ]
+ }
+}

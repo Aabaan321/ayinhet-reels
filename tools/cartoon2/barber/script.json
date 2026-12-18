@@ -1,0 +1,125 @@
+{
+ "name": "barber",
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "Same guy. Same question. Three days in a row. Wait for day three.",
+   "gap": 0.4
+  },
+  {
+   "id": "l2",
+   "who": "guy",
+   "say": "Bro, how long for a haircut?",
+   "gap": 0.2
+  },
+  {
+   "id": "l3",
+   "who": "barber",
+   "say": "Two hours.",
+   "gap": 0.15
+  },
+  {
+   "id": "l4",
+   "who": "guy",
+   "say": "Cool. Bye.",
+   "gap": 0.8
+  },
+  {
+   "id": "l5",
+   "who": "guy",
+   "say": "How long today?",
+   "gap": 0.2
+  },
+  {
+   "id": "l6",
+   "who": "barber",
+   "say": "Three hours.",
+   "gap": 0.3
+  },
+  {
+   "id": "l7",
+   "who": "narr",
+   "say": "Gone again. Business is booming.",
+   "gap": 0.4
+  },
+  {
+   "id": "l8",
+   "who": "narr",
+   "say": "Now, day three. Watch his face.",
+   "gap": 0.45
+  },
+  {
+   "id": "l9",
+   "who": "guy",
+   "say": "How long?",
+   "gap": 0.15
+  },
+  {
+   "id": "l10",
+   "who": "barber",
+   "say": "Thirty minutes.",
+   "gap": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "guy",
+   "say": "Thirty?! Oh no. I mean, okay, bye!",
+   "gap": 0.3
+  },
+  {
+   "id": "l12",
+   "who": "barber",
+   "say": "Follow him.",
+   "gap": 0.35
+  },
+  {
+   "id": "l13",
+   "who": "narr",
+   "say": "So the apprentice followed him.",
+   "gap": 2.0
+  },
+  {
+   "id": "l14",
+   "who": "app",
+   "say": "Boss... he went to your house.",
+   "gap": 0.8
+  },
+  {
+   "id": "l15",
+   "who": "narr",
+   "say": "Customers who can't see your wait time guess. Some of them leave.",
+   "gap": 0.35
+  },
+  {
+   "id": "l16",
+   "who": "narr",
+   "say": "A booking page shows real open slots.",
+   "gap": 0.2
+  },
+  {
+   "id": "l17",
+   "who": "narr",
+   "say": "Comment WEBSITE and we'll send you sites like these, with prices.",
+   "gap": 0.5
+  }
+ ],
+ "voices": {
+  "barber": [
+   "bm_george",
+   0.98
+  ],
+  "guy": [
+   "am_liam",
+   1.05
+  ],
+  "app": [
+   "am_echo",
+   1.0
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ }
+}

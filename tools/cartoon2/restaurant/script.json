@@ -1,0 +1,18 @@
+{"name":"restaurant","lines":[
+ {"id":"l1","who":"narr","say":"Luigi saved his best table for a guy who never came. Wait till you see where he was.","gap":0.3},
+ {"id":"l2","who":"guy","say":"Table for two. Eight PM.","gap":0.2},
+ {"id":"l3","who":"host","say":"The best table in the house. It's yours.","gap":0.4},
+ {"id":"l4","who":"narr","say":"Night one.","gap":0.5},
+ {"id":"l5","who":"host","say":"Any minute now.","gap":1.2},
+ {"id":"l6","who":"narr","say":"Night two. Same call. Same table.","gap":0.4},
+ {"id":"l7","who":"man","say":"Table for two?","gap":0.2},
+ {"id":"l8","who":"host","say":"Sorry. It's reserved.","gap":0.9},
+ {"id":"l9","who":"narr","say":"And then, the phone rings.","gap":0.4},
+ {"id":"l10","who":"rival","say":"Is he not coming to yours too?","gap":0.15},
+ {"id":"l11","who":"host","say":"Too?!","gap":0.6},
+ {"id":"l12","who":"guy","say":"Eh. I'll just order in.","gap":0.5},
+ {"id":"l13","who":"narr","say":"Every no-show is a table you could have sold twice.","gap":0.35},
+ {"id":"l14","who":"narr","say":"Online booking with reminders shows who's really coming.","gap":0.2},
+ {"id":"l15","who":"narr","say":"Comment WEBSITE and we'll send you sites like these, with prices.","gap":0.5}
+],
+"voices":{"host":["bm_lewis",1.0],"guy":["am_echo",1.0],"man":["am_adam",1.05],"rival":["am_fenrir",1.05],"narr":["am_michael",1.1]}}

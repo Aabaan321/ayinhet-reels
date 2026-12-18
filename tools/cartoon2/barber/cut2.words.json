@@ -1,0 +1,505 @@
+{
+ "engine": "sherpa-onnx/parakeet",
+ "language": "en",
+ "duration": 38.933,
+ "word_timing": "measured",
+ "segments": [
+  {
+   "start": 0.152,
+   "end": 13.602,
+   "text": "Same guy, same question. Three days in a row, wait for day three. Bro, how long for a haircut? Two hours. Cool by. How long today? Three hours. Gone again. Business is booming.",
+   "words": [
+    {
+     "word": "Same",
+     "start": 0.152,
+     "end": 0.472
+    },
+    {
+     "word": "guy,",
+     "start": 0.472,
+     "end": 0.982
+    },
+    {
+     "word": "same",
+     "start": 1.032,
+     "end": 1.272
+    },
+    {
+     "word": "question.",
+     "start": 1.272,
+     "end": 1.832
+    },
+    {
+     "word": "Three",
+     "start": 1.832,
+     "end": 2.072
+    },
+    {
+     "word": "days",
+     "start": 2.072,
+     "end": 2.312
+    },
+    {
+     "word": "in",
+     "start": 2.312,
+     "end": 2.472
+    },
+    {
+     "word": "a",
+     "start": 2.472,
+     "end": 2.552
+    },
+    {
+     "word": "row,",
+     "start": 2.552,
+     "end": 2.952
+    },
+    {
+     "word": "wait",
+     "start": 2.952,
+     "end": 3.272
+    },
+    {
+     "word": "for",
+     "start": 3.272,
+     "end": 3.432
+    },
+    {
+     "word": "day",
+     "start": 3.432,
+     "end": 3.672
+    },
+    {
+     "word": "three.",
+     "start": 3.672,
+     "end": 4.312
+    },
+    {
+     "word": "Bro,",
+     "start": 4.312,
+     "end": 4.792
+    },
+    {
+     "word": "how",
+     "start": 4.792,
+     "end": 4.952
+    },
+    {
+     "word": "long",
+     "start": 4.952,
+     "end": 5.192
+    },
+    {
+     "word": "for",
+     "start": 5.192,
+     "end": 5.352
+    },
+    {
+     "word": "a",
+     "start": 5.352,
+     "end": 5.432
+    },
+    {
+     "word": "haircut?",
+     "start": 5.432,
+     "end": 6.302
+    },
+    {
+     "word": "Two",
+     "start": 6.312,
+     "end": 6.632
+    },
+    {
+     "word": "hours.",
+     "start": 6.632,
+     "end": 7.322
+    },
+    {
+     "word": "Cool",
+     "start": 7.432,
+     "end": 7.912
+    },
+    {
+     "word": "by.",
+     "start": 7.912,
+     "end": 8.332
+    },
+    {
+     "word": "How",
+     "start": 9.272,
+     "end": 9.512
+    },
+    {
+     "word": "long",
+     "start": 9.512,
+     "end": 9.832
+    },
+    {
+     "word": "today?",
+     "start": 9.832,
+     "end": 10.522
+    },
+    {
+     "word": "Three",
+     "start": 10.632,
+     "end": 11.032
+    },
+    {
+     "word": "hours.",
+     "start": 11.032,
+     "end": 11.722
+    },
+    {
+     "word": "Gone",
+     "start": 11.912,
+     "end": 12.312
+    },
+    {
+     "word": "again.",
+     "start": 12.312,
+     "end": 12.632
+    },
+    {
+     "word": "Business",
+     "start": 12.632,
+     "end": 13.032
+    },
+    {
+     "word": "is",
+     "start": 13.032,
+     "end": 13.192
+    },
+    {
+     "word": "booming.",
+     "start": 13.192,
+     "end": 13.602
+    }
+   ]
+  },
+  {
+   "start": 14.104,
+   "end": 21.762,
+   "text": "Now, day three. Watch his face. How long? 30 minutes. 30? Oh, no, I mean, okay, bye. Follow him.",
+   "words": [
+    {
+     "word": "Now,",
+     "start": 14.104,
+     "end": 14.424
+    },
+    {
+     "word": "day",
+     "start": 14.424,
+     "end": 14.664
+    },
+    {
+     "word": "three.",
+     "start": 14.664,
+     "end": 15.064
+    },
+    {
+     "word": "Watch",
+     "start": 15.064,
+     "end": 15.384
+    },
+    {
+     "word": "his",
+     "start": 15.384,
+     "end": 15.624
+    },
+    {
+     "word": "face.",
+     "start": 15.624,
+     "end": 16.224
+    },
+    {
+     "word": "How",
+     "start": 16.504,
+     "end": 16.744
+    },
+    {
+     "word": "long?",
+     "start": 16.744,
+     "end": 17.344
+    },
+    {
+     "word": "30",
+     "start": 17.384,
+     "end": 17.714
+    },
+    {
+     "word": "minutes.",
+     "start": 17.864,
+     "end": 18.584
+    },
+    {
+     "word": "30?",
+     "start": 18.584,
+     "end": 19.004
+    },
+    {
+     "word": "Oh,",
+     "start": 19.144,
+     "end": 19.304
+    },
+    {
+     "word": "no,",
+     "start": 19.304,
+     "end": 19.544
+    },
+    {
+     "word": "I",
+     "start": 19.544,
+     "end": 19.624
+    },
+    {
+     "word": "mean,",
+     "start": 19.624,
+     "end": 19.784
+    },
+    {
+     "word": "okay,",
+     "start": 19.784,
+     "end": 20.104
+    },
+    {
+     "word": "bye.",
+     "start": 20.104,
+     "end": 20.614
+    },
+    {
+     "word": "Follow",
+     "start": 20.824,
+     "end": 21.224
+    },
+    {
+     "word": "him.",
+     "start": 21.224,
+     "end": 21.734
+    }
+   ]
+  },
+  {
+   "start": 22.392,
+   "end": 23.65,
+   "text": "The apprentice followed him.",
+   "words": [
+    {
+     "word": "The",
+     "start": 22.392,
+     "end": 22.552
+    },
+    {
+     "word": "apprentice",
+     "start": 22.552,
+     "end": 23.032
+    },
+    {
+     "word": "followed",
+     "start": 23.032,
+     "end": 23.352
+    },
+    {
+     "word": "him.",
+     "start": 23.352,
+     "end": 23.65
+    }
+   ]
+  },
+  {
+   "start": 25.816,
+   "end": 27.714,
+   "text": "Boss, he went to your house.",
+   "words": [
+    {
+     "word": "Boss,",
+     "start": 25.976,
+     "end": 26.376
+    },
+    {
+     "word": "he",
+     "start": 26.376,
+     "end": 26.456
+    },
+    {
+     "word": "went",
+     "start": 26.456,
+     "end": 26.616
+    },
+    {
+     "word": "to",
+     "start": 26.616,
+     "end": 26.776
+    },
+    {
+     "word": "your",
+     "start": 26.776,
+     "end": 26.936
+    },
+    {
+     "word": "house.",
+     "start": 26.936,
+     "end": 27.626
+    }
+   ]
+  },
+  {
+   "start": 28.216,
+   "end": 31.554,
+   "text": "Customers who can't see your wait time guess. Some of them leave.",
+   "words": [
+    {
+     "word": "Customers",
+     "start": 28.216,
+     "end": 28.776
+    },
+    {
+     "word": "who",
+     "start": 28.776,
+     "end": 28.856
+    },
+    {
+     "word": "can't",
+     "start": 28.856,
+     "end": 29.096
+    },
+    {
+     "word": "see",
+     "start": 29.096,
+     "end": 29.336
+    },
+    {
+     "word": "your",
+     "start": 29.336,
+     "end": 29.496
+    },
+    {
+     "word": "wait",
+     "start": 29.496,
+     "end": 29.816
+    },
+    {
+     "word": "time",
+     "start": 29.816,
+     "end": 30.136
+    },
+    {
+     "word": "guess.",
+     "start": 30.136,
+     "end": 30.776
+    },
+    {
+     "word": "Some",
+     "start": 30.776,
+     "end": 30.936
+    },
+    {
+     "word": "of",
+     "start": 30.936,
+     "end": 31.016
+    },
+    {
+     "word": "them",
+     "start": 31.016,
+     "end": 31.176
+    },
+    {
+     "word": "leave.",
+     "start": 31.176,
+     "end": 31.554
+    }
+   ]
+  },
+  {
+   "start": 32.056,
+   "end": 38.114,
+   "text": "Booking page shows real open slots, comment website, and we'll send you sites like these with prices.",
+   "words": [
+    {
+     "word": "Booking",
+     "start": 32.216,
+     "end": 32.536
+    },
+    {
+     "word": "page",
+     "start": 32.536,
+     "end": 32.776
+    },
+    {
+     "word": "shows",
+     "start": 32.776,
+     "end": 33.016
+    },
+    {
+     "word": "real",
+     "start": 33.016,
+     "end": 33.416
+    },
+    {
+     "word": "open",
+     "start": 33.416,
+     "end": 33.736
+    },
+    {
+     "word": "slots,",
+     "start": 33.736,
+     "end": 34.426
+    },
+    {
+     "word": "comment",
+     "start": 34.536,
+     "end": 34.936
+    },
+    {
+     "word": "website,",
+     "start": 34.936,
+     "end": 35.576
+    },
+    {
+     "word": "and",
+     "start": 35.576,
+     "end": 35.736
+    },
+    {
+     "word": "we'll",
+     "start": 35.736,
+     "end": 35.896
+    },
+    {
+     "word": "send",
+     "start": 35.896,
+     "end": 36.056
+    },
+    {
+     "word": "you",
+     "start": 36.056,
+     "end": 36.216
+    },
+    {
+     "word": "sites",
+     "start": 36.216,
+     "end": 36.616
+    },
+    {
+     "word": "like",
+     "start": 36.616,
+     "end": 36.856
+    },
+    {
+     "word": "these",
+     "start": 36.856,
+     "end": 37.256
+    },
+    {
+     "word": "with",
+     "start": 37.256,
+     "end": 37.496
+    },
+    {
+     "word": "prices.",
+     "start": 37.496,
+     "end": 38.114
+    }
+   ]
+  }
+ ]
+}

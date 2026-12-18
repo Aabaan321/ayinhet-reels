@@ -1,0 +1,21 @@
+{"name":"realestate","lines":[
+ {"id":"l1","who":"agent","say":"I sent you everything about the flat.","gap":0.2},
+ {"id":"l2","who":"sam","say":"You sent me forty photos.","gap":0.3},
+ {"id":"l3","who":"narr","say":"Wait for photo forty. It's art.","gap":0.4},
+ {"id":"l4","who":"narr","say":"Meet Sam. He just wants a two-bed flat.","gap":0.35},
+ {"id":"l5","who":"sam","say":"Is that... a thumb?","gap":0.5},
+ {"id":"l6","who":"sam","say":"Six photos of the toilet?","gap":0.5},
+ {"id":"l7","who":"sam","say":"Is there a balcony?","gap":0.3},
+ {"id":"l8","who":"agent","say":"Yes bro. Huge balcony.","gap":0.5},
+ {"id":"l9","who":"sam","say":"That's a wall.","gap":0.45},
+ {"id":"l10","who":"narr","say":"Then came the voice notes.","gap":0.15},
+ {"id":"l11","who":"agent","say":"Hello? Hello? Bro?","gap":0.45},
+ {"id":"l12","who":"narr","say":"And finally, photo forty.","gap":0.5},
+ {"id":"l13","who":"sam","say":"Is that... you?","gap":0.35},
+ {"id":"l14","who":"sam","say":"Okay. I'm out.","gap":0.8},
+ {"id":"l15","who":"agent","say":"He'll be back. I'll send more photos.","gap":0.4},
+ {"id":"l16","who":"narr","say":"Forty photos. Zero answers.","gap":0.35},
+ {"id":"l17","who":"narr","say":"Here's what a real one looks like.","gap":0.2},
+ {"id":"l18","who":"narr","say":"Comment WEBSITE and we'll send you sites like these, with prices.","gap":0.5}
+],
+"voices":{"agent":["am_fenrir",1.0],"sam":["am_liam",1.05],"narr":["am_michael",1.1]}}

@@ -287,3 +287,13 @@ Aabaan's words (12-17 18:54Z): post the 4 cartoon reels left + 1 normal reel, ca
 - 18:30Z CARTOON cafe_wte (33.2s) Zernio 6b24fee46c8261c5ca55dc45, isAiGenerated true
 Overlay tool: tools/watch_end.py. Captions: specs/d1218/cap_coffee.txt, specs/d1218/cartoon/cap_*.txt.
 Sat 12-19 posts (car, nuts, salon, myth, automation) left untouched.
+
+## 2026-12-19 (Sat) — 5 CARTOON v2 reels (new illustrated style), swapped in 12-18 19:53Z on Aabaan's "Schedule 5 for tomorrow"
+Media pinned to commit 313464b, ready/d1219/cartoon2/, captions specs/d1219/cap_c2_*.txt, isAiGenerated true. Source tools/cartoon2/.
+- 08:30Z (12:30 PM Dubai) cafe_nephew (40.4s, nephew's "free" café website) Zernio 6b258f1aaec4b13939c1a620
+- 11:30Z (3:30 PM) realestate (37.8s, agent sends 40 WhatsApp photos) Zernio 6b258f2ff86beca1ef47d9d9
+- 14:00Z (6 PM) bakery (38.6s, misheard cake names BAD/GYM/NINA) Zernio 6b258f331a0c54503eefa873
+- 16:00Z (8 PM) restaurant (38.1s, no-show table) Zernio 6b258f35aec4b13939c1a650
+- 18:30Z (10:30 PM) barber (38.9s, "how long?" -> KARIM's house) Zernio 6b258f381999e74986d3babd
+DELETED from Zernio (regular Saturday set, files kept): car_lead 6b24b146, nuts_lead 6b24b157, s2p1_salon_wA 6b24b15a, myth_reach 6b24b15c, automation_lead 6b24b15e.
+Like count hiding is his manual step.

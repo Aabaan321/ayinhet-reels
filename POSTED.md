@@ -277,3 +277,13 @@ All voiceover am_michael via tools/compose2.py, tools/music.py, burned word capt
 Cartoon files: ready/d1217/cartoon/ (commit b3887b3). DELETED from Zernio: car_lead 6b22124f, s2p1_salon_wA 6b221251, automation_lead 6b22125e (unused; can be reused later).
 Footage used 12-17: perfume wall + Ambre Fumé story scroll, car-configurator paint/doors/driver view (phone, dpr 1.5 because swiftshader phone capture runs ~15s/frame at dpr 2.5), automation form -> full pipeline.
 Scenes: tools/kin/s2.js (s2: query b=salon|gym, went=1; glow), appended to kin.html by kin/build.sh; render with kin/make.py.
+
+## 2026-12-18 (Friday) — 4 cartoons + 1 normal, all with "WATCH TILL THE END" pill at top
+Aabaan's words (12-17 18:54Z): post the 4 cartoon reels left + 1 normal reel, cancel the other 4 normal reels, add "watch till the end" at the top. Times approved 12-18 09:36Z ("Do it"). None of the other 4 normal Friday reels was ever in Zernio; files kept in ready/d1218/.
+- 10:00Z NORMAL coffee_lead_wte (18.5s, pill y=250) Zernio 6b24fec56c8261c5ca55dbb3
+- 11:30Z CARTOON bakery_wte (34.5s, pill y=88) Zernio 6b24fedb6c8261c5ca55dc12, isAiGenerated true
+- 14:00Z CARTOON restaurant_wte (35.9s) Zernio 6b24fede793a8e20deed2372, isAiGenerated true
+- 16:00Z CARTOON barber_short_wte (30.2s) Zernio 6b24fee1793a8e20deed237a, isAiGenerated true
+- 18:30Z CARTOON cafe_wte (33.2s) Zernio 6b24fee46c8261c5ca55dc45, isAiGenerated true
+Overlay tool: tools/watch_end.py. Captions: specs/d1218/cap_coffee.txt, specs/d1218/cartoon/cap_*.txt.
+Sat 12-19 posts (car, nuts, salon, myth, automation) left untouched.

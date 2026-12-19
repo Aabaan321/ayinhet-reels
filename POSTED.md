@@ -309,9 +309,9 @@ Like count hiding is his manual step.
 
 ## 2026-12-20 (Sun) scheduled 12-19 by the daily run: 5 NEW CARTOON v2 reels made here (illustrated style, "Watch till the end" pill)
 Built in this run with tools/cartoon2/d1220 (kit.js = shared person()/endings, one scene.js per reel, events.py + mix2.py sound, build.sh render). Kokoro voices, narrator am_michael. All 18-24s (the 9-24s rule), hook spoken + yellow banner from frame 1. Endings: "Live demo sites, built by Ayinhet" phones with real captures (clinic booking, automation, hotel view, coffee) + WEBSITE comment box. No black frames (blackdetect), contact sheets checked. Captions specs/d1220/cap_*.txt, media ready/d1220/.
-- 08:30Z LEAD sofa (23.4s): asks "is the oak sofa available?" at 11 PM, shop replies day 3, she's sitting on the other shop's sofa. Automation demo. WEBSITE (shop).
-- 11:30Z LEAD hotel (23.9s): paid for sea view, curtains open on a wall, lean left to see a sliver. Hotel view demo. WEBSITE (hotel).
-- 14:00Z REACH rafi1 (24.0s): NEW SERIES "Rafi's Café" Part 1/5 (cartoon, concept café): empty café, Maya can't find it online and walks past. Part 2 choice: A = website with his menu, B = nephew runs his Instagram. Comment A or B.
-- 16:00Z REACH three (18.0s): NEW format "Every café has these 3 customers. Which one are you?" Comment 1, 2 or 3.
-- 18:30Z LEAD salon (24.2s): she calls the salon 3 times, call 3 is Mama who booked across the street. Booking demo. WEBSITE (salon).
-Slots: evening did best for the cartoons, so the strongest twist (salon) is at 18:30Z.
+- 08:30Z LEAD sofa (23.4s) Zernio 6b26037e3a1a73a1acf443f1: asks "is the oak sofa available?" at 11 PM, shop replies day 3, she's sitting on the other shop's sofa. Automation demo. WEBSITE (shop).
+- 11:30Z LEAD hotel (23.9s) Zernio 6b26039a3a1a73a1acf44433: paid for sea view, curtains open on a wall, lean left to see a sliver. Hotel view demo. WEBSITE (hotel).
+- 14:00Z REACH rafi1 (24.0s) Zernio 6b26039c3b51d7af1b9790aa: NEW SERIES "Rafi's Café" Part 1/5 (cartoon, concept café): empty café, Maya can't find it online and walks past. Part 2 choice: A = website with his menu, B = nephew runs his Instagram. Comment A or B.
+- 16:00Z REACH three (18.0s) Zernio 6b26039e3b51d7af1b9790b7: NEW format "Every café has these 3 customers. Which one are you?" Comment 1, 2 or 3.
+- 18:30Z LEAD salon (24.2s) Zernio 6b2603a14edf1829a8129cde: she calls the salon 3 times, call 3 is Mama who booked across the street. Booking demo. WEBSITE (salon).
+Slots: evening did best for the cartoons, so the strongest twist (salon) is at 18:30Z. All 5 media pinned to commit 3c13ed2, isAiGenerated true. Today's (12-19) 5 cartoon v2 reels from the 12-18 thread are untouched. Like-count hiding stays his manual step.

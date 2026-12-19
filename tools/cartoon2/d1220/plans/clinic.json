@@ -1,0 +1,7 @@
+{"slug":"clinic-booking","out":"/home/claude/cap/clinic","fps":20,"dpr":1.25,"warm":6000,"actions":[
+{"type":"hold","sec":0.5},
+{"type":"click","text":"Teeth whitening","sec":1.1},
+{"type":"click","text":"Dr. Sara Haddad","sec":1.1},
+{"type":"js","code":"(()=>{const u=document.querySelector('[aria-label=Day]');const b=u&&u.querySelectorAll('button');if(b&&b[1])b[1].click();})()","sec":0.9},
+{"type":"js","code":"(()=>{const u=document.querySelector('[aria-label=Time]');const b=u&&[...u.querySelectorAll('button')].filter(x=>!x.disabled);if(b&&b[2])b[2].click();})()","sec":1.4}
+]}

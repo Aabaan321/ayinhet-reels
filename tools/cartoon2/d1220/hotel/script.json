@@ -1,0 +1,74 @@
+{
+ "name": "hotel",
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "He paid extra for the sea view. Wait till he opens the curtains.",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "guest",
+   "say": "One sea view room, please.",
+   "gap": 0.15
+  },
+  {
+   "id": "l3",
+   "who": "clerk",
+   "say": "Of course, sir. Full sea view.",
+   "gap": 0.5
+  },
+  {
+   "id": "l4",
+   "who": "narr",
+   "say": "He opens the curtains.",
+   "gap": 0.55
+  },
+  {
+   "id": "l5",
+   "who": "guest",
+   "say": "That's a wall.",
+   "gap": 0.4
+  },
+  {
+   "id": "l6",
+   "who": "clerk",
+   "say": "Lean left, sir. More. More!",
+   "gap": 0.3
+  },
+  {
+   "id": "l7",
+   "who": "guest",
+   "say": "Oh! I see it. A little bit of it.",
+   "gap": 0.5
+  },
+  {
+   "id": "l8",
+   "who": "narr",
+   "say": "Guests want to see the view before they pay for it.",
+   "gap": 0.3
+  },
+  {
+   "id": "l9",
+   "who": "narr",
+   "say": "Comment WEBSITE and we'll send you sites like these, with prices.",
+   "gap": 0.5
+  }
+ ],
+ "voices": {
+  "guest": [
+   "am_liam",
+   1.05
+  ],
+  "clerk": [
+   "bm_george",
+   1.0
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.5
+}

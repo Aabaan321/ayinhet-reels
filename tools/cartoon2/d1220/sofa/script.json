@@ -1,0 +1,80 @@
+{
+ "name": "sofa",
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "She asked at eleven PM. The shop replied on day three.",
+   "gap": 0.24
+  },
+  {
+   "id": "l2",
+   "who": "sara",
+   "say": "Is the oak sofa still available?",
+   "gap": 0.35
+  },
+  {
+   "id": "l3",
+   "who": "narr",
+   "say": "Day one. Nothing.",
+   "gap": 0.24
+  },
+  {
+   "id": "l4",
+   "who": "narr",
+   "say": "Day two. Still nothing.",
+   "gap": 0.21
+  },
+  {
+   "id": "l5",
+   "who": "sara",
+   "say": "Okay. Bye.",
+   "gap": 0.35
+  },
+  {
+   "id": "l6",
+   "who": "narr",
+   "say": "Day three.",
+   "gap": 0.21
+  },
+  {
+   "id": "l7",
+   "who": "owner",
+   "say": "Hi dear! Yes, available!",
+   "gap": 0.21
+  },
+  {
+   "id": "l8",
+   "who": "sara",
+   "say": "I know. I'm sitting on it. From the other shop.",
+   "gap": 0.42
+  },
+  {
+   "id": "l9",
+   "who": "narr",
+   "say": "A website form replies in seconds. Even at night.",
+   "gap": 0.21
+  },
+  {
+   "id": "l10",
+   "who": "narr",
+   "say": "Comment WEBSITE and we'll send you sites like these, with prices.",
+   "gap": 0.5
+  }
+ ],
+ "voices": {
+  "sara": [
+   "af_heart",
+   1.05
+  ],
+  "owner": [
+   "am_adam",
+   1.05
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.4
+}

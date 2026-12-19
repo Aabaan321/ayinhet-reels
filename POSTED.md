@@ -82,6 +82,15 @@ Pulled 2026-12-09 03:40Z via Zernio /analytics. Followers: 17. % non-followers i
 | 12-17 14:03 | CARTOON gym_price (LEAD-ish, Aabaan's) | stick-figure comedy skit | 153 | 124 | n/a | 12.1s / 34s (36%) | 57.1 | 7 | 1 | 1 | 0 | n/a |
 | 12-17 16:06 | CARTOON law_alimony (Aabaan's) | stick-figure comedy skit | 270 | 227 | n/a | 14.2s / 38s (37%) | 47.5 | 6 | 1 | 1 | 0 | n/a |
 | 12-17 18:31 | CARTOON dentist_hold (Aabaan's) | stick-figure comedy skit | 218 | 182 | n/a | 11.7s / 32s (37%) | 44.9 | 7 | 1 | 5 | 0 | n/a |
+| 12-18 10:02 | coffee_lead_wte (LEAD, normal) | phone showcase + VO + WTE pill | 120 | 105 | n/a | 3.3s / 18s (18%) | 76.9 | 4 | 1 | 1 | 0 | n/a |
+| 12-18 11:32 | CARTOON bakery_wte (Aabaan's stick-figure) | comedy skit + WTE pill | 1,193 | 1,043 | n/a | 15.8s / 34s (46%) | 39.1 | 18 | 2 | 3 | 0 | n/a |
+| 12-18 14:02 | CARTOON restaurant_wte (no-show) | comedy skit + WTE pill | 1,459 | 1,189 | n/a | 17.3s / 35s (49%) | 31.2 | 19 | 0 | 3 | 0 | n/a |
+| 12-18 16:03 | CARTOON cafe_wte (the line) | comedy skit + WTE pill | 1,341 | 1,202 | n/a | 16.3s / 33s (49%) | 33.9 | 17 | 0 | 3 | 0 | n/a |
+| 12-18 18:05 | CARTOON barber_short_wte | comedy skit + WTE pill | 1,874 | 1,600 | n/a | 17.2s / 30s (57%) | 25.6 | 33 | 0 | 6 | 0 | n/a |
+
+Pulled 2026-12-19 03:45Z (Zernio sync 02:04Z). Followers 19 (API value last refreshed 12-18 13:27Z, so it may lag). Account total views 13,832 across 71 posts incl. stories (0.55% of 2.5M; +6,205 since 12-18). 12-18 day: 5,987 views over 5 reels. Updated 12-17: law_alimony 394/328, dentist 261/218, gym 168/132, perfume_lead 140/116, glow 122/102.
+Read 12-18: BREAKOUT. All 4 cartoon skits passed 1,000 views (1,193 / 1,459 / 1,341 / 1,874); the one normal reel the same day got 120. Avg watch 15.8-17.3s, skip 26-39%, the shortest skit (barber, 30s) did best on every metric. Still 0 comments and 0 leads on all of them, and the follower count hasn't moved in the API yet. The "Watch till the end" pill + story with a twist is the format; demo/showcase reels are now ~10x behind.
+LEADS 12-19: none. 0 comments on every 12-18 reel. Inbox: raza.in31 (friend) sent an attachment 12-18 14:06Z; itsfiras2 (12-16 WEBSITE lead) still hasn't replied to @ayinhet's DM; aabaanrg73 14 unread (his references), zahidon_zaza hiring reply still unanswered.
 
 Pulled 2026-12-18 03:45Z (Zernio sync 03:06Z). Followers 19 (no change since 12-17). Account total views 7,627 across 66 posts incl. stories (0.31% of 2.5M; +1,028 since 12-17). 12-17 day: 936 views over 6 reels. Updated 12-16: menu3d 155/128, offplan 121/90, Kettle Part 5 51/39, guess 57/45, clinic 51/39.
 Read 12-17: THE CARTOON SKITS WON BY A MILE. Avg watch 11.7-14.2s (every other reel ever: 3-6s), skip 45-57% (others 71-95%), views 153-270 vs perfume 128 / glow 112 the same day. law_alimony 270 is our 2nd best reel ever; dentist got 5 saves. Story + twist + characters talking = people stay. Still 0 comments on all of them (they ask "DM us", not comment). Showcase/VO reels stay at 100-150.
@@ -297,3 +306,12 @@ Media pinned to commit 313464b, ready/d1219/cartoon2/, captions specs/d1219/cap_
 - 18:30Z (10:30 PM) barber (38.9s, "how long?" -> KARIM's house) Zernio 6b258f381999e74986d3babd
 DELETED from Zernio (regular Saturday set, files kept): car_lead 6b24b146, nuts_lead 6b24b157, s2p1_salon_wA 6b24b15a, myth_reach 6b24b15c, automation_lead 6b24b15e.
 Like count hiding is his manual step.
+
+## 2026-12-20 (Sun) scheduled 12-19 by the daily run: 5 NEW CARTOON v2 reels made here (illustrated style, "Watch till the end" pill)
+Built in this run with tools/cartoon2/d1220 (kit.js = shared person()/endings, one scene.js per reel, events.py + mix2.py sound, build.sh render). Kokoro voices, narrator am_michael. All 18-24s (the 9-24s rule), hook spoken + yellow banner from frame 1. Endings: "Live demo sites, built by Ayinhet" phones with real captures (clinic booking, automation, hotel view, coffee) + WEBSITE comment box. No black frames (blackdetect), contact sheets checked. Captions specs/d1220/cap_*.txt, media ready/d1220/.
+- 08:30Z LEAD sofa (23.4s): asks "is the oak sofa available?" at 11 PM, shop replies day 3, she's sitting on the other shop's sofa. Automation demo. WEBSITE (shop).
+- 11:30Z LEAD hotel (23.9s): paid for sea view, curtains open on a wall, lean left to see a sliver. Hotel view demo. WEBSITE (hotel).
+- 14:00Z REACH rafi1 (24.0s): NEW SERIES "Rafi's Café" Part 1/5 (cartoon, concept café): empty café, Maya can't find it online and walks past. Part 2 choice: A = website with his menu, B = nephew runs his Instagram. Comment A or B.
+- 16:00Z REACH three (18.0s): NEW format "Every café has these 3 customers. Which one are you?" Comment 1, 2 or 3.
+- 18:30Z LEAD salon (24.2s): she calls the salon 3 times, call 3 is Mama who booked across the street. Booking demo. WEBSITE (salon).
+Slots: evening did best for the cartoons, so the strongest twist (salon) is at 18:30Z.

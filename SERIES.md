@@ -63,3 +63,10 @@ Every part ends with a clear 2-option choice for the next part (A or B), and the
 - Probation still applies: Kettle Parts 3-5 did 88 / 79 / 51 views while the cartoon skits did 153-270. If S2 Part 1 lands below the same day's single-reel average, end Series 2 after Part 2 and use 14:00Z for a standalone format.
 
 ## 12-18 19:53Z: Series 2 Part 1 (Lune, 12-19 14:00Z, Zernio 6b24b15a) DELETED — Saturday became 5 cartoon v2 reels on Aabaan's word. Series 2 stays paused; nothing to count on 12-20.
+
+## 12-19 run: SERIES 3 = RAFI'S CAFÉ (cartoon, concept café), Part 1 posts 12-20 14:00Z
+- Kettle 71 numbers never beat single reels and Series 2 (Lune) is paused on Aabaan's word, so the series moved into the cartoon style that broke out on 12-18 (1,193-1,874 views per skit). Characters: Rafi (café owner, lib.js rafi), Maya (af_heart), Zaid the nephew (lib.js zaid). Rafi's Café = cartoon concept café; say so in every caption.
+- Part 1 (tools/cartoon2/d1220/rafi1): "PART 1/5 · RAFI'S CAFÉ" badge from frame 1. Empty café -> Maya searches "coffee near me", Rafi's has no photos/menu, she skips it and walks past his window with another café's cup. Ends with the Part 2 choice: A = we build Rafi a website with his menu, B = his nephew runs his Instagram. Comment box "A or B".
+- >>> 12-20 RUN: Part 1 posts 12-20 14:00Z, AFTER the 12-20 run, so there are no votes yet. Build Part 2 as "we went with A" (website) and schedule it for 12-21 14:00Z; ALSO render a B variant (Zaid's Instagram) if time allows. The 12-21 run counts A/B comments on Part 1 (ignore @ayinhet and note Aabaan's own accounts aabaangr73/aabaanrg73) and swaps the 12-21 post to "you picked A/B" only if real votes say so. Never claim votes that did not happen.
+- Plan: Part 2 the fix (website or Instagram), Part 3 ordering ahead, Part 4 WhatsApp / loyalty, Part 5 launch + honest Ayinhet price (one page from $99 / AED 349 / ₹9,999; Basic from $499 / AED 999 / ₹24,999).
+- Probation: if Part 1 lands well below the same day's cartoon singles, end the series after Part 2 and keep 14:00Z for standalone cartoon skits.

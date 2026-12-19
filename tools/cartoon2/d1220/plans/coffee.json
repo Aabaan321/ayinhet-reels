@@ -1,0 +1,4 @@
+{"slug":"coffee","out":"/home/claude/cap/coffee","fps":20,"dpr":1.25,"warm":10000,"actions":[
+{"type":"hold","sec":0.4},
+{"type":"scroll","to":3200,"sec":5.5}
+]}

@@ -1,0 +1,172 @@
+{
+"sfx": [
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 0.2,
+"gain": -4
+},
+{
+"file": "/home/claude/cart/snd/impact.wav",
+"t": 0.25,
+"gain": -14
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 1.22,
+"gain": -6
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 6.57,
+"gain": -6
+},
+{
+"file": "/home/claude/cart/snd/whoosh.wav",
+"t": 8.029,
+"gain": -10
+},
+{
+"file": "/home/claude/cart/snd/tick.wav",
+"t": 8.429,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/tick.wav",
+"t": 8.609,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/tick.wav",
+"t": 8.789,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/tick.wav",
+"t": 8.969,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/tick.wav",
+"t": 9.149,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/tick.wav",
+"t": 9.329,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/tick.wav",
+"t": 9.509,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/tick.wav",
+"t": 9.689,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/tick.wav",
+"t": 9.869,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/whoosh-heavy.wav",
+"t": 10.001,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/impact.wav",
+"t": 10.101,
+"gain": -9
+},
+{
+"synth": "crickets",
+"t": 10.451,
+"dur": 1.395,
+"gain": -12
+},
+{
+"file": "/home/claude/cart/snd/whoosh.wav",
+"t": 11.546,
+"gain": -10
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 14.658,
+"gain": -6
+},
+{
+"file": "/home/claude/cart/snd/shimmer.wav",
+"t": 14.458,
+"gain": -12
+},
+{
+"file": "/home/claude/cart/snd/hit.wav",
+"t": 16.329,
+"gain": -10
+},
+{
+"file": "/home/claude/cart/snd/hit.wav",
+"t": 16.779,
+"gain": -12
+},
+{
+"file": "/home/claude/cart/snd/riser.wav",
+"t": 16.729,
+"gain": -18
+},
+{
+"file": "/home/claude/cart/snd/whoosh-heavy.wav",
+"t": 17.579,
+"gain": -10
+},
+{
+"file": "/home/claude/cart/snd/shimmer.wav",
+"t": 17.729,
+"gain": -14
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 21.196,
+"gain": -6
+},
+{
+"file": "/home/claude/cart/snd/click.wav",
+"t": 21.546,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/click.wav",
+"t": 21.746,
+"gain": -9
+}
+],
+"music": [
+{
+"file": "/home/claude/cart/snd/bed_lux.wav",
+"start": 0,
+"end": 10.051,
+"gain": -9,
+"fade_out": 0.1
+},
+{
+"file": "/home/claude/cart/snd/bed_play.wav",
+"start": 11.746,
+"end": 16.279,
+"gain": -11,
+"fade_in": 0.2,
+"fade_out": 0.1
+},
+{
+"file": "/home/claude/cart/snd/bed_end.wav",
+"start": 17.729,
+"end": 23.896,
+"gain": -10,
+"fade_in": 0.1,
+"fade_out": 0.4
+}
+],
+"duck": 12,
+"vo_gain": 2
+}

@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:"Archivo Black";src:url(file:///root/.video-studio/fonts/ArchivoBlack-Regular.ttf)}
+@font-face{font-family:"DM Serif";src:url(file:///root/.video-studio/fonts/DMSerifDisplay-Regular.ttf)}
+@font-face{font-family:"Inter";font-weight:400;src:url(file:///usr/share/fonts/opentype/inter/Inter-Regular.otf)}
+@font-face{font-family:"Inter";font-weight:600;src:url(file:///usr/share/fonts/opentype/inter/Inter-SemiBold.otf)}
+@font-face{font-family:"Inter";font-weight:800;src:url(file:///usr/share/fonts/opentype/inter/Inter-ExtraBold.otf)}
+@font-face{font-family:"Anton";src:url(file:///root/.video-studio/fonts/Anton-Regular.ttf)}
+@font-face{font-family:"Playfair";src:url(file:///root/.video-studio/fonts/PlayfairDisplay[wght].ttf)}
+html,body{margin:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+#v{width:1080px;height:1920px;display:block}
+</style></head><body><div id="v"></div>
+<script src="lib.js"></script><script src="kit.js"></script><script src="SCENE"></script>
+<script>
+window.render = async (t) => {
+  DEFS = []; UID = 0;
+  const body = frame(t);
+  document.getElementById('v').innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="1920" viewBox="0 0 1080 1920"><defs>${DEFS.join('')}</defs>${body}</svg>`;
+  const imgs = [...document.querySelectorAll('image')];
+  await Promise.all(imgs.map(im => new Promise(r => { const i = new Image(); i.onload = i.onerror = r; i.src = im.getAttribute('href'); })));
+  await new Promise(r => requestAnimationFrame(() => requestAnimationFrame(r)));
+};
+</script></body></html>

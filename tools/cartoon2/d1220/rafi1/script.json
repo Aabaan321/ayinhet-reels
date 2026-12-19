@@ -1,0 +1,80 @@
+{
+ "name": "rafi1",
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "Part one. Rafi's caf\u00e9 is empty. You decide how we fix it.",
+   "gap": 0.21
+  },
+  {
+   "id": "l2",
+   "who": "rafi",
+   "say": "Best coffee on the street. Zero customers.",
+   "gap": 0.28
+  },
+  {
+   "id": "l3",
+   "who": "narr",
+   "say": "Meet Maya. She's two minutes away.",
+   "gap": 0.14
+  },
+  {
+   "id": "l4",
+   "who": "maya",
+   "say": "Coffee near me.",
+   "gap": 0.28
+  },
+  {
+   "id": "l5",
+   "who": "maya",
+   "say": "No photos? No menu? Next.",
+   "gap": 0.35
+  },
+  {
+   "id": "l6",
+   "who": "rafi",
+   "say": "She walked right past!",
+   "gap": 0.35
+  },
+  {
+   "id": "l7",
+   "who": "narr",
+   "say": "Part two is yours.",
+   "gap": 0.14
+  },
+  {
+   "id": "l8",
+   "who": "narr",
+   "say": "A. We build Rafi a website with his menu.",
+   "gap": 0.17
+  },
+  {
+   "id": "l9",
+   "who": "narr",
+   "say": "B. His nephew runs his Instagram.",
+   "gap": 0.21
+  },
+  {
+   "id": "l10",
+   "who": "narr",
+   "say": "Comment A or B. We build the winner.",
+   "gap": 0.6
+  }
+ ],
+ "voices": {
+  "rafi": [
+   "am_onyx",
+   1.0
+  ],
+  "maya": [
+   "af_heart",
+   1.05
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.4
+}

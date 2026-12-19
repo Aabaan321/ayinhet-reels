@@ -1,0 +1,81 @@
+{
+ "name": "salon",
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "She called this salon three times. Wait for call three.",
+   "gap": 0.35
+  },
+  {
+   "id": "l2",
+   "who": "nadia",
+   "say": "Not now, not now!",
+   "gap": 0.5
+  },
+  {
+   "id": "l3",
+   "who": "narr",
+   "say": "Call two.",
+   "gap": 0.2
+  },
+  {
+   "id": "l4",
+   "who": "nadia",
+   "say": "My hands are full!",
+   "gap": 0.5
+  },
+  {
+   "id": "l5",
+   "who": "narr",
+   "say": "Call three. She finally answers.",
+   "gap": 0.25
+  },
+  {
+   "id": "l6",
+   "who": "nadia",
+   "say": "Hello, Salon Nadia?",
+   "gap": 0.2
+  },
+  {
+   "id": "l7",
+   "who": "mama",
+   "say": "Habibti, it's Mama. You never answer, so I booked across the street.",
+   "gap": 0.25,
+   "speak": "Habeebti, it's Mama. You never answer, so I booked across the street."
+  },
+  {
+   "id": "l8",
+   "who": "nadia",
+   "say": "Mama?!",
+   "gap": 0.6
+  },
+  {
+   "id": "l9",
+   "who": "narr",
+   "say": "Hands busy? Your website takes the booking.",
+   "gap": 0.3
+  },
+  {
+   "id": "l10",
+   "who": "narr",
+   "say": "Comment WEBSITE and we'll send you sites like these, with prices.",
+   "gap": 0.5
+  }
+ ],
+ "voices": {
+  "nadia": [
+   "af_sarah",
+   1.05
+  ],
+  "mama": [
+   "bf_emma",
+   0.95
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.4
+}

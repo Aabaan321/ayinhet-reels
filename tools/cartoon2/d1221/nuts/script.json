@@ -1,0 +1,80 @@
+{
+ "name": "nuts",
+ "voices": {
+  "guest": [
+   "af_bella",
+   1.05
+  ],
+  "waiter": [
+   "am_puck",
+   1.12
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.4,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "Does the cake have nuts? Count the trips.",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "guest",
+   "say": "Does the carrot cake have nuts?",
+   "gap": 0.15
+  },
+  {
+   "id": "l3",
+   "who": "waiter",
+   "say": "Let me check!",
+   "gap": 0.45
+  },
+  {
+   "id": "l4",
+   "who": "waiter",
+   "say": "Chef says... maybe.",
+   "gap": 0.25
+  },
+  {
+   "id": "l5",
+   "who": "guest",
+   "say": "And the brownie?",
+   "gap": 0.15
+  },
+  {
+   "id": "l6",
+   "who": "waiter",
+   "say": "Let me check!",
+   "gap": 0.5
+  },
+  {
+   "id": "l7",
+   "who": "narr",
+   "say": "Trip three.",
+   "gap": 0.35
+  },
+  {
+   "id": "l8",
+   "who": "guest",
+   "say": "Actually, just the bill, please.",
+   "gap": 0.5
+  },
+  {
+   "id": "l9",
+   "who": "narr",
+   "say": "Guests want answers at the table. Your menu website shows every ingredient.",
+   "gap": 0.3
+  },
+  {
+   "id": "l10",
+   "who": "narr",
+   "say": "Comment WEBSITE and we'll send you sites like these, with prices.",
+   "gap": 0.5
+  }
+ ]
+}

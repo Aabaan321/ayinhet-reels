@@ -1,0 +1,7 @@
+{"slug":"hotel","out":"/home/claude/cap/hotel","fps":20,"dpr":1.25,"warm":12000,"actions":[
+{"type":"click","text":"On the balcony","sec":0.2},
+{"type":"js","code":"(()=>{const g=document.querySelector('[aria-label=\"Where you are\"]');window.scrollTo(0,g.getBoundingClientRect().top+window.scrollY-40);document.querySelectorAll('[aria-label=\"Time of day\"] button')[1].click();})()","sec":1.3},
+{"type":"js","code":"document.querySelectorAll('[aria-label=\"Time of day\"] button')[2].click()","sec":1.4},
+{"type":"js","code":"document.querySelectorAll('[aria-label=\"Time of day\"] button')[3].click()","sec":1.4},
+{"type":"js","code":"document.querySelectorAll('[aria-label=\"Time of day\"] button')[0].click()","sec":1.4}
+]}

@@ -1,0 +1,74 @@
+{
+ "name": "interior",
+ "voices": {
+  "client": [
+   "af_sarah",
+   1.05
+  ],
+  "designer": [
+   "bm_lewis",
+   1.05
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.4,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "She asked to see her room before it's built. Watch what he sends.",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "client",
+   "say": "Can I see what it will look like?",
+   "gap": 0.2
+  },
+  {
+   "id": "l3",
+   "who": "designer",
+   "say": "Of course! Here's the mood board.",
+   "gap": 0.4
+  },
+  {
+   "id": "l4",
+   "who": "client",
+   "say": "That's... four beige squares.",
+   "gap": 0.2
+  },
+  {
+   "id": "l5",
+   "who": "designer",
+   "say": "Just imagine it!",
+   "gap": 0.45
+  },
+  {
+   "id": "l6",
+   "who": "narr",
+   "say": "The other designer sent a link.",
+   "gap": 0.2
+  },
+  {
+   "id": "l7",
+   "who": "client",
+   "say": "Wait, I can switch the style? Hired.",
+   "gap": 0.5
+  },
+  {
+   "id": "l8",
+   "who": "narr",
+   "say": "Clients buy what they can see. Your website can show them.",
+   "gap": 0.3
+  },
+  {
+   "id": "l9",
+   "who": "narr",
+   "say": "Comment WEBSITE and we'll send you sites like these, with prices.",
+   "gap": 0.5
+  }
+ ]
+}

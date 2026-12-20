@@ -1,0 +1,89 @@
+{
+ "name": "read",
+ "voices": {
+  "c1": [
+   "am_eric",
+   1.0
+  ],
+  "c2": [
+   "af_nicole",
+   1.05
+  ],
+  "c3": [
+   "am_liam",
+   1.0
+  ],
+  "c4": [
+   "af_bella",
+   1.05
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.4,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "What your page says, versus what customers read.",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "narr",
+   "say": "One. DM for price.",
+   "gap": 0.12,
+   "speak": "One. D M for price."
+  },
+  {
+   "id": "l3",
+   "who": "c1",
+   "say": "So it's expensive.",
+   "gap": 0.4
+  },
+  {
+   "id": "l4",
+   "who": "narr",
+   "say": "Two. Link in bio.",
+   "gap": 0.12
+  },
+  {
+   "id": "l5",
+   "who": "c2",
+   "say": "Tap. Wait. Error. Never mind.",
+   "gap": 0.4
+  },
+  {
+   "id": "l6",
+   "who": "narr",
+   "say": "Three. Open daily.",
+   "gap": 0.12
+  },
+  {
+   "id": "l7",
+   "who": "c3",
+   "say": "Open when, though?",
+   "gap": 0.4
+  },
+  {
+   "id": "l8",
+   "who": "narr",
+   "say": "Four. Call to order.",
+   "gap": 0.12
+  },
+  {
+   "id": "l9",
+   "who": "c4",
+   "say": "Call? Like, with my voice?",
+   "gap": 0.5
+  },
+  {
+   "id": "l10",
+   "who": "narr",
+   "say": "Comment one, two, three or four. Which one are you guilty of?",
+   "gap": 0.6
+  }
+ ]
+}

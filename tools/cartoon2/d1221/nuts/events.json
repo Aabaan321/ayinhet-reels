@@ -1,0 +1,138 @@
+{
+"sfx": [
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 0.2,
+"gain": -4
+},
+{
+"file": "/home/claude/cart/snd/impact.wav",
+"t": 0.25,
+"gain": -14
+},
+{
+"file": "/home/claude/cart/snd/whoosh.wav",
+"t": 4.412,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 4.462,
+"gain": -5
+},
+{
+"file": "/home/claude/cart/snd/whoosh.wav",
+"t": 7.671,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 7.721,
+"gain": -5
+},
+{
+"file": "/home/claude/cart/snd/whoosh.wav",
+"t": 8.312,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 8.362,
+"gain": -5
+},
+{
+"file": "/home/claude/cart/snd/whoosh.wav",
+"t": 4.603,
+"gain": -10
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 5.503,
+"gain": -6
+},
+{
+"file": "/home/claude/cart/snd/impact.wav",
+"t": 8.362,
+"gain": -10
+},
+{
+"file": "/home/claude/cart/snd/whoosh.wav",
+"t": 9.012,
+"gain": -9
+},
+{
+"file": "/home/claude/cart/snd/whoosh.wav",
+"t": 10.002,
+"gain": -10
+},
+{
+"file": "/home/claude/cart/snd/impact.wav",
+"t": 10.702,
+"gain": -11
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 10.702,
+"gain": -6
+},
+{
+"file": "/home/claude/cart/snd/hit.wav",
+"t": 11.904,
+"gain": -10
+},
+{
+"file": "/home/claude/cart/snd/hit.wav",
+"t": 12.354,
+"gain": -12
+},
+{
+"file": "/home/claude/cart/snd/riser.wav",
+"t": 15.55,
+"gain": -18
+},
+{
+"file": "/home/claude/cart/snd/whoosh-heavy.wav",
+"t": 16.4,
+"gain": -10
+},
+{
+"file": "/home/claude/cart/snd/shimmer.wav",
+"t": 16.55,
+"gain": -14
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 18.793,
+"gain": -6
+},
+{
+"file": "/home/claude/cart/snd/click.wav",
+"t": 19.143,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/click.wav",
+"t": 19.343,
+"gain": -9
+}
+],
+"music": [
+{
+"file": "/home/claude/cart/snd/bed_play.wav",
+"start": 0,
+"end": 11.854000000000001,
+"gain": -10,
+"fade_out": 0.15
+},
+{
+"file": "/home/claude/cart/snd/bed_end.wav",
+"start": 16.55,
+"end": 21.393,
+"gain": -10,
+"fade_in": 0.1,
+"fade_out": 0.4
+}
+],
+"duck": 12,
+"vo_gain": 2
+}

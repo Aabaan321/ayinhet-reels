@@ -1,0 +1,68 @@
+{
+ "name": "dentist",
+ "voices": {
+  "omar": [
+   "am_adam",
+   1.08
+  ],
+  "recep": [
+   "af_nicole",
+   1.12
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.3,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "Toothache at two A.M. Wait till nine.",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "omar",
+   "say": "Ow, ow. Okay. Book a dentist.",
+   "gap": 0.25
+  },
+  {
+   "id": "l3",
+   "who": "omar",
+   "say": "Call us, nine to five? It's two A.M.!",
+   "gap": 0.35
+  },
+  {
+   "id": "l4",
+   "who": "omar",
+   "say": "Book online. Tomorrow, nine fifteen. Done.",
+   "gap": 0.45
+  },
+  {
+   "id": "l5",
+   "who": "narr",
+   "say": "Nine A.M. Clinic one opens.",
+   "gap": 0.15
+  },
+  {
+   "id": "l6",
+   "who": "recep",
+   "say": "Good morning! Why is nobody calling?",
+   "gap": 0.5
+  },
+  {
+   "id": "l7",
+   "who": "narr",
+   "say": "Patients book when it hurts. Your website takes the booking.",
+   "gap": 0.3
+  },
+  {
+   "id": "l8",
+   "who": "narr",
+   "say": "Comment WEBSITE and we'll send you sites like these, with prices.",
+   "gap": 0.5
+  }
+ ]
+}

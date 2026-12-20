@@ -1,0 +1,86 @@
+{
+ "name": "rafi2",
+ "voices": {
+  "rafi": [
+   "am_onyx",
+   1.0
+  ],
+  "maya": [
+   "af_heart",
+   1.05
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.3,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "Part two. We went with A: a website.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "rafi",
+   "say": "A website? I just make coffee!",
+   "gap": 0.3
+  },
+  {
+   "id": "l3",
+   "who": "narr",
+   "say": "Photos. The menu. Open now.",
+   "gap": 0.35
+  },
+  {
+   "id": "l4",
+   "who": "narr",
+   "say": "Next day, Maya searches again.",
+   "gap": 0.15
+  },
+  {
+   "id": "l5",
+   "who": "maya",
+   "say": "Coffee near me. Oh, Rafi's has a menu now!",
+   "gap": 0.3
+  },
+  {
+   "id": "l6",
+   "who": "rafi",
+   "say": "She's coming in!",
+   "gap": 0.3
+  },
+  {
+   "id": "l7",
+   "who": "maya",
+   "say": "One karak, please.",
+   "gap": 0.45
+  },
+  {
+   "id": "l8",
+   "who": "narr",
+   "say": "Part three is yours.",
+   "gap": 0.12
+  },
+  {
+   "id": "l9",
+   "who": "narr",
+   "say": "A. She orders ahead on the website.",
+   "gap": 0.17
+  },
+  {
+   "id": "l10",
+   "who": "narr",
+   "say": "B. She gets a loyalty card on her phone.",
+   "gap": 0.2
+  },
+  {
+   "id": "l11",
+   "who": "narr",
+   "say": "Comment A or B. We build the winner.",
+   "gap": 0.6
+  }
+ ]
+}

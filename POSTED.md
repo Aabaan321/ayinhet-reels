@@ -87,6 +87,15 @@ Pulled 2026-12-09 03:40Z via Zernio /analytics. Followers: 17. % non-followers i
 | 12-18 14:02 | CARTOON restaurant_wte (no-show) | comedy skit + WTE pill | 1,459 | 1,189 | n/a | 17.3s / 35s (49%) | 31.2 | 19 | 0 | 3 | 0 | n/a |
 | 12-18 16:03 | CARTOON cafe_wte (the line) | comedy skit + WTE pill | 1,341 | 1,202 | n/a | 16.3s / 33s (49%) | 33.9 | 17 | 0 | 3 | 0 | n/a |
 | 12-18 18:05 | CARTOON barber_short_wte | comedy skit + WTE pill | 1,874 | 1,600 | n/a | 17.2s / 30s (57%) | 25.6 | 33 | 0 | 6 | 0 | n/a |
+| 12-19 08:31 | CARTOON v2 cafe_nephew (LEAD) | illustrated skit, 40s | 1,251 | 1,066 | n/a | 15.7s / 40s (39%) | 36.2 | 20 | 0 | 3 | 0 | n/a |
+| 12-19 11:32 | CARTOON v2 realestate (LEAD) | illustrated skit, 37s | 173 | 151 | n/a | 10.9s / 37s (29%) | 47.0 | 4 | 0 | 0 | 0 | n/a |
+| 12-19 14:05 | CARTOON v2 bakery (LEAD) | illustrated skit, 38s | 942 | 807 | n/a | 15.9s / 38s (42%) | 35.5 | 17 | 0 | 3 | 0 | n/a |
+| 12-19 16:04 | CARTOON v2 restaurant no-show (LEAD) | illustrated skit, 38s | 330 | 270 | n/a | 12.9s / 38s (34%) | 42.9 | 3 | 0 | 4 | 0 | n/a |
+| 12-19 18:33 | CARTOON v2 barber (LEAD) | illustrated skit, 38s | 638 | 551 | n/a | 13.3s / 38s (35%) | 37.1 | 11 | 0 | 3 | 0 | n/a |
+
+Pulled 2026-12-20 03:43Z (Zernio sync 01:50Z, so the 12-19 evening reels may still grow). Followers 20 (+1; API value from 12-19 12:40Z). Account total views 17,348 across 76 posts incl. stories (0.69% of 2.5M; +3,516 since 12-19). 12-19 day: 3,334 views over 5 cartoon v2 reels (12-18 day: ~6,100). Updated 12-18: barber 1,943/1,657, restaurant 1,475/1,209, cafe line 1,377/1,234, bakery 1,196/1,046, coffee_lead 122/107.
+Read 12-19: the illustrated v2 skits (37-40s) averaged 667 views vs 1,498 for the 12-18 stick-figure skits (30-35s). Best: cafe_nephew 1,251 (08:31Z, so the morning slot is not dead), bakery 942. Worst: realestate 173 (47% skip). Avg watch 11-16s on all, but the skits are longer, so watch % fell. The 12-20 set is 18-24s; if those beat 12-19, keep every reel under 25s. Still 0 comments on all 10 cartoon reels and no follower jump.
+LEADS 12-20: none. 0 comments on every 12-19 reel. Inbox unchanged: aabaanrg73 (Aabaan) 16 unread attachments (2 new 12-19, references), raza.in31 1 unread (friend, 12-18), zahidon_zaza hiring reply still unanswered, itsfiras2 (12-16 WEBSITE lead) has not replied to @ayinhet's DM.
 
 Pulled 2026-12-19 03:45Z (Zernio sync 02:04Z). Followers 19 (API value last refreshed 12-18 13:27Z, so it may lag). Account total views 13,832 across 71 posts incl. stories (0.55% of 2.5M; +6,205 since 12-18). 12-18 day: 5,987 views over 5 reels. Updated 12-17: law_alimony 394/328, dentist 261/218, gym 168/132, perfume_lead 140/116, glow 122/102.
 Read 12-18: BREAKOUT. All 4 cartoon skits passed 1,000 views (1,193 / 1,459 / 1,341 / 1,874); the one normal reel the same day got 120. Avg watch 15.8-17.3s, skip 26-39%, the shortest skit (barber, 30s) did best on every metric. Still 0 comments and 0 leads on all of them, and the follower count hasn't moved in the API yet. The "Watch till the end" pill + story with a twist is the format; demo/showcase reels are now ~10x behind.
@@ -315,3 +324,12 @@ Built in this run with tools/cartoon2/d1220 (kit.js = shared person()/endings, o
 - 16:00Z REACH three (18.0s) Zernio 6b26039e3b51d7af1b9790b7: NEW format "Every café has these 3 customers. Which one are you?" Comment 1, 2 or 3.
 - 18:30Z LEAD salon (24.2s) Zernio 6b2603a14edf1829a8129cde: she calls the salon 3 times, call 3 is Mama who booked across the street. Booking demo. WEBSITE (salon).
 Slots: evening did best for the cartoons, so the strongest twist (salon) is at 18:30Z. All 5 media pinned to commit 3c13ed2, isAiGenerated true. Today's (12-19) 5 cartoon v2 reels from the 12-18 thread are untouched. Like-count hiding stays his manual step.
+
+## 2026-12-21 (Mon) scheduled 12-20 by the daily run: 5 NEW CARTOON v2 reels (18-24s, "Watch till the end" pill, hook banner from frame 0)
+Source tools/cartoon2/d1221 (same kit as d1220; README there). Captions specs/d1221/cap_*.txt, media ready/d1221/, all pinned to commit 2d54de5, isAiGenerated true. Contact sheets checked, no black frames.
+- 08:30Z LEAD interior (23.9s) Zernio 6b2753d5ef399d59fd7341ba: she asks to see her room before it's built, designer 1 sends a mood board of 4 beige squares, designer 2 sends a link (real room-planner demo, styles switching) -> HIRED. WEBSITE (design studio).
+- 11:30Z LEAD dentist (23.4s) Zernio 6b2753e86a94ae0c975e69ac: toothache at 2 AM, clinic 1 "call us 9 to 5", clinic 2 books online; 9 AM clinic 1 "why is nobody calling?". Clinic booking demo. WEBSITE (clinic).
+- 14:00Z REACH rafi2_wA (23.9s) Zernio 6b2753ea4b96248f76a2e5e3: Rafi's Café Part 2/5, "we went with A" (website). Ends with the Part 3 choice A = order ahead on the website / B = loyalty card on her phone. Swap variant ready/d1221/rafi2_vA.mp4 + specs/d1221/cap_rafi2_vA.txt ("You picked A"). See SERIES.md.
+- 16:00Z REACH read (21.6s) Zernio 6b2753ec7e3f05e60a4426c9: NEW format "What your page says vs what customers read": DM for price / Link in bio / Open daily / Call to order. Ask: comment 1-4.
+- 18:30Z LEAD nuts (21.4s) Zernio 6b2753ee6a94ae0c975e69c2: "Does the carrot cake have nuts?", the waiter runs to the kitchen 3 times, the table asks for the bill. Restaurant 3D menu demo (ingredients, allergens). WEBSITE (restaurant).
+Today's (12-20) 5 reels from the 12-19 run untouched. Like-count hiding stays his manual step.

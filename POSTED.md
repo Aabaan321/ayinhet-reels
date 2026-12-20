@@ -333,3 +333,11 @@ Source tools/cartoon2/d1221 (same kit as d1220; README there). Captions specs/d1
 - 16:00Z REACH read (21.6s) Zernio 6b2753ec7e3f05e60a4426c9: NEW format "What your page says vs what customers read": DM for price / Link in bio / Open daily / Call to order. Ask: comment 1-4.
 - 18:30Z LEAD nuts (21.4s) Zernio 6b2753ee6a94ae0c975e69c2: "Does the carrot cake have nuts?", the waiter runs to the kitchen 3 times, the table asks for the bill. Restaurant 3D menu demo (ingredients, allergens). WEBSITE (restaurant).
 Today's (12-20) 5 reels from the 12-19 run untouched. Like-count hiding stays his manual step.
+
+## 2026-12-20 (Sun) SWAP on Aabaan's yes (12-20 08:30Z "yes cancel the old one and go for this"): new short story set (tools/cartoon2/d1220b, media pinned to 505179e, ready/d1220b/, captions specs/d1220b/, isAiGenerated true)
+- 08:30Z sofa (old set) was already publishing when he said yes; left up.
+- DELETED (old set): hotel 6b26039a3a1a73a1acf44433, three 6b26039e3b51d7af1b9790b7, salon 6b2603a14edf1829a8129cde.
+- 11:30Z (3:30 PM Dubai) menu (25.2s, "photo of a thumb") Zernio 6b2792c24e0bc52718af567d
+- 16:00Z (8 PM) ac (25.1s, "between 9 and 6") Zernio 6b2792c49660dac59ffe045b
+- 18:30Z (10:30 PM) flat (23.8s, "spacious" listing) Zernio 6b2792c77e6f71a11992122b
+- HELD pending his answer: 14:00Z rafi1 (Rafi's Café Part 1, 6b26039c3b51d7af1b9790aa) is still scheduled because Monday's Part 2 (6b2753ea4b96248f76a2e5e3, 12-21 14:00Z) follows on from it. price (26.6s) and back5 (20.1s) are made but not scheduled yet.

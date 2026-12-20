@@ -1,0 +1,80 @@
+{
+ "name": "price",
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "She asked a clinic for the price. Wait for the answer.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "lina",
+   "say": "Hi! How much is teeth whitening?",
+   "gap": 0.3
+  },
+  {
+   "id": "l3",
+   "who": "desk",
+   "say": "Hi dear! DM sent.",
+   "gap": 0.3
+  },
+  {
+   "id": "l4",
+   "who": "lina",
+   "say": "Okay. But how much?",
+   "gap": 0.3
+  },
+  {
+   "id": "l5",
+   "who": "desk",
+   "say": "Price depends! Come for a consultation.",
+   "gap": 0.35
+  },
+  {
+   "id": "l6",
+   "who": "narr",
+   "say": "Next morning. Seven AM.",
+   "gap": 0.2
+  },
+  {
+   "id": "l7",
+   "who": "desk",
+   "say": "Hi dear! Is now a good time to talk about your smile goals?",
+   "gap": 0.3
+  },
+  {
+   "id": "l8",
+   "who": "lina",
+   "say": "Too late. The clinic next door had prices online.",
+   "gap": 0.5
+  },
+  {
+   "id": "l9",
+   "who": "narr",
+   "say": "Show the price. Get the booking.",
+   "gap": 0.3
+  },
+  {
+   "id": "l10",
+   "who": "narr",
+   "say": "Comment WEBSITE. We'll send you real sites like these.",
+   "gap": 0.5
+  }
+ ],
+ "voices": {
+  "lina": [
+   "af_heart",
+   1.05
+  ],
+  "desk": [
+   "af_bella",
+   1.05
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.4
+}

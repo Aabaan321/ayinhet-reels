@@ -1,0 +1,80 @@
+{
+ "name": "flat",
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "The listing said spacious. Wait till he opens the door.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "agent",
+   "say": "Very spacious. You will love it.",
+   "gap": 0.3
+  },
+  {
+   "id": "l3",
+   "who": "ali",
+   "say": "The door hits the bed.",
+   "gap": 0.3
+  },
+  {
+   "id": "l4",
+   "who": "agent",
+   "say": "Bed included!",
+   "gap": 0.3
+  },
+  {
+   "id": "l5",
+   "who": "ali",
+   "say": "Where is the kitchen?",
+   "gap": 0.2
+  },
+  {
+   "id": "l6",
+   "who": "agent",
+   "say": "You're standing in it.",
+   "gap": 0.35
+  },
+  {
+   "id": "l7",
+   "who": "ali",
+   "say": "I can touch both walls.",
+   "gap": 0.25
+  },
+  {
+   "id": "l8",
+   "who": "agent",
+   "say": "We call that cozy.",
+   "gap": 0.45
+  },
+  {
+   "id": "l9",
+   "who": "narr",
+   "say": "A 3D tour shows the real size, before they drive there.",
+   "gap": 0.3
+  },
+  {
+   "id": "l10",
+   "who": "narr",
+   "say": "Comment WEBSITE. We'll send you real sites like these.",
+   "gap": 0.5
+  }
+ ],
+ "voices": {
+  "ali": [
+   "am_eric",
+   1.05
+  ],
+  "agent": [
+   "bm_george",
+   1.05
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.4
+}

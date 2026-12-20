@@ -1,0 +1,2 @@
+{"slug":"residence-tour","out":"/home/claude/cap/tour","fps":20,"dpr":1.25,"warm":14000,"actions":[
+{"type":"hold","sec":1.5},{"type":"scroll","to":900,"sec":2.5},{"type":"hold","sec":1.5}]}

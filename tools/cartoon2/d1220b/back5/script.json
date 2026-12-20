@@ -1,0 +1,74 @@
+{
+ "name": "back5",
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "The sign said back in five minutes. Wait to hear where he went.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "narr",
+   "say": "Minute five.",
+   "gap": 0.75
+  },
+  {
+   "id": "l3",
+   "who": "narr",
+   "say": "Minute fifty.",
+   "gap": 0.35
+  },
+  {
+   "id": "l4",
+   "who": "nour",
+   "say": "Seriously?",
+   "gap": 0.3
+  },
+  {
+   "id": "l5",
+   "who": "narr",
+   "say": "Day two.",
+   "gap": 0.8
+  },
+  {
+   "id": "l6",
+   "who": "owner",
+   "say": "Sorry! Sorry! I was answering DMs.",
+   "gap": 0.3
+  },
+  {
+   "id": "l7",
+   "who": "nour",
+   "say": "One of them was mine!",
+   "gap": 0.5
+  },
+  {
+   "id": "l8",
+   "who": "narr",
+   "say": "Let your website answer. You run the shop.",
+   "gap": 0.3
+  },
+  {
+   "id": "l9",
+   "who": "narr",
+   "say": "Comment WEBSITE. We'll send you real sites like these.",
+   "gap": 0.5
+  }
+ ],
+ "voices": {
+  "nour": [
+   "af_sarah",
+   1.05
+  ],
+  "owner": [
+   "am_onyx",
+   1.05
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.4
+}

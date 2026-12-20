@@ -1,0 +1,86 @@
+{
+ "name": "menu",
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "He asked for the menu. Wait for what they sent.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "omar",
+   "say": "Hi! Can I see your menu?",
+   "gap": 0.3
+  },
+  {
+   "id": "l3",
+   "who": "narr",
+   "say": "First, a photo.",
+   "gap": 0.2
+  },
+  {
+   "id": "l4",
+   "who": "omar",
+   "say": "Is that a thumb?",
+   "gap": 0.3
+  },
+  {
+   "id": "l5",
+   "who": "narr",
+   "say": "Then: check our highlights.",
+   "gap": 0.15
+  },
+  {
+   "id": "l6",
+   "who": "omar",
+   "say": "Twenty twenty-one?!",
+   "gap": 0.3
+  },
+  {
+   "id": "l7",
+   "who": "narr",
+   "say": "Then a voice note. Four minutes.",
+   "gap": 0.2
+  },
+  {
+   "id": "l8",
+   "who": "resto",
+   "say": "Okay so number one is chicken. Number two, also chicken.",
+   "gap": 0.3
+  },
+  {
+   "id": "l9",
+   "who": "omar",
+   "say": "Bro. I already ate next door. Their menu was online.",
+   "gap": 0.45
+  },
+  {
+   "id": "l10",
+   "who": "narr",
+   "say": "Your menu should open in one tap.",
+   "gap": 0.3
+  },
+  {
+   "id": "l11",
+   "who": "narr",
+   "say": "Comment WEBSITE. We'll send you real sites like these.",
+   "gap": 0.5
+  }
+ ],
+ "voices": {
+  "omar": [
+   "am_liam",
+   1.05
+  ],
+  "resto": [
+   "am_eric",
+   1.15
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.4
+}

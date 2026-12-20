@@ -1,0 +1,92 @@
+{
+ "name": "ac",
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "The AC guy said he would come between nine and six. Wait for six oh one.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "narr",
+   "say": "Nine AM.",
+   "gap": 0.45
+  },
+  {
+   "id": "l3",
+   "who": "sami",
+   "say": "It's fine. I'm fine.",
+   "gap": 0.3
+  },
+  {
+   "id": "l4",
+   "who": "narr",
+   "say": "One PM.",
+   "gap": 0.35
+  },
+  {
+   "id": "l5",
+   "who": "sami",
+   "say": "Not fine.",
+   "gap": 0.3
+  },
+  {
+   "id": "l6",
+   "who": "narr",
+   "say": "Five fifty nine.",
+   "gap": 0.3
+  },
+  {
+   "id": "l7",
+   "who": "sami",
+   "say": "He is coming. Any second.",
+   "gap": 0.3
+  },
+  {
+   "id": "l8",
+   "who": "narr",
+   "say": "Six oh one.",
+   "gap": 0.2
+  },
+  {
+   "id": "l9",
+   "who": "tech",
+   "say": "Came by. Nobody home. See you next week.",
+   "gap": 0.3
+  },
+  {
+   "id": "l10",
+   "who": "sami",
+   "say": "I have been AT the door all day!",
+   "gap": 0.5
+  },
+  {
+   "id": "l11",
+   "who": "narr",
+   "say": "Give customers a time slot, not a whole day.",
+   "gap": 0.3
+  },
+  {
+   "id": "l12",
+   "who": "narr",
+   "say": "Comment WEBSITE. We'll send you real sites like these.",
+   "gap": 0.5
+  }
+ ],
+ "voices": {
+  "sami": [
+   "am_puck",
+   1.05
+  ],
+  "tech": [
+   "am_adam",
+   1.1
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.4
+}

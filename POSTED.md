@@ -371,3 +371,12 @@ These 4 were made 12-21 for Monday but his yes didn't come in time, so Monday's 
 - DELETED (v2 set from the 12-21 run): back5 6b28a46364c3bb0684aced45, carrent 6b28a47a386f8df701553525, rafi3 6b28a47bf716f8f04c94ac71 (Rafi's Café series stops at Part 2), race 6b28a47e64c3bb0684acedb0.
 - 18:30Z perfume 6b28a4803b1d77bc2c13e53f still scheduled; 5th sketch reel hotel (25.8s, DM bookings lost in 412 unread) made and waiting for his yes to replace it.
 STYLE CHANGE (Aabaan 12-21): reels are stick-figure sketch skits again (tools/sketch/README.md), ~22-30s, Watch till the end pill, DM us WEBSITE ending. Not the cartoon2 illustrated style.
+
+## 2026-12-22 (Tue) FINAL: 5 redone SKETCH reels with real demo endings, on Aabaan's "Okay, approve all of this" (12-21 22:58Z)
+Sketch stick-figure stories with a POV hook card from frame 0, then "YOU CAN HAVE WEBSITES LIKE THESE" over real Ayinhet demo recordings (coffee, watch, fashion rail; sky-residences and soda as clean stills, no bakery/restaurant demo, no high aerial spin), "DM us WEBSITE". Source tools/sketch/v2, media ready/d1222s/ pinned to 333c356, captions specs/d1222s/, isAiGenerated true.
+- 08:30Z flat (30.7s) Zernio 6b29af255dfa58c1e7ba756e
+- 11:30Z pizza (24.2s) Zernio 6b29af2706f0685c8d3409aa
+- 14:00Z garage (28.3s) Zernio 6b29af2906f0685c8d3409af
+- 16:00Z florist (31.2s) Zernio 6b29af2b21db088bdd2d8c0d
+- 18:30Z hotel (27.0s) Zernio 6b29af2c983076850c5be2ef
+DELETED: earlier sketch versions 6b2998c8911a068b89d3ebfa, 6b2998de911a068b89d3ec72, 6b2998e0782960eb29ef9a40, 6b2998e2782960eb29ef9a4b and perfume 6b28a4803b1d77bc2c13e53f. Verified GET /posts?status=scheduled: exactly these 5 for @ayinhet (plus a glow_up_by_vote post, not ours).

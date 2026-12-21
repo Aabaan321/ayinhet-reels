@@ -1,0 +1,86 @@
+{
+ "lead": 0.1,
+ "tail": 1.0,
+ "voices": {
+  "sam": [
+   "am_puck",
+   1.05
+  ],
+  "tony": [
+   "am_onyx",
+   1.0
+  ],
+  "nar": [
+   "am_michael",
+   1.08
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "sam",
+   "say": "Bro, is my car ready?",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "tony",
+   "say": "Tomorrow. Big problem with the engine.",
+   "gap": 0.55
+  },
+  {
+   "id": "l3",
+   "who": "sam",
+   "say": "Is my car ready?",
+   "gap": 0.25
+  },
+  {
+   "id": "l4",
+   "who": "tony",
+   "say": "Tomorrow. Now it's the brakes.",
+   "gap": 0.55
+  },
+  {
+   "id": "l5",
+   "who": "sam",
+   "say": "Ready?",
+   "gap": 0.3
+  },
+  {
+   "id": "l6",
+   "who": "tony",
+   "say": "Engine. Brakes. Gearbox. *Tomorrow.*",
+   "gap": 0.45
+  },
+  {
+   "id": "l7",
+   "who": "sam",
+   "say": "Something's off. I'm checking.",
+   "gap": 1.6
+  },
+  {
+   "id": "l8",
+   "who": "sam",
+   "say": "Wait. Is that *MY* car?",
+   "gap": 0.3
+  },
+  {
+   "id": "l9",
+   "who": "tony",
+   "say": "Brakes work great, by the way!",
+   "gap": 0.6
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Customers pick the business with the better website. You can have websites like these.",
+   "gap": 0.35
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "DM us *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

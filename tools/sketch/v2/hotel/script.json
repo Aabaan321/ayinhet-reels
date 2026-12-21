@@ -1,0 +1,84 @@
+{
+ "lead": 0.1,
+ "tail": 1.0,
+ "voices": {
+  "adam": [
+   "am_puck",
+   1.05
+  ],
+  "sara": [
+   "af_bella",
+   1.08
+  ],
+  "crowd": [
+   "am_eric",
+   1.05
+  ],
+  "nar": [
+   "am_michael",
+   1.08
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "adam",
+   "say": "Hi! I booked a room. Adam.",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "sara",
+   "say": "Sorry sir... no booking here.",
+   "gap": 0.3
+  },
+  {
+   "id": "l3",
+   "who": "adam",
+   "say": "I sent you a DM! Three weeks ago!",
+   "gap": 0.5
+  },
+  {
+   "id": "l4",
+   "who": "sara",
+   "say": "Oh. Four hundred unread.",
+   "gap": 0.9
+  },
+  {
+   "id": "l5",
+   "who": "sara",
+   "say": "Found it! Adam, two nights, sea view.",
+   "gap": 0.3
+  },
+  {
+   "id": "l6",
+   "who": "adam",
+   "say": "Finally.",
+   "gap": 0.4
+  },
+  {
+   "id": "l7",
+   "who": "sara",
+   "say": "Wait... there are thirty more.",
+   "gap": 0.6
+  },
+  {
+   "id": "l8",
+   "who": "crowd",
+   "say": "Hi! We *booked* by DM!",
+   "gap": 1.4
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Customers pick the business with the better website. You can have websites like these.",
+   "gap": 0.35
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "DM us *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

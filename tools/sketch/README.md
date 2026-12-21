@@ -4,3 +4,9 @@ Setup: pip install --break-system-packages kokoro-onnx soundfile pyloudnorm; Kok
 Sounds: python3 sfx.py; beds: python3 tools/music.py /home/claude/sk/snd/bed_play.wav --dur 22 --bpm 112 --style bright and bed_end.wav --dur 12 --style warm.
 Per reel: <k>/script.json -> python3 tts.py <k>/script.json <k> -> write <k>/scene.js -> ./build.sh <k> --stills 1,5,9 (check) -> ./build.sh <k> -> python3 events.py <k> -> python3 mix.py <k>/timeline_mix.json <k>/events.json <k>/mix.wav -> ffmpeg frames + mix (crf 17).
 Story shape: same question repeated (DAY 1 / DAY 2 / DAY 5 cards), the excuse escalates, one "something's off" beat, a twist reveal, then a dimmed scene with a drawn phone showing the website fix, narrator on top, "DM us WEBSITE" pill. "WATCH TILL THE END" pill from frame 0. 22-29 s.
+
+## v2 (12-22): real demo endings
+Ending = "YOU CAN HAVE WEBSITES LIKE THESE" + phone playing real demo recordings (demoEnding in lib.js), then "DM us WEBSITE". Never the restaurant/bakery demo.
+Recording: run the Ayinhet site (pnpm next dev -p 3123), then node cap.mjs plan.json (clock-stepped video; good for coffee, luxury-watch, fashion drag) into /home/claude/cap/<name>.
+3D scroll scenes that lag behind a stepped clock (sky-residences, soda) look broken in video capture: use node stills.mjs <slug> <outdir> <scrollY...> (real-time waits) and python3 mkclip.py <dir> <outdir> a.jpg,b.jpg,c.jpg (slow zoom + crossfade). skyt = sky-residences 1300/1900/3700 (floor plan, living room, bedroom; skips the high aerial spin), sodat = soda 0/1500/3000.
+Story scripts: v2/<k>/script.json (POV hook card, e1/e2 narrator ending). events2.py for sound.

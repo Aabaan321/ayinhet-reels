@@ -9,7 +9,7 @@ const b = await chromium.launch({ executablePath: '/tmp/chromium', args: ['--no-
 const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
 p.on('pageerror', e => console.log('ERR', e.message)); p.on('console', m => console.log('LOG', m.text()));
 await p.goto('file://' + PG); await p.evaluate(async () => { await document.fonts.load('40px Pac'); await document.fonts.load('40px Hand'); await document.fonts.load('800 40px Bal'); await document.fonts.load('800 40px Inter'); await document.fonts.ready; });
-await p.evaluate(() => window.render(0.1)); await p.waitForTimeout(500);
+await p.evaluate(() => window.__ready); await p.evaluate(() => window.render(0.1)); await p.waitForTimeout(500);
 let ts;
 if (rest[0] === '--stills') ts = rest[1].split(',').map(Number);
 else { const tot = await p.evaluate(() => TOTAL); const t0 = +(rest[0] || 0), t1 = +(rest[1] || tot); ts = []; for (let i = Math.round(t0 * 30); i < Math.round(t1 * 30); i++) ts.push(i / 30); }

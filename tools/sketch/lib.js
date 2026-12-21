@@ -236,7 +236,7 @@ function captions(t) {
     const ws = l.words; const cur = ws.filter(w => w.s <= t + .02);
     if (!cur.length) continue;
     const per = l.who === 'nar' ? 8 : CAP.per; const page = Math.floor((cur.length - 1) / per); const shown = cur.slice(page * per).map(w => ({ ...w, pop: (t - w.s) / .14 }));
-    const nar = l.who === 'nar'; const size = nar ? 58 : CAP.size;
+    const nar = l.who === 'nar'; const size = nar ? 50 : CAP.size;
     const rows = wrapWords(shown, nar ? 900 : 860, `800 ${size}px Inter`);
     drawWordRows(rows, nar ? CAP.topY : (CAP.yFor ? CAP.yFor(l, t) : CAP.y), size);
   }
@@ -309,3 +309,43 @@ window.render = function (t) {
   // subtle grain-free vignette
   const g = X.createRadialGradient(W / 2, H / 2, H * .35, W / 2, H / 2, H * .75); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,.18)'); X.fillStyle = g; X.fillRect(0, 0, W, H);
 };
+
+// ---------- real demo endings (12-22) ----------
+const DEMOS = {};
+const DEMO_INFO = { coffee: ['Coffee shop', 76], sky: ['Property launch', 76], skyt: ['Property launch', 76], sodat: ['Drinks brand', 76], watch: ['Luxury watch', 74], soda: ['Drinks brand', 74], fashion: ['Fashion boutique', 72] };
+window.__ready = (async () => {})();
+function loadDemos(list) {
+  const ps = [];
+  for (const k of list) { const n = DEMO_INFO[k][1]; DEMOS[k] = [];
+    const off = DEMO_INFO[k][2] || 0;
+    for (let i = off; i < off + 130; i++) { const im = new Image(); im.src = `file:///home/claude/cap/${k}/f${String(i).padStart(5, '0')}.jpg`; DEMOS[k].push(im); ps.push(new Promise(r => { im.onload = r; im.onerror = r; })); } }
+  window.__ready = Promise.all(ps).then(() => { for (const k of list) DEMOS[k] = DEMOS[k].filter(im => im.naturalWidth > 0); });
+}
+function hookCard(lines, t, t1 = 2.6) { // POV hook at the top from frame 0
+  if (t > t1) return; const o = 1 - ramp(t, t1 - .2, t1);
+  X.save(); X.globalAlpha = o; rr(60, 160, W - 120, 70 + lines.length * 76, 26); X.fillStyle = 'rgba(17,17,17,.82)'; X.fill();
+  lines.forEach((s, i) => { const hl = /^\*/.test(s); txt(s.replace(/\*/g, ''), W / 2, 232 + i * 76, { font: '900 58px Inter', fill: hl ? '#ffd23f' : '#fff' }); }); X.restore();
+}
+// ending: dimmed scene + "you can have websites like these" + phone with real demo recordings
+function demoEnding(t, T0, list, bg, kwT) {
+  bg(); dim(.7);
+  const head = eout((t - T0) / .35);
+  X.save(); X.globalAlpha = head; X.translate(0, (1 - head) * -30);
+  txt('YOU CAN HAVE', W / 2, 300, { font: '900 66px Inter', fill: '#fff', stroke: '#111', sw: 12 });
+  txt('WEBSITES LIKE THESE', W / 2, 380, { font: '900 66px Inter', fill: '#ffd23f', stroke: '#111', sw: 12 }); X.restore();
+  const per = 2.3, i = Math.min(list.length - 1, Math.floor(Math.max(0, t - T0 - .2) / per)), k = list[i], lt = Math.max(0, t - T0 - .2 - i * per);
+  const fr = DEMOS[k]; let fi = Math.floor(lt * 20 * 1.35); const L2 = 2 * (fr.length - 1); fi = fi % L2; if (fi >= fr.length) fi = L2 - fi;
+  const pk = eout((t - T0) / .45); const sw = 1 - eout(lt / .25);
+  X.save(); X.translate(W / 2, 1090 + (1 - pk) * 900); X.scale(1 + sw * .04, 1 + sw * .04); X.rotate(-.015);
+  const w = 560, h = 996; rr(-w / 2 - 18, -h / 2 - 18, w + 36, h + 36, 64); fs('#121216', '#000', 6);
+  X.save(); rr(-w / 2, -h / 2, w, h, 48); X.clip(); const im = fr[fi]; if (im && im.width) X.drawImage(im, -w / 2, -h / 2, w, h); X.fillStyle = `rgba(255,255,255,${sw * .5})`; X.fillRect(-w / 2, -h / 2, w, h); X.restore();
+  rr(-52, -h / 2 + 10, 104, 26, 13); X.fillStyle = '#121216'; X.fill();
+  X.restore();
+  // label chip
+  const lab = DEMO_INFO[k][0] + ' · live demo'; X.font = '800 38px Inter'; const lw = X.measureText(lab).width + 60;
+  rr(W / 2 - lw / 2, 1625, lw, 70, 35); fs('#fff', '#111', 5); txt(lab, W / 2, 1662, { font: '800 38px Inter', fill: '#111' });
+  // dots
+  list.forEach((_, j) => { circ(W / 2 + (j - (list.length - 1) / 2) * 30, 1725, 9); fs(j === i ? '#ffd23f' : 'rgba(255,255,255,.45)', null); });
+  dmPill(t, kwT, 'WEBSITE', 1810);
+}
+CAP.topY = 492;

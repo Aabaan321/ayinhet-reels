@@ -92,6 +92,16 @@ Pulled 2026-12-09 03:40Z via Zernio /analytics. Followers: 17. % non-followers i
 | 12-19 14:05 | CARTOON v2 bakery (LEAD) | illustrated skit, 38s | 942 | 807 | n/a | 15.9s / 38s (42%) | 35.5 | 17 | 0 | 3 | 0 | n/a |
 | 12-19 16:04 | CARTOON v2 restaurant no-show (LEAD) | illustrated skit, 38s | 330 | 270 | n/a | 12.9s / 38s (34%) | 42.9 | 3 | 0 | 4 | 0 | n/a |
 | 12-19 18:33 | CARTOON v2 barber (LEAD) | illustrated skit, 38s | 638 | 551 | n/a | 13.3s / 38s (35%) | 37.1 | 11 | 0 | 3 | 0 | n/a |
+| 12-20 08:32 | CARTOON sofa (LEAD) | illustrated story, 23s | 393 | 338 | n/a | 9.1s / 23s (40%) | 42.8 | 8 | 0 | 4 | 0 | n/a |
+| 12-20 11:31 | CARTOON menu "photo of a thumb" (LEAD) | short story, 25s | 483 | 422 | n/a | 10.6s / 25s (42%) | 44.0 | 3 | 0 | 3 | 0 | n/a |
+| 12-20 14:03 | CARTOON Rafi's Café Part 1/5 (REACH) | cartoon series, 23s | 161 | 132 | n/a | 7.7s / 23s (33%) | 59.2 | 4 | 0 | 3 | 0 (no A/B votes) | n/a |
+| 12-20 16:02 | CARTOON ac "between 9 and 6" (LEAD) | short story, 25s | 181 | 157 | n/a | 9.1s / 25s (37%) | 49.0 | 3 | 0 | 2 | 0 | n/a |
+| 12-20 18:32 | CARTOON flat "spacious" (LEAD) | short story, 23s | 137 | 117 | n/a | 8.4s / 23s (36%) | 54.3 | 2 | 0 | 1 | 0 | n/a |
+
+Pulled 2026-12-21 03:43Z (Zernio sync 02:09Z, so the 12-20 evening reels may still grow). Followers 20 (no change; API value from 12-20 11:51Z). Account total views 20,134 across 81 posts incl. stories (0.81% of 2.5M; +2,786 since 12-20). 12-20 day: 1,355 views over 5 reels (12-19 day now 4,732). Updated 12-19: cafe_nephew 1,270/1,086, realestate 245/220, bakery 1,207/1,046, restaurant 768/644, barber 1,242/1,086.
+Read 12-20: the short 23-25s story set did WORSE, not better: avg 271 views and 7.7-10.6s avg watch, vs the 37-40s v2 skits of 12-19 at 667 views at the same age (now 946) with 13-16s avg watch. So "keep every reel under 25s" did not pay off; the 9-24s cap in the daily-run rules is Aabaan's, so it stays until he says otherwise (asked in the 12-21 report). Best 12-20: menu 484 (11:31Z) and sofa 393 (08:32Z). Rafi's Café Part 1 was the weakest of the day (161 vs 299 avg for the other four) and got 0 comments. Still 0 comments on every cartoon reel.
+LEADS 12-21: none. 0 comments on every 12-20 reel; Rafi Part 1 comments endpoint empty. Inbox unchanged: aabaanrg73 (Aabaan) references, raza.in31 1 unread attachment (friend, 12-18), zahidon_zaza hiring reply still unanswered, itsfiras2 (12-16 WEBSITE lead) has not replied to @ayinhet's DM.
+NOTE: the Zernio workspace now also lists a second Instagram account, glow_up_by_vote ("Barry"), added 12-20. Not used by this routine.
 
 Pulled 2026-12-20 03:43Z (Zernio sync 01:50Z, so the 12-19 evening reels may still grow). Followers 20 (+1; API value from 12-19 12:40Z). Account total views 17,348 across 76 posts incl. stories (0.69% of 2.5M; +3,516 since 12-19). 12-19 day: 3,334 views over 5 cartoon v2 reels (12-18 day: ~6,100). Updated 12-18: barber 1,943/1,657, restaurant 1,475/1,209, cafe line 1,377/1,234, bakery 1,196/1,046, coffee_lead 122/107.
 Read 12-19: the illustrated v2 skits (37-40s) averaged 667 views vs 1,498 for the 12-18 stick-figure skits (30-35s). Best: cafe_nephew 1,251 (08:31Z, so the morning slot is not dead), bakery 942. Worst: realestate 173 (47% skip). Avg watch 11-16s on all, but the skits are longer, so watch % fell. The 12-20 set is 18-24s; if those beat 12-19, keep every reel under 25s. Still 0 comments on all 10 cartoon reels and no follower jump.
@@ -341,3 +351,13 @@ Today's (12-20) 5 reels from the 12-19 run untouched. Like-count hiding stays hi
 - 16:00Z (8 PM) ac (25.1s, "between 9 and 6") Zernio 6b2792c49660dac59ffe045b
 - 18:30Z (10:30 PM) flat (23.8s, "spacious" listing) Zernio 6b2792c77e6f71a11992122b
 - HELD pending his answer: 14:00Z rafi1 (Rafi's Café Part 1, 6b26039c3b51d7af1b9790aa) is still scheduled because Monday's Part 2 (6b2753ea4b96248f76a2e5e3, 12-21 14:00Z) follows on from it. price (26.6s) and back5 (20.1s) are made but not scheduled yet.
+
+## 2026-12-22 (Tue) scheduled 12-21 by the daily run: 4 NEW cartoon reels + back5 (made 12-19, never posted)
+Source tools/cartoon2/d1222 (README there). Captions specs/d1222/cap_*.txt, media ready/d1222/ (back5 = ready/d1220b/back5.mp4), all pinned to commit ac41a5a, isAiGenerated true. Contact sheets checked, no black frames. Rafi Part 1 had 0 votes, so the 12-21 Part 2 stays "we went with A" (no swap).
+- 08:30Z LEAD back5 (20.1s) Zernio 6b28a46364c3bb0684aced45: "back in 5 minutes", he was answering DMs. WEBSITE (café or shop).
+- 11:30Z LEAD carrent (23.0s) Zernio 6b28a47a386f8df701553525: tourist asks "Is the SUV free tomorrow?", "let me check with my manager", books the company that replied instantly; next morning "Good news, the SUV is free!" "I know. I'm driving one." Automation demo (car-rental enquiry, instant WhatsApp/email reply). WEBSITE (car rental).
+- 14:00Z REACH rafi3 (22.8s) Zernio 6b28a47bf716f8f04c94ac71: Rafi's Café Part 3/5, "we went with A" (order ahead): 8 AM line, Maya orders on the site, "Karak for Maya!", the whole line orders. Ends with the Part 4 choice A = every order pings Rafi's WhatsApp / B = loyalty card on her phone.
+- 16:00Z REACH race (18.7s) Zernio 6b28a47e64c3bb0684acedb0: NEW format "Which website opens first?" 3-phone race (1 homepage video, 2 pop-ups, 3 menu + order button). Ask: comment 1, 2 or 3.
+- 18:30Z LEAD perfume (23.1s) Zernio 6b28a4803b1d77bc2c13e53f: "What does Oud Rose smell like?" "It smells nice!" "Nice like what?" "Like perfume." The other brand's site (real Écrin perfume demo) lists the notes. Sold. WEBSITE (perfume brand).
+Music beds varied (new: bed_silk 88 dark, bed_drive 124 bright, bed_race 132 bright). Today's (12-21) 5 reels from the 12-20 run untouched. Like-count hiding stays his manual step.
+Still unposted: price (ready/d1220b/price.mp4, 26.6s, over the 24s cap), fashion_ba, leads_ba.

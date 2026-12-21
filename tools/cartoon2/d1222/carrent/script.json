@@ -1,0 +1,80 @@
+{
+ "name": "carrent",
+ "voices": {
+  "dan": [
+   "am_adam",
+   1.08
+  ],
+  "rep": [
+   "am_puck",
+   1.1
+  ],
+  "narr": [
+   "am_michael",
+   1.1
+  ]
+ },
+ "tail": 0.3,
+ "lines": [
+  {
+   "id": "l1",
+   "who": "narr",
+   "say": "He asked a car rental one question. Wait for the reply.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "dan",
+   "say": "Hi! Is the SUV free tomorrow?",
+   "gap": 0.3
+  },
+  {
+   "id": "l3",
+   "who": "rep",
+   "say": "Let me check with my manager.",
+   "gap": 0.35
+  },
+  {
+   "id": "l4",
+   "who": "narr",
+   "say": "Three hours later.",
+   "gap": 0.25
+  },
+  {
+   "id": "l5",
+   "who": "dan",
+   "say": "Okay. Next one.",
+   "gap": 1.3
+  },
+  {
+   "id": "l6",
+   "who": "narr",
+   "say": "Next morning.",
+   "gap": 0.2
+  },
+  {
+   "id": "l7",
+   "who": "rep",
+   "say": "Good news, sir! The SUV is free!",
+   "gap": 0.3
+  },
+  {
+   "id": "l8",
+   "who": "dan",
+   "say": "I know. I'm driving one.",
+   "gap": 0.4
+  },
+  {
+   "id": "l9",
+   "who": "narr",
+   "say": "People book whoever answers first.",
+   "gap": 0.3
+  },
+  {
+   "id": "l10",
+   "who": "narr",
+   "say": "Comment WEBSITE and we'll send you sites like these, with prices.",
+   "gap": 0.5
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+"sfx": [
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 0.2,
+"gain": -4
+},
+{
+"file": "/home/claude/cart/snd/impact.wav",
+"t": 0.25,
+"gain": -14
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 1.12,
+"gain": -7
+},
+{
+"file": "/home/claude/cart/snd/whoosh.wav",
+"t": 3.28,
+"gain": -10
+},
+{
+"file": "/home/claude/cart/snd/notif.wav",
+"t": 3.78,
+"gain": -9
+},
+{
+"file": "/home/claude/cart/snd/notif.wav",
+"t": 5.893,
+"gain": -9
+},
+{
+"file": "/home/claude/cart/snd/notif.wav",
+"t": 7.054,
+"gain": -9
+},
+{
+"file": "/home/claude/cart/snd/notif.wav",
+"t": 8.423,
+"gain": -9
+},
+{
+"file": "/home/claude/cart/snd/hit.wav",
+"t": 8.923,
+"gain": -9
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 8.923,
+"gain": -6
+},
+{
+"file": "/home/claude/cart/snd/whoosh-heavy.wav",
+"t": 9.279,
+"gain": -9
+},
+{
+"file": "/home/claude/cart/snd/shimmer.wav",
+"t": 9.579,
+"gain": -11
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 11.602,
+"gain": -6
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 12.201,
+"gain": -6
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 12.974,
+"gain": -6
+},
+{
+"file": "/home/claude/cart/snd/ding.wav",
+"t": 13.846,
+"gain": -7
+},
+{
+"file": "/home/claude/cart/snd/hit.wav",
+"t": 14.495,
+"gain": -10
+},
+{
+"file": "/home/claude/cart/snd/hit.wav",
+"t": 14.945,
+"gain": -12
+},
+{
+"file": "/home/claude/cart/snd/riser.wav",
+"t": 17.36,
+"gain": -18
+},
+{
+"file": "/home/claude/cart/snd/whoosh-heavy.wav",
+"t": 18.21,
+"gain": -10
+},
+{
+"file": "/home/claude/cart/snd/shimmer.wav",
+"t": 18.36,
+"gain": -14
+},
+{
+"file": "/home/claude/cart/snd/pop.wav",
+"t": 20.603,
+"gain": -6
+},
+{
+"file": "/home/claude/cart/snd/click.wav",
+"t": 20.953,
+"gain": -8
+},
+{
+"file": "/home/claude/cart/snd/click.wav",
+"t": 21.153,
+"gain": -9
+}
+],
+"music": [
+{
+"file": "/home/claude/cart/snd/bed_silk.wav",
+"start": 0,
+"end": 9.479000000000001,
+"gain": -10,
+"fade_out": 0.2
+},
+{
+"file": "/home/claude/cart/snd/bed_lux.wav",
+"start": 9.479000000000001,
+"end": 14.445,
+"gain": -10,
+"fade_in": 0.1,
+"fade_out": 0.1
+},
+{
+"file": "/home/claude/cart/snd/bed_end.wav",
+"start": 18.36,
+"end": 23.103,
+"gain": -10,
+"fade_in": 0.1,
+"fade_out": 0.4
+}
+],
+"duck": 12,
+"vo_gain": 2
+}

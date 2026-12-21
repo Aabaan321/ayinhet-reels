@@ -1,0 +1,10 @@
+{"name":"perfume","voices":{"noor":["af_heart",1.05],"shop":["am_puck",1.08],"narr":["am_michael",1.1]},"tail":0.3,"lines":[
+{"id":"l1","who":"narr","say":"She asked what the perfume smells like. Wait for the answer.","gap":0.25},
+{"id":"l2","who":"noor","say":"Hi! What does Oud Rose smell like?","gap":0.3},
+{"id":"l3","who":"shop","say":"It smells nice!","gap":0.3},
+{"id":"l4","who":"noor","say":"Nice like what?","gap":0.45},
+{"id":"l5","who":"shop","say":"Like perfume.","gap":0.5},
+{"id":"l6","who":"narr","say":"The other brand's website told her.","gap":0.2},
+{"id":"l7","who":"noor","say":"Bergamot. Pink pepper. Tobacco leaf. Sold.","gap":0.4},
+{"id":"l8","who":"narr","say":"Nobody can smell your perfume online. Your website has to.","gap":0.3},
+{"id":"l9","who":"narr","say":"Comment WEBSITE and we'll send you sites like these, with prices.","gap":0.5}]}

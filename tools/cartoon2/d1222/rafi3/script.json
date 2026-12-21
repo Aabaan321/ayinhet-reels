@@ -1,0 +1,12 @@
+{"name":"rafi3","voices":{"rafi":["am_onyx",1.0],"maya":["af_heart",1.05],"narr":["am_michael",1.1]},"tail":0.3,"lines":[
+{"id":"l1","who":"narr","say":"Part three. We went with A: order ahead.","gap":0.25},
+{"id":"l2","who":"narr","say":"Eight A.M. The line is out the door.","gap":0.2},
+{"id":"l3","who":"maya","say":"I'm late for work!","gap":0.25},
+{"id":"l4","who":"maya","say":"Karak, pick up at eight fifteen. Done.","gap":0.3},
+{"id":"l5","who":"rafi","say":"Karak for Maya!","gap":0.35},
+{"id":"l6","who":"narr","say":"The whole line saw that.","gap":0.5},
+{"id":"l7","who":"rafi","say":"I need a bigger kettle.","gap":0.35},
+{"id":"l8","who":"narr","say":"Part four is yours.","gap":0.15},
+{"id":"l9","who":"narr","say":"A. Every order pings Rafi's WhatsApp.","gap":0.25},
+{"id":"l10","who":"narr","say":"B. A loyalty card on her phone.","gap":0.25},
+{"id":"l11","who":"narr","say":"Comment A or B. We build the winner.","gap":0.5}]}

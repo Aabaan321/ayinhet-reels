@@ -1,0 +1,10 @@
+{"name":"race","voices":{"maya":["af_heart",1.05],"narr":["am_michael",1.12]},"tail":0.3,"lines":[
+{"id":"l1","who":"narr","say":"Which website opens first? Pick one now.","gap":0.3},
+{"id":"l2","who":"narr","say":"One. A giant homepage video.","gap":0.2},
+{"id":"l3","who":"narr","say":"Two. Pop-ups.","gap":0.2},
+{"id":"l4","who":"narr","say":"Three. Just the menu and an order button.","gap":0.3},
+{"id":"l5","who":"narr","say":"Go!","gap":1.3},
+{"id":"l6","who":"maya","say":"Close. Close. Close. Forget it.","gap":0.4},
+{"id":"l7","who":"maya","say":"Number three. Already ordered.","gap":0.4},
+{"id":"l8","who":"narr","say":"Customers don't wait for your website.","gap":0.3},
+{"id":"l9","who":"narr","say":"Comment the number you picked.","gap":0.6}]}

@@ -361,3 +361,13 @@ Source tools/cartoon2/d1222 (README there). Captions specs/d1222/cap_*.txt, medi
 - 18:30Z LEAD perfume (23.1s) Zernio 6b28a4803b1d77bc2c13e53f: "What does Oud Rose smell like?" "It smells nice!" "Nice like what?" "Like perfume." The other brand's site (real Écrin perfume demo) lists the notes. Sold. WEBSITE (perfume brand).
 Music beds varied (new: bed_silk 88 dark, bed_drive 124 bright, bed_race 132 bright). Today's (12-21) 5 reels from the 12-20 run untouched. Like-count hiding stays his manual step.
 Still unposted: price (ready/d1220b/price.mp4, 26.6s, over the 24s cap), fashion_ba, leads_ba.
+
+## 2026-12-22 (Tue) SWAP on Aabaan's word (12-21 21:21Z: "For tomorrow, I want that [the new sketch reels], and I want a good storyline"): 4 SKETCH stick-figure reels (tools/sketch/, media ready/d1221s/ pinned to b0199fc, captions specs/d1221s/, isAiGenerated true)
+These 4 were made 12-21 for Monday but his yes didn't come in time, so Monday's v2 set posted as planned.
+- 08:30Z (12:30 PM Dubai) flat (27.3s, agent "I'll reply later", she already lives there) Zernio 6b2998c8911a068b89d3ebfa
+- 11:30Z (3:30 PM) pizza (22.4s, "where's my pizza?", delivery guy ate it) Zernio 6b2998de911a068b89d3ec72
+- 14:00Z (6 PM) garage (27.3s, "is my car ready?", mechanic drives past in it) Zernio 6b2998e0782960eb29ef9a40
+- 16:00Z (8 PM) florist (28.8s, "Palm Street" -> "To Pam") Zernio 6b2998e2782960eb29ef9a4b
+- DELETED (v2 set from the 12-21 run): back5 6b28a46364c3bb0684aced45, carrent 6b28a47a386f8df701553525, rafi3 6b28a47bf716f8f04c94ac71 (Rafi's Café series stops at Part 2), race 6b28a47e64c3bb0684acedb0.
+- 18:30Z perfume 6b28a4803b1d77bc2c13e53f still scheduled; 5th sketch reel hotel (25.8s, DM bookings lost in 412 unread) made and waiting for his yes to replace it.
+STYLE CHANGE (Aabaan 12-21): reels are stick-figure sketch skits again (tools/sketch/README.md), ~22-30s, Watch till the end pill, DM us WEBSITE ending. Not the cartoon2 illustrated style.

@@ -172,6 +172,7 @@ function drawItem(k, x, y, side) {
   else if (k === 'pizzabox') { X.rotate(-side * .05); rr(-90, -20, 180, 40, 4); fs('#e8c99a', INK, 5); txt('PIZZA', 0, 2, { font: '800 20px Inter', fill: '#c0392b' }); }
   else if (k === 'openbox') { rr(-100, -10, 200, 30, 4); fs('#e8c99a', INK, 5); X.beginPath(); X.ellipse(0, -2, 80, 14, 0, 0, Math.PI * 2); fs('#f2b24c', INK, 4); X.beginPath(); X.moveTo(0, -2); X.lineTo(80, -2); X.lineTo(60, -14); X.closePath(); fs('#e8c99a', null); circ(-30, -4, 7); fs('#c0392b', null); rr(-100, -120, 200, 110, 4); fs('#e8c99a', INK, 5); }
   else if (k === 'slice') { X.rotate(-.4); X.beginPath(); X.moveTo(0, 40); X.lineTo(-34, -40); X.quadraticCurveTo(0, -56, 34, -40); X.closePath(); fs('#f2b24c', INK, 5); circ(-6, -16, 8); fs('#c0392b', null); circ(10, 6, 7); fs('#c0392b', null); }
+  else if (k === 'suitcase') { X.rotate(0); rr(-70, 10, 140, 170, 14); fs('#3d7dd8', INK, 5); rr(-26, -10, 52, 24, 8); fs(null, INK, 6); line(-70, 70, 70, 70, 4, '#2c5fa8'); circ(-46, 186, 10); fs(INK, null); circ(46, 186, 10); fs(INK, null); }
   else if (k === 'card') { X.rotate(-.08); rr(-60, -40, 120, 80, 6); fs('#fff', INK, 5); }
   X.restore();
 }

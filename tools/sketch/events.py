@@ -40,6 +40,14 @@ if k == 'pizza':
     a('ding.wav', TE + .6, -18); a('ding.wav', TE + 1.5, -18); a('ding.wav', TE + 2.4, -18)
     ending(TE, S('l10') + 1.55)
     music = [{'file': sn + 'bed_play.wav', 'start': 0, 'end': S('l8') - .05, 'gain': -12, 'fade_out': .1}]
+if k == 'hotel':
+    a('pop.wav', .05, -6); a('impact.wav', .05, -16); a('ding.wav', .3, -14)
+    for c in CUTS: a('whoosh.wav', c - .12, -14)
+    t0 = CUTS[2] + .3
+    while t0 < CUTS[3] - .1: a('click.wav', t0, -14); t0 += .12
+    a('ding.wav', S('l5') + .1, -12); a('impact.wav', S('l7') + .9, -12); a('knock.wav', S('l8') - .6, -12); a('impact.wav', S('l8') + .1, -9); a('boing.wav', S('l8') + .9, -14)
+    ending(TE, S('l10') + 1.55)
+    music = [{'file': sn + 'bed_play.wav', 'start': 0, 'end': S('l7') + .8, 'gain': -12, 'fade_out': .1}, {'file': sn + 'bed_play.wav', 'start': S('l8'), 'end': TE, 'gain': -13, 'fade_in': .1, 'fade_out': .1}]
 music.append({'file': sn + 'bed_end.wav', 'start': TE - .1, 'end': D, 'gain': -12, 'fade_in': .15, 'fade_out': .5})
 json.dump({'sfx': sfx, 'music': music, 'duck': 9}, open(f'{k}/events.json', 'w'))
 T['total'] = D; json.dump(T, open(f'{k}/timeline_mix.json', 'w')); print('events', len(sfx))

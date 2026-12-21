@@ -1,0 +1,6 @@
+# Sketch (stick-figure) cartoon kit, rebuilt 12-21
+The look of the 12-16 to 12-18 stick-figure skits (barber, no-show, café line: 1,200-1,900 views each). Their original source was never saved, so this is a fresh canvas kit in the same style.
+Setup: pip install --break-system-packages kokoro-onnx soundfile pyloudnorm; Kokoro model files into /home/claude/tts; npm i @sparticuz/chromium playwright-core@1.63.0 in /home/claude/rec and run once to extract /tmp/chromium; fonts Pacifico, CaveatBrush, Baloo2 from google/fonts into /home/claude/sk/fonts; copy this folder to /home/claude/sk.
+Sounds: python3 sfx.py; beds: python3 tools/music.py /home/claude/sk/snd/bed_play.wav --dur 22 --bpm 112 --style bright and bed_end.wav --dur 12 --style warm.
+Per reel: <k>/script.json -> python3 tts.py <k>/script.json <k> -> write <k>/scene.js -> ./build.sh <k> --stills 1,5,9 (check) -> ./build.sh <k> -> python3 events.py <k> -> python3 mix.py <k>/timeline_mix.json <k>/events.json <k>/mix.wav -> ffmpeg frames + mix (crf 17).
+Story shape: same question repeated (DAY 1 / DAY 2 / DAY 5 cards), the excuse escalates, one "something's off" beat, a twist reveal, then a dimmed scene with a drawn phone showing the website fix, narrator on top, "DM us WEBSITE" pill. "WATCH TILL THE END" pill from frame 0. 22-29 s.

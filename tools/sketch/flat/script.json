@@ -1,0 +1,14 @@
+{"lead":0.1,"tail":0.6,"voices":{"nadia":["af_heart",1.05],"rami":["am_liam",1.05],"nar":["am_michael",1.08]},
+"lines":[
+{"id":"l1","who":"nadia","say":"Hi! Is the two-bed flat still available?","gap":0.3},
+{"id":"l2","who":"rami","say":"I'll reply later.","gap":0.55},
+{"id":"l3","who":"nadia","say":"Can I see it this week?","gap":0.3},
+{"id":"l4","who":"rami","say":"Let me check with the owner...","gap":0.55},
+{"id":"l5","who":"rami","say":"Great news! Viewing tomorrow, ten AM!","gap":0.9},
+{"id":"l6","who":"rami","say":"Hello! I'm here for the viewing!","gap":0.6},
+{"id":"l7","who":"nadia","say":"Oh, hi. I *live* here now.","gap":0.4},
+{"id":"l8","who":"rami","say":"How?!","gap":0.3},
+{"id":"l9","who":"nadia","say":"Other agent. Watched the tour, booked at midnight.","gap":0.6},
+{"id":"l10","who":"nar","say":"Buyers book viewings at midnight. Make sure they're booking yours.","gap":0.3},
+{"id":"l11","who":"nar","say":"Want a listing site like this? DM us *WEBSITE*.","gap":0.2}
+]}

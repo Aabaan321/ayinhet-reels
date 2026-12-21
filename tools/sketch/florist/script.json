@@ -1,0 +1,14 @@
+{"lead":0.1,"tail":0.6,"voices":{"omar":["am_adam",1.05],"lina":["af_bella",1.08],"wife":["af_heart",1.02],"nar":["am_michael",1.08]},
+"lines":[
+{"id":"l1","who":"omar","say":"Hi! Red roses for my wife. Twelve Palm Street.","gap":0.3},
+{"id":"l2","who":"lina","say":"Twelve... Pam... Street. Got it!","gap":0.3},
+{"id":"l3","who":"omar","say":"And write 'love, Omar' on the card.","gap":0.3},
+{"id":"l4","who":"lina","say":"Love... Omar. Done!","gap":0.9},
+{"id":"l5","who":"wife","say":"Aww, roses!","gap":0.5},
+{"id":"l6","who":"wife","say":"To Pam... love, Omar?","gap":0.5},
+{"id":"l7","who":"wife","say":"Omar. Who. Is. *Pam?*","gap":0.35},
+{"id":"l8","who":"omar","say":"I said PALM! Palm Street!","gap":0.5},
+{"id":"l9","who":"lina","say":"Hi Omar! Did *Pam* like them?","gap":0.6},
+{"id":"l10","who":"nar","say":"When customers type the order themselves, nothing gets lost on the phone.","gap":0.3},
+{"id":"l11","who":"nar","say":"Want an order page for your shop? DM us *WEBSITE*.","gap":0.2}
+]}

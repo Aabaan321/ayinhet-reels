@@ -1,0 +1,13 @@
+{"lead":0.1,"tail":0.6,"voices":{"leo":["am_puck",1.05],"gino":["am_onyx",1.05],"dino":["am_eric",1.05],"nar":["am_michael",1.08]},
+"lines":[
+{"id":"l1","who":"leo","say":"Hi, where's my pizza?","gap":0.25},
+{"id":"l2","who":"gino","say":"On the way, my friend!","gap":0.6},
+{"id":"l3","who":"leo","say":"Where's my pizza?","gap":0.25},
+{"id":"l4","who":"gino","say":"Two minutes!","gap":0.6},
+{"id":"l5","who":"leo","say":"Where. Is. My. Pizza?","gap":0.3},
+{"id":"l6","who":"gino","say":"He's at your door right now!","gap":0.5},
+{"id":"l7","who":"dino","say":"Boss, whose pepperoni *was* this?","gap":0.35},
+{"id":"l8","who":"leo","say":"*WAS?!*","speak":"Was?!","gap":0.7},
+{"id":"l9","who":"nar","say":"Live order tracking on your website. Customers see every step, and nobody has to lie.","gap":0.3},
+{"id":"l10","who":"nar","say":"Want it for your restaurant? DM us *WEBSITE*.","gap":0.2}
+]}

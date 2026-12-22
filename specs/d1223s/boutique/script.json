@@ -1,0 +1,86 @@
+{
+ "lead": 0.1,
+ "tail": 1.0,
+ "voices": {
+  "mia": [
+   "af_jessica",
+   1.05
+  ],
+  "dana": [
+   "af_sarah",
+   1.05
+  ],
+  "nar": [
+   "am_michael",
+   1.08
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "mia",
+   "say": "Hi! Do you have this dress in medium?",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "dana",
+   "say": "Which dress?",
+   "gap": 0.35
+  },
+  {
+   "id": "l3",
+   "who": "mia",
+   "say": "The one I literally just sent you.",
+   "gap": 0.35
+  },
+  {
+   "id": "l4",
+   "who": "dana",
+   "say": "Hmm. Come see it in store.",
+   "gap": 0.9
+  },
+  {
+   "id": "l5",
+   "who": "mia",
+   "say": "Hi! The dress. Medium. Please.",
+   "gap": 0.3
+  },
+  {
+   "id": "l6",
+   "who": "dana",
+   "say": "Oh, that one? Sold out last month.",
+   "gap": 0.35
+  },
+  {
+   "id": "l7",
+   "who": "mia",
+   "say": "You could have just SAID that.",
+   "gap": 0.3
+  },
+  {
+   "id": "l8",
+   "who": "dana",
+   "say": "We have it in extra small?",
+   "gap": 0.45
+  },
+  {
+   "id": "l9",
+   "who": "mia",
+   "say": "I'm buying from the shop with a website.",
+   "gap": 0.6
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Customers pick the business with the better website. You can have websites like these.",
+   "gap": 0.35
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "DM us *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

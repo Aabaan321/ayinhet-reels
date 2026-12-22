@@ -1,0 +1,112 @@
+{
+ "lead": 0.1,
+ "tail": 1.0,
+ "voices": {
+  "barber": [
+   "am_eric",
+   1.05
+  ],
+  "c1": [
+   "am_adam",
+   1.05
+  ],
+  "c2": [
+   "am_echo",
+   1.05
+  ],
+  "c3": [
+   "am_onyx",
+   1.05
+  ],
+  "nar": [
+   "am_michael",
+   1.08
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "c1",
+   "say": "Hey, can I book three PM?",
+   "gap": 0.2
+  },
+  {
+   "id": "l2",
+   "who": "barber",
+   "say": "Three PM. Done. It's in the notebook.",
+   "gap": 0.45
+  },
+  {
+   "id": "l3",
+   "who": "c2",
+   "say": "Can I get three PM?",
+   "gap": 0.2
+  },
+  {
+   "id": "l4",
+   "who": "barber",
+   "say": "Done!",
+   "gap": 0.4
+  },
+  {
+   "id": "l5",
+   "who": "c3",
+   "say": "Three PM, please?",
+   "gap": 0.2
+  },
+  {
+   "id": "l6",
+   "who": "barber",
+   "say": "Done, done, done!",
+   "gap": 0.9
+  },
+  {
+   "id": "l7",
+   "who": "barber",
+   "say": "Okay... who booked three PM?",
+   "gap": 0.3
+  },
+  {
+   "id": "l8",
+   "who": "c1",
+   "say": "Me.",
+   "gap": 0.1
+  },
+  {
+   "id": "l9",
+   "who": "c2",
+   "say": "Me.",
+   "gap": 0.1
+  },
+  {
+   "id": "l10",
+   "who": "c3",
+   "say": "Me.",
+   "gap": 0.45
+  },
+  {
+   "id": "l11",
+   "who": "barber",
+   "say": "Rock, paper, scissors?",
+   "gap": 0.4
+  },
+  {
+   "id": "l12",
+   "who": "c3",
+   "say": "Nah. The barber next door has online booking.",
+   "gap": 0.6
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Customers pick the business with the better website. You can have websites like these.",
+   "gap": 0.35
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "DM us *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "lead": 0.1,
+ "tail": 1.0,
+ "voices": {
+  "omar": [
+   "am_liam",
+   1.05
+  ],
+  "robo": [
+   "af_nova",
+   0.98
+  ],
+  "layla": [
+   "af_bella",
+   1.05
+  ],
+  "host": [
+   "bm_george",
+   1.05
+  ],
+  "nar": [
+   "am_michael",
+   1.08
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "omar",
+   "say": "Hi! Table for two tonight? It's our anniversary.",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "robo",
+   "say": "Your call is important to us. Please hold.",
+   "gap": 1.0
+  },
+  {
+   "id": "l3",
+   "who": "layla",
+   "say": "Omar. The candles melted.",
+   "gap": 0.4
+  },
+  {
+   "id": "l4",
+   "who": "host",
+   "say": "Hello, Bella Cucina!",
+   "gap": 0.25
+  },
+  {
+   "id": "l5",
+   "who": "omar",
+   "say": "Finally! Table for two, tonight!",
+   "gap": 0.35
+  },
+  {
+   "id": "l6",
+   "who": "host",
+   "say": "Sir... it's midnight. We're closed.",
+   "gap": 0.7
+  },
+  {
+   "id": "l7",
+   "who": "layla",
+   "say": "Relax. I booked a place with a website. Took two minutes.",
+   "gap": 0.35
+  },
+  {
+   "id": "l8",
+   "who": "omar",
+   "say": "So... you're paying?",
+   "gap": 0.6
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Customers pick the business with the better website. You can have websites like these.",
+   "gap": 0.35
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "DM us *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

@@ -349,3 +349,56 @@ function demoEnding(t, T0, list, bg, kwT) {
   dmPill(t, kwT, 'WEBSITE', 1810);
 }
 CAP.topY = 492;
+
+// ---------- auto scene (12-23): close-ups on the speaker, per-line poses ----------
+function autoScene(cfg) {
+  const story = TLX.lines.filter(l => l.who !== 'nar');
+  const TE = S('e1') - .45;
+  const shots = [];
+  const castDraw = (t, spk, lc) => {
+    for (const [who, c] of Object.entries(cfg.cast)) {
+      const me = who === spk; const o = { ...c, t };
+      if (me) { Object.assign(o, lc.pose || {}); o.m = env(who, t); o.ex = lc.ex || c.ex || 'n'; }
+      else { o.m = 0; o.ex = (lc.react && lc.react[who]) || c.ex || 'n'; Object.assign(o, (lc.poses && lc.poses[who]) || {}); }
+      if (lc.all && lc.all[who]) Object.assign(o, lc.all[who]);
+      person(o);
+    }
+  };
+  story.forEach((l, i) => {
+    const lc = cfg.lines[l.id] || {};
+    const t0 = i === 0 ? 0 : l.start - .12, t1 = i === story.length - 1 ? TE : story[i + 1].start - .12;
+    if (lc.merge) { shots[shots.length - 1].t1 = t1; shots[shots.length - 1].ids.push(l.id); return; }
+    shots.push({ t0, t1, ids: [l.id], draw: (t) => {
+      const cur = story.filter(m => m.start - .12 <= t).pop() || l; const c = cfg.lines[cur.id] || {}; const spk = cur.who;
+      const sp = cfg.cast[spk] || Object.values(cfg.cast)[0];
+      let cm = lc.cam;
+      if (!cm || cm === 'close') { const s = sp.s || 1, hy = sp.y - 815 * s; cm = [[t0, sp.x, hy + 170 * s, lc.z || 1.7], [t1, sp.x, hy + 160 * s, (lc.z || 1.7) * 1.06]]; }
+      else if (cm === 'wide') cm = [[t0, cfg.wide[0], cfg.wide[1], cfg.wide[2]], [t1, cfg.wide[0], cfg.wide[1] - 10, cfg.wide[2] * 1.05]];
+      X.save(); if (lc.shake) shake(t, l.start + lc.shake, 12, .5); cam(...camShot(t, cm)); cfg.bg(t, c); castDraw(t, spk, c); if (cfg.fg) cfg.fg(t, c); X.restore();
+      if (lc.tint) { X.fillStyle = lc.tint; X.fillRect(0, 0, W, H); }
+    } });
+  });
+  SHOTS = [...(cfg.inserts || []), ...shots, { t0: TE, t1: 99, punch: false, draw: (t) => demoEnding(t, TE, cfg.demos, () => { X.save(); cam(540, 960, 1.05); cfg.bg(t, {}); for (const [who, c] of Object.entries(cfg.cast)) person({ ...c, t, ex: c.endEx || 'n' }); if (cfg.fg) cfg.fg(t, {}); X.restore(); }, S('e2') + .05) }];
+  loadDemos(cfg.demos);
+  OVER = (t) => { hookCard(cfg.hook, t); (cfg.cards || []).forEach(([s, id, d, off]) => { const t0 = S(id) - .2 + (off || 0); card(s, t, t0, t0 + (d || 1.2), 250, 92); }); };
+  return TE;
+}
+function counterTop(y, col = '#8d5b3c') { rr(-200, y, 1480, 70, 10); fs(shade(col, .15)); rr(-200, y + 70, 1480, 700, 4); fs(col); }
+function phoneBig(t, t0, drawScreen, bgc = '#efe6d6') { X.fillStyle = bgc; X.fillRect(0, 0, W, H); const k = eout((t - t0) / .3); X.save(); X.translate(0, (1 - k) * 200); phone(540, 1000, 700, 1360, drawScreen, t); X.restore(); }
+function catDraw(x, y, s = 1, t = 0) { X.save(); X.translate(x, y); X.scale(s, s); X.beginPath(); X.ellipse(0, -60, 90, 70, 0, 0, Math.PI * 2); fs('#f2a65a'); circ(0, -170, 70); fs('#f2a65a'); for (const sd of [-1, 1]) { X.beginPath(); X.moveTo(sd * 30, -225); X.lineTo(sd * 60, -270); X.lineTo(sd * 66, -205); X.closePath(); fs('#f2a65a'); circ(sd * 26, -178, 12); fs('#fff', INK, 4); circ(sd * 26, -176, 6); fs(INK, null); line(sd * 20, -145, sd * 95, -150, 3); line(sd * 20, -140, sd * 95, -132, 3); } X.beginPath(); X.moveTo(-8, -156); X.lineTo(8, -156); X.lineTo(0, -146); X.closePath(); fs('#e2585c', INK, 3); X.beginPath(); X.moveTo(-18, -110); X.lineTo(18, -110); X.lineTo(10, -40); X.lineTo(0, -30); X.lineTo(-10, -40); X.closePath(); fs('#1f4e79', INK, 4); X.beginPath(); X.moveTo(80, -40); X.quadraticCurveTo(170 + Math.sin(t * 3) * 20, -90, 150, -170); fs(null, INK, 14); X.beginPath(); X.moveTo(80, -40); X.quadraticCurveTo(170 + Math.sin(t * 3) * 20, -90, 150, -170); fs(null, '#f2a65a', 8); X.restore(); }
+
+// ---------- 12-23 helpers ----------
+function SH(t0, t1, keys, fn, o = {}) { return { t0, t1, ...o, draw: (t) => { X.save(); if (o.sk) shake(t, o.sk, o.amp || 14); cam(...camShot(t, keys)); fn(t); X.restore(); } }; }
+function closeK(t0, t1, x = 540, y = 1000, z = 1.75) { return [[t0, x, y, z], [t1, x, y - 10, z * 1.05]]; }
+function bubble(t, t0, text, y = 520, col = '#2b7cf0', w = 660, fsz = 36, t1 = 99) { if (t < t0 || t > t1) return; const k = back((t - t0) / .3); X.save(); X.translate(540, y); X.scale(k, k); rr(-w / 2, -70, w, 140, 40); fs(col, INK, 6); txt(text, 0, 4, { font: `700 ${fsz}px Inter`, fill: '#fff' }); X.restore(); }
+function room(c, floorY = 1180, f1 = '#cdb89f', f2 = '#c4af96', check = false) { X.fillStyle = c; X.fillRect(-400, -400, W + 800, floorY + 400); floor(floorY, f1, f2, check); }
+function dumbbell(x, y, s = 1, col = '#333') { X.save(); X.translate(x, y); X.scale(s, s); rr(-70, -8, 140, 16, 6); fs('#9aa3ad', INK, 4); for (const sd of [-1, 1]) { rr(sd * 70 - 18, -36, 36, 72, 8); fs(col, INK, 5); } X.restore(); }
+function rack(x, y, cols) { line(x - 220, y, x + 220, y, 8); line(x - 200, y, x - 200, y + 520, 7); line(x + 200, y, x + 200, y + 520, 7); cols.forEach((c, i) => { const cx = x - 165 + i * 66; line(cx, y, cx, y + 30, 4); X.beginPath(); X.moveTo(cx - 28, y + 30); X.lineTo(cx + 28, y + 30); X.lineTo(cx + 40, y + 240); X.lineTo(cx - 40, y + 240); X.closePath(); fs(c, INK, 4); }); }
+function tinyDress(x, y, s = 1, col = '#e94e77') { X.save(); X.translate(x, y); X.scale(s, s); X.beginPath(); X.moveTo(-26, -60); X.lineTo(26, -60); X.lineTo(50, 60); X.lineTo(-50, 60); X.closePath(); fs(col, INK, 5); line(-14, -60, -14, -80, 4); line(14, -60, 14, -80, 4); X.restore(); }
+function candle(x, y, h, t, lit = true) { rr(x - 14, y - h, 28, h, 6); fs('#fff6dc', INK, 4); if (lit) { X.beginPath(); X.ellipse(x, y - h - 22 + Math.sin(t * 20 + x) * 2, 10, 20, 0, 0, Math.PI * 2); fs('#ffb627', INK, 3); } else { X.beginPath(); X.ellipse(x, y - 4, 40, 10, 0, 0, Math.PI * 2); fs('#fff6dc', INK, 4); } }
+function table(x, y, w = 520, col = '#c0392b') { rr(x - w / 2, y, w, 40, 8); fs('#fdfdfd'); X.beginPath(); X.moveTo(x - w / 2, y + 40); X.lineTo(x - w / 2 + 30, y + 220); X.lineTo(x + w / 2 - 30, y + 220); X.lineTo(x + w / 2, y + 40); X.closePath(); fs(col, INK, 5); }
+function calendar(x, y, top, big, col = '#c0392b') { rr(x - 110, y - 120, 220, 240, 14); fs('#fff'); rr(x - 110, y - 120, 220, 66, 14); fs(col); txt(top, x, y - 86, { font: '800 32px Inter', fill: '#fff' }); txt(big, x, y + 30, { font: '900 90px Inter', fill: INK }); }
+function mannequin(x, y, suitK = 0, col = '#2c3e66') { line(x, y, x, y - 300, 8); line(x - 70, y, x + 70, y, 8); X.beginPath(); X.moveTo(x - 90, y - 620); X.quadraticCurveTo(x, y - 660, x + 90, y - 620); X.lineTo(x + 70, y - 300); X.lineTo(x - 70, y - 300); X.closePath(); fs('#e8d7b8', INK, 5); circ(x, y - 670, 30); fs('#e8d7b8'); if (suitK > 0) { X.save(); X.beginPath(); X.rect(x - 120, y - 640, 240, 340 * suitK); X.clip(); X.beginPath(); X.moveTo(x - 92, y - 622); X.quadraticCurveTo(x, y - 662, x + 92, y - 622); X.lineTo(x + 72, y - 298); X.lineTo(x - 72, y - 298); X.closePath(); fs(col, INK, 5); X.restore(); } }
+function suitHanger(x, y, s = 1, col = '#2c3e66') { X.save(); X.translate(x, y); X.scale(s, s); X.beginPath(); X.moveTo(0, -150); X.quadraticCurveTo(20, -180, 0, -195); fs(null, INK, 5); X.beginPath(); X.moveTo(-90, -110); X.lineTo(0, -150); X.lineTo(90, -110); fs(null, INK, 6); X.beginPath(); X.moveTo(-90, -110); X.lineTo(90, -110); X.lineTo(80, 120); X.lineTo(-80, 120); X.closePath(); fs(col, INK, 5); X.beginPath(); X.moveTo(-30, -110); X.lineTo(0, -20); X.lineTo(30, -110); fs('#f4f4f4', INK, 4); X.restore(); }
+function lying(o, x, y) { X.save(); X.translate(x, y); X.rotate(-Math.PI / 2); person({ ...o, x: 0, y: 0, bob: false }); X.restore(); }
+function screenChat(name, msgs, t) { return (w, h) => { X.fillStyle = '#f4f6fa'; X.fillRect(0, 0, w, h); X.fillStyle = '#fff'; X.fillRect(0, 0, w, 170); line(0, 170, w, 170, 3, '#ddd'); circ(90, 110, 40); fs('#ffd166', INK, 4); txt(name, 150, 112, { font: '800 38px Inter', fill: INK, align: 'left' }); let yy = 240; for (const [me, s, t0] of msgs) { if (t < t0) continue; const k = back((t - t0) / .25); X.save(); X.translate(me ? w - 40 : 40, yy); X.scale(k, k); X.font = '600 34px Inter'; const tw = Math.min(w - 120, X.measureText(s).width + 60); rr(me ? -tw : 0, 0, tw, 84, 30); fs(me ? '#2b7cf0' : '#e4e6eb', null); txt(s, me ? -tw / 2 : tw / 2, 44, { font: '600 34px Inter', fill: me ? '#fff' : INK }); X.restore(); yy += 110; } }; }

@@ -1,0 +1,22 @@
+const DEM = ['coffee', 'skyt', 'fashion', 'watch']; loadDemos(DEM);
+TLX = TL; TOTAL = +(TL.total + .7).toFixed(2);
+const OMAR = { coat: '#2c3e66', kind: 'suit', hair: 'slick', hairColor: '#151515', tie: '#c0392b', seed: 1 };
+const LAYLA = { coat: '#c0392b', kind: 'dress', hair: 'long', hairColor: '#2b1a12', seed: 2 };
+const HOST = { coat: '#1d1d1f', kind: 'suit', hair: 'short', hairColor: '#5a3b22', tie: '#111', seed: 3 };
+const FY = 1600, TE = S('e1') - .45;
+const qA = E('l1') + .15, qB = E('l2') + .55, qC = E('l3') + .2, qD = E('l4') + .1, qF = E('l5') + .15, qG = E('l6') + .3, qH = E('l7') + .15;
+function home(t, melt) { room('#2e3350', 1180, '#6b4f3a', '#634937'); windowBox(640, 300, 340, 380, '#16213e'); circ(900, 380, 40); fs('#f6f1d1'); for (let i = 0; i < 8; i++) { circ(140 + i * 110, 230 + (i % 2) * 30, 14); fs('#ffd166'); } line(80, 230, 1000, 260, 3, '#ffd166'); clock(300, 520, 90, t, melt ? 11 : 7, melt ? 58 : 30); table(540, 1180, 640, '#8e2c3a'); const h = melt ? 30 : 150; candle(440, 1180, h, t, !melt); candle(640, 1180, h, t, !melt); }
+function resto(t, late) { room('#f3e3c3', 1180, '#7a4a2a', '#71442a', true); sign('Bella Cucina', 540, 200, 560, 130, '#2e7d32', '#fff'); clock(860, 470, 90, t, late ? 12 : 8, 0); windowBox(80, 330, 320, 420, late ? '#16213e' : '#bfe3f7'); if (late) { rr(120, 760, 240, 90, 10); fs('#c0392b'); txt('CLOSED', 240, 806, { font: '900 44px Inter', fill: '#fff' }); } rr(380, 1080, 320, 160, 10); fs('#5d4634'); }
+function holdScreen(t) { return (w, h) => { X.fillStyle = '#16213e'; X.fillRect(0, 0, w, h); txt('Bella Cucina', w / 2, 260, { font: '64px Pac', fill: '#fff' }); txt('On hold', w / 2, 380, { font: '700 40px Inter', fill: '#9fb3d9' }); const s = Math.floor(ramp(t, qA, qB) * 10799); const hh = Math.floor(s / 3600), mm = Math.floor(s / 60) % 60, ss = s % 60; txt(`${hh}:${String(mm).padStart(2, '0')}:${String(ss).padStart(2, '0')}`, w / 2, 540, { font: '900 110px Inter', fill: '#fff' }); for (let i = 0; i < 5; i++) { const y = 800 + Math.sin(t * 4 + i) * 30; txt('♪', 100 + i * 120, y, { font: '700 70px Inter', fill: '#ffd166' }); } circ(w / 2, h - 180, 70); fs('#e53935', null); }; }
+SHOTS = [
+  SH(0, qA, [[0, 540, 1000, 1.2], [qA, 540, 990, 1.3]], (t) => { home(t); person({ ...LAYLA, x: 760, y: FY, s: .82, t, ex: 'happy', look: [-1, 0], flip: true }); person({ ...OMAR, x: 320, y: FY, s: .86, t, m: env('omar', t), ex: 'happy', look: [.3, .5], armR: 'phone' }); }),
+  { t0: qA, t1: qB, draw: (t) => phoneBig(t, qA, holdScreen(t), '#2e3350') },
+  SH(qB, qC, closeK(qB, qC, 760, 1000, 1.7), (t) => { home(t, true); person({ ...OMAR, x: 320, y: FY, s: .86, t, ex: 'sad', armR: 'phone', sweat: true }); person({ ...LAYLA, x: 760, y: FY, s: .82, t, m: env('layla', t), ex: 'angry', look: [-1, 0], flip: true, armL: 'hip', armR: 'hip' }); }, { sk: qB + .1, amp: 8 }),
+  SH(qC, qD, closeK(qC, qD), (t) => { resto(t, true); person({ ...HOST, x: 540, y: FY, s: .86, t, m: env('host', t), ex: 'happy', look: [0, .3], armR: 'phone' }); }),
+  SH(qD, qF, closeK(qD, qF, 320), (t) => { home(t, true); person({ ...LAYLA, x: 760, y: FY, s: .82, t, ex: 'sus', look: [-1, 0], flip: true }); person({ ...OMAR, x: 320, y: FY, s: .86, t, m: env('omar', t), ex: 'happy', look: [.3, .5], armR: 'phone', armL: 'up' }); }, { sk: qD + .05, amp: 10 }),
+  SH(qF, qG, closeK(qF, qG), (t) => { resto(t, true); person({ ...HOST, x: 540, y: FY, s: .86, t, m: env('host', t), ex: 'smug', look: [.6, -.3], armR: 'phone', armL: 'shrug' }); }),
+  SH(qG, qH, [[qG, 540, 1000, 1.22], [qH, 540, 980, 1.3]], (t) => { home(t, true); person({ ...OMAR, x: 320, y: FY, s: .86, t, ex: 'shock', look: [1, 0], armR: 'phone', sweat: true }); person({ ...LAYLA, x: 760, y: FY, s: .82, t, m: env('layla', t), ex: 'smug', look: [-1, 0], flip: true, armL: 'phone' }); }),
+  SH(qH, TE, closeK(qH, TE, 320, 1000, 1.85), (t) => { home(t, true); person({ ...LAYLA, x: 760, y: FY, s: .82, t, ex: 'sus', look: [-1, 0], flip: true }); person({ ...OMAR, x: 320, y: FY, s: .86, t, m: env('omar', t), ex: 'happy', look: [1, 0], sweat: true, armL: 'shrug', armR: 'shrug' }); }),
+  { t0: TE, t1: 99, punch: false, draw: (t) => demoEnding(t, TE, DEM, () => { X.save(); cam(540, 960, 1.05); resto(t, true); person({ ...HOST, x: 540, y: FY, s: .86, t, ex: 'sad' }); X.restore(); }, S('e2') + .05) },
+];
+OVER = (t) => { hookCard(['POV: you tried to book', 'a table *by phone'], t); card('3 HOURS LATER', t, qB, qB + 1.4, 250, 92); };

@@ -1,0 +1,92 @@
+{
+ "lead": 0.1,
+ "tail": 1.0,
+ "voices": {
+  "sam": [
+   "am_puck",
+   1.05
+  ],
+  "coach": [
+   "am_fenrir",
+   1.0
+  ],
+  "nar": [
+   "am_michael",
+   1.08
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "sam",
+   "say": "Hi! How much is a gym membership?",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "coach",
+   "say": "Price in DM, bro.",
+   "gap": 0.5
+  },
+  {
+   "id": "l3",
+   "who": "sam",
+   "say": "I'm literally IN your DM.",
+   "gap": 0.4
+  },
+  {
+   "id": "l4",
+   "who": "coach",
+   "say": "Come visit. Price depends on your energy.",
+   "gap": 0.9
+  },
+  {
+   "id": "l5",
+   "who": "coach",
+   "say": "Welcome, champ! So, how serious are you?",
+   "gap": 0.3
+  },
+  {
+   "id": "l6",
+   "who": "sam",
+   "say": "Very serious. What's the price?",
+   "gap": 0.35
+  },
+  {
+   "id": "l7",
+   "who": "coach",
+   "say": "Let's talk after one free leg day.",
+   "gap": 0.9
+  },
+  {
+   "id": "l8",
+   "who": "sam",
+   "say": "I joined... the gym... next door.",
+   "gap": 0.3
+  },
+  {
+   "id": "l9",
+   "who": "coach",
+   "say": "WHY?!",
+   "gap": 0.35
+  },
+  {
+   "id": "l10",
+   "who": "sam",
+   "say": "Their website... showed the price.",
+   "gap": 0.6
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Customers pick the business with the better website. You can have websites like these.",
+   "gap": 0.35
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "DM us *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

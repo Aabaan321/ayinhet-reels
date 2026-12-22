@@ -1,0 +1,86 @@
+{
+ "lead": 0.1,
+ "tail": 1.0,
+ "voices": {
+  "ali": [
+   "am_michael",
+   1.0
+  ],
+  "tailor": [
+   "bm_lewis",
+   1.02
+  ],
+  "nar": [
+   "am_adam",
+   1.08
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "ali",
+   "say": "My suit, please. The wedding is Friday.",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "tailor",
+   "say": "Ready tomorrow, my friend.",
+   "gap": 0.8
+  },
+  {
+   "id": "l3",
+   "who": "ali",
+   "say": "Is it ready?",
+   "gap": 0.25
+  },
+  {
+   "id": "l4",
+   "who": "tailor",
+   "say": "Tomorrow.",
+   "gap": 0.8
+  },
+  {
+   "id": "l5",
+   "who": "ali",
+   "say": "Now?",
+   "gap": 0.25
+  },
+  {
+   "id": "l6",
+   "who": "tailor",
+   "say": "Tomorrow. Promise.",
+   "gap": 0.9
+  },
+  {
+   "id": "l7",
+   "who": "tailor",
+   "say": "It's ready! For the big wedding!",
+   "gap": 0.35
+  },
+  {
+   "id": "l8",
+   "who": "ali",
+   "say": "The wedding was last month. This is my son.",
+   "gap": 0.6
+  },
+  {
+   "id": "l9",
+   "who": "tailor",
+   "say": "...Want a matching one for him?",
+   "gap": 0.6
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Customers pick the business with the better website. You can have websites like these.",
+   "gap": 0.35
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "DM us *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

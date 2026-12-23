@@ -1,0 +1,9 @@
+{"slug":"fashion","out":"/home/claude/cap/fashion","fps":20,"dpr":1.25,"warm":15000,"actions":[
+{"type":"hold","sec":0.3},
+{"type":"drag","x0":380,"x1":60,"y":420,"sec":1.6},
+{"type":"hold","sec":0.4},
+{"type":"drag","x0":380,"x1":60,"y":420,"sec":1.6},
+{"type":"hold","sec":0.4},
+{"type":"drag","x0":380,"x1":60,"y":420,"sec":1.6},
+{"type":"hold","sec":0.4}
+]}

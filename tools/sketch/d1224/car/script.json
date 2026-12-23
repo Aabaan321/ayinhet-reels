@@ -1,0 +1,80 @@
+{
+ "lead": 0.1,
+ "tail": 1.0,
+ "voices": {
+  "dan": [
+   "am_puck",
+   1.05
+  ],
+  "agent": [
+   "bm_daniel",
+   1.08
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "dan",
+   "say": "Is the SUV free tomorrow?",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "agent",
+   "say": "Let me ask my manager.",
+   "gap": 0.7
+  },
+  {
+   "id": "l3",
+   "who": "dan",
+   "say": "So? Is it free?",
+   "gap": 0.25
+  },
+  {
+   "id": "l4",
+   "who": "agent",
+   "say": "Manager is asking the owner.",
+   "gap": 0.7
+  },
+  {
+   "id": "l5",
+   "who": "dan",
+   "say": "Hello?",
+   "gap": 0.25
+  },
+  {
+   "id": "l6",
+   "who": "agent",
+   "say": "Owner is asking his cousin.",
+   "gap": 0.8
+  },
+  {
+   "id": "l7",
+   "who": "agent",
+   "say": "Good news! The SUV is free!",
+   "gap": 0.35
+  },
+  {
+   "id": "l8",
+   "who": "dan",
+   "say": "Great. I'm at the airport. Flying home.",
+   "gap": 0.6
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Tourists book the company that answers first.",
+   "gap": 0.35
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "Comment *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

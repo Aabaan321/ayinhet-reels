@@ -1,0 +1,90 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "bride": [
+   "af_bella",
+   1.08
+  ],
+  "ph": [
+   "am_puck",
+   1.08
+  ],
+  "uncle": [
+   "am_eric",
+   1.05
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "bride",
+   "say": "Hi! How much for a wedding?",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "ph",
+   "say": "Depends. Send me your date.",
+   "gap": 0.7
+  },
+  {
+   "id": "l3",
+   "who": "bride",
+   "say": "June twelfth!",
+   "gap": 0.25
+  },
+  {
+   "id": "l4",
+   "who": "ph",
+   "say": "Depends. Send me your venue.",
+   "gap": 0.7
+  },
+  {
+   "id": "l5",
+   "who": "bride",
+   "say": "The beach hotel!",
+   "gap": 0.25
+  },
+  {
+   "id": "l6",
+   "who": "ph",
+   "say": "Depends. Send me your vibe.",
+   "gap": 0.6
+  },
+  {
+   "id": "l7",
+   "who": "bride",
+   "say": "The wedding was yesterday.",
+   "gap": 0.45
+  },
+  {
+   "id": "l8",
+   "who": "uncle",
+   "say": "Relax! I took all the photos!",
+   "gap": 0.5
+  },
+  {
+   "id": "l9",
+   "who": "bride",
+   "say": "Uncle... that's your thumb.",
+   "gap": 0.6
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Customers book the photographer who shows prices and dates online.",
+   "gap": 0.35
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "Comment *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

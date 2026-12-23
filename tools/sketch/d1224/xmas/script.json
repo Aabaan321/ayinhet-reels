@@ -1,0 +1,78 @@
+{
+ "lead": 0.1,
+ "tail": 1.0,
+ "voices": {
+  "omar": [
+   "am_fenrir",
+   1.05
+  ],
+  "shop": [
+   "bm_george",
+   1.05
+  ],
+  "lina": [
+   "af_heart",
+   1.05
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "omar",
+   "say": "Hi! Do you still have the red scarf?",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "shop",
+   "say": "Maybe. Come and check.",
+   "gap": 0.8
+  },
+  {
+   "id": "l3",
+   "who": "omar",
+   "say": "Almost there!",
+   "gap": 0.7
+  },
+  {
+   "id": "l4",
+   "who": "omar",
+   "say": "The red scarf! Please!",
+   "gap": 0.3
+  },
+  {
+   "id": "l5",
+   "who": "shop",
+   "say": "Sold out. The last one went this morning.",
+   "gap": 0.8
+  },
+  {
+   "id": "l6",
+   "who": "lina",
+   "say": "Merry Christmas! I ordered it online. Took two minutes.",
+   "gap": 0.45
+  },
+  {
+   "id": "l7",
+   "who": "omar",
+   "say": "I... got you a hug?",
+   "gap": 0.6
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "People shop where they can see the stock and order online.",
+   "gap": 0.35
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "Comment *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

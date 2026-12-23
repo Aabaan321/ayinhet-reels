@@ -1,0 +1,8 @@
+{"slug":"perfume","out":"/home/claude/cap/perfume","fps":20,"dpr":1.25,"warm":15000,"actions":[
+{"type":"click","text":"Ambre Fumé","sec":0.6},
+{"type":"click","text":"Discover it","sec":1.6},
+{"type":"scroll","to":1800,"sec":2.2},
+{"type":"scroll","to":3600,"sec":2.2},
+{"type":"scroll","to":5400,"sec":2.2},
+{"type":"scroll","to":7200,"sec":2.2}
+]}

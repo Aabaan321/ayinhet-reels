@@ -1,0 +1,78 @@
+{
+ "lead": 0.1,
+ "tail": 1.0,
+ "voices": {
+  "own": [
+   "bm_lewis",
+   1.05
+  ],
+  "cust": [
+   "am_eric",
+   1.08
+  ],
+  "neph": [
+   "am_puck",
+   1.12
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "nar",
+   "say": "Excuses for not having a website. Which is the worst?",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "own",
+   "say": "A. My customers know where I am.",
+   "gap": 0.3
+  },
+  {
+   "id": "l3",
+   "who": "cust",
+   "say": "Where are you?! I've passed you six times!",
+   "gap": 0.5
+  },
+  {
+   "id": "l4",
+   "who": "own",
+   "say": "B. Instagram is enough.",
+   "gap": 0.3
+  },
+  {
+   "id": "l5",
+   "who": "cust",
+   "say": "Three hundred posts. Still no price.",
+   "gap": 0.5
+  },
+  {
+   "id": "l6",
+   "who": "own",
+   "say": "C. My nephew will do it.",
+   "gap": 0.3
+  },
+  {
+   "id": "l7",
+   "who": "neph",
+   "say": "Next week, uncle.",
+   "gap": 0.6
+  },
+  {
+   "id": "l8",
+   "who": "neph",
+   "say": "Next week, uncle.",
+   "gap": 0.6
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Which one is the worst? Comment A, B or C.",
+   "gap": 0.3
+  }
+ ]
+}

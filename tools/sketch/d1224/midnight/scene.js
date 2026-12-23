@@ -1,0 +1,26 @@
+TLX = TL; TOTAL = +(TL.total + .7).toFixed(2);
+const OWN = { coat: '#6c757d', kind: 'hoodie', hair: 'short', hairColor: '#222', seed: 1 };
+const C1 = { coat: '#e63946', kind: 'hoodie', hat: 'cap', hatColor: '#111', seed: 2 };
+const C2 = { coat: '#9b5de5', kind: 'dress', hair: 'long', hairColor: '#3a2a20', seed: 3 };
+const C3 = { coat: '#00bbf9', kind: 'coat', hair: 'bun', hairColor: '#111', glasses: true, seed: 4 };
+const FY = 1600, TE = S('e1') - .45;
+const qA = E('l1') + .15, qB = E('l3') + .15, qC = E('l4') + .3, qD = E('l6') + .15, qE = E('l7') + .3, qF = E('l9') + .15, qG = E('l10') + .15;
+function night(t, lamp = true) { room('#2b2d42', 1180, '#3d3b4f', '#36344a'); windowBox(640, 320, 320, 360, '#0b132b'); circ(860, 400, 40); fs('#f1faee', null); clock(250, 420, 80, t, 0, 0); }
+function bedroomOwner(t, ex, m, o = {}) { night(t); person({ ...OWN, x: 540, y: FY, s: .88, t, m, ex, look: [.2, .3], armR: 'phone', ...o }); X.save(); rr(80, 1250, 920, 420, 40); fs('#e9e4f2'); rr(80, 1250, 920, 90, 40); fs('#c8b6e2'); X.restore(); const g = X.createRadialGradient(600, 980, 20, 600, 980, 420); g.addColorStop(0, 'rgba(120,170,255,.35)'); g.addColorStop(1, 'rgba(120,170,255,0)'); X.fillStyle = g; X.fillRect(0, 0, W, H); }
+function croom(t, col) { room(col, 1180, '#6b705c', '#63685a'); windowBox(680, 340, 280, 320, '#0b132b'); plant(160, 1180, 1); }
+function voiceNote(t, t0, x, y, tSpeed) { if (t < t0) return; const k = back((t - t0) / .3); X.save(); X.translate(x, y); X.scale(k, k); rr(-330, -70, 660, 140, 70); fs('#9b5de5', INK, 6); circ(-250, 0, 44); fs('#fff', null); X.beginPath(); X.moveTo(-262, -22); X.lineTo(-262, 22); X.lineTo(-228, 0); X.closePath(); fs('#9b5de5', null); for (let i = 0; i < 18; i++) { const h = 14 + Math.abs(Math.sin(i * 1.7 + t * 9)) * 40; rr(-180 + i * 22, -h / 2, 12, h, 6); X.fillStyle = '#fff'; X.fill(); } const secs = Math.min(662, Math.floor((t - t0) * tSpeed)); txt(`${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`, 255, 2, { font: '800 40px Inter', fill: '#fff' }); X.restore(); }
+const longMsg = ['Small 25 · Medium 30 · Large 35', 'XL 40 · Red, blue, black, beige', 'Delivery 15 · Free over 200', 'Open 9 to 11 · Fri from 2', 'Gift wrap yes · Cash or card'];
+function ownerPhone(t, seen) { return (w, h) => { X.fillStyle = '#f4f6fa'; X.fillRect(0, 0, w, h); X.fillStyle = '#fff'; X.fillRect(0, 0, w, 150); circ(80, 92, 36); fs('#00bbf9', INK, 4); txt('Customer', 140, 94, { font: '800 36px Inter', fill: INK, align: 'left' }); rr(30, 190, 200, 78, 30); fs('#e4e6eb', null); txt('Price?', 130, 230, { font: '700 34px Inter', fill: INK }); const n = clamp((t - S('l10')) / 2.2) * longMsg.length; rr(70, 300, w - 100, 70 + Math.ceil(n) * 56, 30); fs('#2b7cf0', null); for (let i = 0; i < Math.ceil(n); i++) txt(longMsg[i], 100, 345 + i * 56, { font: '700 29px Inter', fill: '#fff', align: 'left' }); if (seen) { txt('Seen ✓', w - 40, 420 + longMsg.length * 56, { font: '800 32px Inter', fill: '#8a8f98', align: 'right' }); } }; }
+SHOTS = [
+  SH(0, qA, [[0, 540, 1000, 1.05], [qA, 540, 990, 1.15]], (t) => { bedroomOwner(t, 'n', 0, { armR: 'down' }); }),
+  SH(qA, qB, closeK(qA, qB, 540, 1000, 1.6), (t) => { croom(t, '#ffd6a5'); person({ ...C1, x: 540, y: FY, s: .88, t, m: env('c1', t), ex: 'smug', look: [.3, .3], armR: 'phone' }); }),
+  SH(qB, qC, closeK(qB, qC, 540, 1000, 1.75), (t) => { bedroomOwner(t, 'angry', env('own', t)); }, { sk: qB + .1, amp: 8 }),
+  SH(qC, qD, closeK(qC, qD, 540, 1000, 1.6), (t) => { croom(t, '#caffbf'); person({ ...C2, x: 540, y: FY, s: .88, t, m: env('c2', t), ex: 'happy', look: [.3, .2], armR: 'phone' }); }),
+  SH(qD, qE, closeK(qD, qE, 540, 1000, 1.75), (t) => { bedroomOwner(t, 'sus', env('own', t)); }),
+  SH(qE, qF, closeK(qE, qF, 540, 1000, 1.6), (t) => { croom(t, '#a0c4ff'); person({ ...C3, x: 540, y: FY, s: .88, t, m: env('c3', t), ex: 'n', look: [.3, .3], armR: 'phone' }); }),
+  SH(qF, qG, [[qF, 540, 980, 1.0], [qG, 540, 970, 1.06]], (t) => { night(t); phone(540, 1000, 720, 1300, ownerPhone(t, false), t); }),
+  SH(qG, TE, [[qG, 540, 980, 1.06], [TE, 540, 970, 1.1]], (t) => { night(t); phone(540, 1000, 720, 1300, ownerPhone(t, true), t); }, { sk: S('l11'), amp: 10 }),
+  { t0: TE, t1: 99, punch: false, draw: (t) => commentEnd(t, TE, () => { X.save(); cam(540, 960, 1.05); bedroomOwner(t, 'sad', 0, { armR: 'down' }); X.restore(); }, ['Which one are you?', '*Comment 1, 2 or 3'], '2 (sorry)', (t, T0) => { [['1', 'U open?'], ['2', '11 min voice note'], ['3', 'Price? Seen.']].forEach(([n, s], i) => { const k = back((t - T0 - .2 - i * .12) / .3); if (k <= 0) return; X.save(); X.translate(540, 860 + i * 120); X.scale(k, k); rr(-330, -48, 660, 96, 48); fs('#fff', '#111', 5); circ(-280, 0, 36); fs('#ffd23f', '#111', 4); txt(n, -280, 3, { font: '900 44px Inter', fill: '#111' }); txt(s, 20, 3, { font: '800 40px Inter', fill: '#111' }); X.restore(); }); }) },
+];
+CAP.skip.add('e1');
+OVER = (t) => { hookCard(['3 people who text your', '*business at midnight'], t, qA); numBadge(t, S('l2') - .1, qB, 1); numBadge(t, S('l5') - .1, qD, 2); numBadge(t, S('l8') - .1, qF, 3); bubble(t, S('l3'), 'u open?', 1180, '#2b7cf0', 400, 52, qB); if (t >= qC && t < qE) voiceNote(t, S('l6') + .1, 540, 1180, 140); bubble(t, S('l9'), 'Price?', 1180, '#2b7cf0', 360, 52, qF); card('SEEN.', t, S('l11') - .05, TE, 250, 110); };

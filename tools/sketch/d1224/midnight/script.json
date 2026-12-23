@@ -1,0 +1,101 @@
+{
+ "lead": 0.1,
+ "tail": 0.6,
+ "voices": {
+  "own": [
+   "am_liam",
+   1.05
+  ],
+  "c1": [
+   "am_puck",
+   1.1
+  ],
+  "c2": [
+   "af_nicole",
+   1.25
+  ],
+  "c3": [
+   "af_sky",
+   1.1
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "nar",
+   "say": "Three people who text your business at midnight.",
+   "gap": 0.3
+  },
+  {
+   "id": "l2",
+   "who": "nar",
+   "say": "Number one.",
+   "gap": 0.15
+  },
+  {
+   "id": "l3",
+   "who": "c1",
+   "say": "U open?",
+   "gap": 0.3
+  },
+  {
+   "id": "l4",
+   "who": "own",
+   "say": "It's 2 AM.",
+   "gap": 0.35,
+   "speak": "It's two A M."
+  },
+  {
+   "id": "l5",
+   "who": "nar",
+   "say": "Number two.",
+   "gap": 0.15
+  },
+  {
+   "id": "l6",
+   "who": "c2",
+   "say": "Hi! So, long story. My cousin's wedding, and my aunt said...",
+   "gap": 0.4
+  },
+  {
+   "id": "l7",
+   "who": "own",
+   "say": "Eleven minutes...",
+   "gap": 0.35
+  },
+  {
+   "id": "l8",
+   "who": "nar",
+   "say": "Number three.",
+   "gap": 0.15
+  },
+  {
+   "id": "l9",
+   "who": "c3",
+   "say": "Price?",
+   "gap": 0.3
+  },
+  {
+   "id": "l10",
+   "who": "own",
+   "say": "Here's every price, every size, every colour!",
+   "gap": 0.35
+  },
+  {
+   "id": "l11",
+   "who": "c3",
+   "say": "Seen.",
+   "gap": 0.6
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Which one are you? Comment one, two or three.",
+   "gap": 0.3
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{"slug":"automation","out":"/home/claude/cap/autocar","fps":20,"dpr":1.25,"warm":6000,"actions":[
+{"type":"scroll","toSel":"#au-name","off":260,"sec":0.6},
+{"type":"fill","values":{"#au-name":"Dan","#au-email":"dan@example.com","#au-company":"Visitor","#au-msg":"Is the SUV free tomorrow? I land at 9am."},"sec":0.8},
+{"type":"click","text":"Send enquiry","sec":0.6},
+{"type":"hold","sec":1.4},
+{"type":"scroll","to":1500,"sec":1.6},
+{"type":"hold","sec":1.4}
+]}

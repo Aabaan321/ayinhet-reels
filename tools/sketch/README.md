@@ -10,3 +10,6 @@ Ending = "YOU CAN HAVE WEBSITES LIKE THESE" + phone playing real demo recordings
 Recording: run the Ayinhet site (pnpm next dev -p 3123), then node cap.mjs plan.json (clock-stepped video; good for coffee, luxury-watch, fashion drag) into /home/claude/cap/<name>.
 3D scroll scenes that lag behind a stepped clock (sky-residences, soda) look broken in video capture: use node stills.mjs <slug> <outdir> <scrollY...> (real-time waits) and python3 mkclip.py <dir> <outdir> a.jpg,b.jpg,c.jpg (slow zoom + crossfade). skyt = sky-residences 1300/1900/3700 (floor plan, living room, bedroom; skips the high aerial spin), sodat = soda 0/1500/3000.
 Story scripts: v2/<k>/script.json (POV hook card, e1/e2 narrator ending). events2.py for sound.
+
+## d1224 (12-23): reach endings + Comment pill
+tools/sketch/d1224/common.js is loaded after lib.js (build.sh concatenates TL + common.js + scene.js): dmPill now reads "Comment WEBSITE"; commentEnd(t, T0, bg, title[], typed, chips) = dimmed scene, question, 3 answer chips with a cycling highlight, a comment box that types the answer and taps Post, slow zoom (no static end card). final.sh <k> = events4.py + mix.py + ffmpeg. Demo plans in tools/sketch/plans (fashion = 3 drags along the rail; autocar = automation enquiry). DEMO_INFO gains autocar and perfume (offset 60).

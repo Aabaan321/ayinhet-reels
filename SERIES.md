@@ -84,3 +84,8 @@ Every part ends with a clear 2-option choice for the next part (A or B), and the
 - Part 3 ends with the Part 4 choice: A = every order pings Rafi's WhatsApp / B = a loyalty card on her phone.
 - >>> 12-22 RUN: count A/B comments on Part 2 (posted 12-21 14:00Z) for the record (Part 3 is already built as "went with A" because Part 2's choice was order ahead vs loyalty card and Part 3 can't wait). Then build Part 4 from the Part 3 choice: Part 3 posts 12-22 14:00Z, after the 12-22 run, so Part 4 = "we went with A" (WhatsApp order pings) unless Aabaan says otherwise. Part 5 = launch + honest Ayinhet price (one page from $99 / AED 349 / ₹9,999; Basic from $499 / AED 999 / ₹24,999). Never claim votes that did not happen.
 - Probation: Part 1 landed well below that day's singles (161 vs 299). The series was continued because Part 2 already promises Part 3 and Aabaan's daily rule makes slot 4 the series; asked Aabaan in the 12-21 report whether to finish at Part 5 or end early. If Part 2 also lands well below the day's singles, recommend wrapping up at Part 5 and NOT starting a new series.
+
+## 12-23 run: no series running
+- Rafi's Café stopped at Part 2 on Aabaan's 12-22 swap (Part 3 deleted). Part 2 (12-21 14:04Z): 123 views, 77% skip, 0 comments, so 0 A/B votes.
+- Series record: Kettle Parts 1-5 = 95 / 140 / 88 / 79 / 51 views; Rafi Parts 1-2 = 169 / 123. Every part landed below the same day's single reels, so per the daily-run rule no new series was started.
+- Slot 4 (14:00Z) on 12-24 is a standalone sketch reach reel ("3 people who text your business at midnight", comment 1/2/3). Asked Aabaan in the 12-23 report whether he wants a sketch-style series anyway (e.g. a café built over 5 days); if he says yes, Part 1 goes in slot 4 with the A/B ending.

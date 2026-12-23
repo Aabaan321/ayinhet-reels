@@ -97,6 +97,20 @@ Pulled 2026-12-09 03:40Z via Zernio /analytics. Followers: 17. % non-followers i
 | 12-20 14:03 | CARTOON Rafi's Café Part 1/5 (REACH) | cartoon series, 23s | 161 | 132 | n/a | 7.7s / 23s (33%) | 59.2 | 4 | 0 | 3 | 0 (no A/B votes) | n/a |
 | 12-20 16:02 | CARTOON ac "between 9 and 6" (LEAD) | short story, 25s | 181 | 157 | n/a | 9.1s / 25s (37%) | 49.0 | 3 | 0 | 2 | 0 | n/a |
 | 12-20 18:32 | CARTOON flat "spacious" (LEAD) | short story, 23s | 137 | 117 | n/a | 8.4s / 23s (36%) | 54.3 | 2 | 0 | 1 | 0 | n/a |
+| 12-21 08:32 | CARTOON v2 interior (LEAD) | illustrated story, 23s | 143 | 127 | n/a | 8.0s / 23s (35%) | 43.8 | 1 | 0 | 1 | 0 | n/a |
+| 12-21 11:32 | CARTOON v2 dentist (LEAD) | illustrated story, 23s | 151 | 128 | n/a | 8.0s / 23s (35%) | 53.8 | 1 | 0 | 1 | 0 | n/a |
+| 12-21 14:04 | CARTOON Rafi's Café Part 2/5 (REACH) | cartoon series, 23s | 123 | 112 | n/a | 4.0s / 23s (17%) | 77.3 | 2 | 0 | 1 | 0 (no A/B votes) | n/a |
+| 12-21 16:05 | CARTOON "what customers read" 1-4 (REACH) | list skit, 21s | 104 | 87 | n/a | 3.3s / 21s (16%) | 73.6 | 0 | 0 | 0 | 0 | n/a |
+| 12-21 18:31 | CARTOON v2 nuts (LEAD) | illustrated story, 21s | 305 | 267 | n/a | 9.8s / 21s (47%) | 43.0 | 5 | 0 | 1 | 0 | n/a |
+| 12-22 08:31 | SKETCH flat (LEAD) | stick-figure skit + real demo ending, 30s | 283 | 249 | n/a | 11.6s / 30s (39%) | 37.7 | 3 | 0 | 0 | 0 | n/a |
+| 12-22 11:32 | SKETCH pizza (LEAD) | stick-figure skit + demo ending, 24s | 464 | 412 | n/a | 9.2s / 24s (38%) | 36.7 | 4 | 0 | 0 | 0 | n/a |
+| 12-22 14:03 | SKETCH garage (LEAD) | stick-figure skit + demo ending, 28s | 210 | 186 | n/a | 8.9s / 28s (32%) | 42.7 | 1 | 0 | 0 | 0 | n/a |
+| 12-22 16:08 | SKETCH florist (LEAD) | stick-figure skit + demo ending, 31s | 312 | 280 | n/a | 12.3s / 31s (40%) | 35.3 | 2 | 0 | 0 | 0 | n/a |
+| 12-22 18:32 | SKETCH hotel (LEAD) | stick-figure skit + demo ending, 26s | 184 | 172 | n/a | 10.8s / 26s (42%) | 34.1 | 0 | 0 | 0 | 0 | n/a |
+
+Pulled 2026-12-23 03:43Z (Zernio sync 12-22 23:57Z, so the 12-22 evening reels will still grow). NOTE: there was no daily run on 12-22, so 12-21 numbers are logged here too. Followers 20 (no change since 12-19; API value from 12-22 16:29Z). Account total views 22,596 across 91 posts incl. stories (0.90% of 2.5M; +2,462 since 12-21). Updated 12-20: sofa 396/342, menu 580/507, Rafi P1 169/139, ac 220/190, flat 149/127.
+Read 12-23: the SKETCH skits with real demo endings (12-22) beat the illustrated cartoon v2 set (12-21): 1,453 views over 5 (avg 291) vs 826 (avg 165), avg watch 9-12s and skip 34-43% on every sketch vs 3-10s / 43-77% on 12-21. Best: pizza 464 (11:32Z, shortest at 24s), florist 312. 12-21 LEAD avg 200 vs REACH avg 114: the two reach reels (Rafi Part 2, "what customers read") had the worst skip of the week (74-77%). Still 0 comments on every reel since 12-16 and 0 shares; followers flat at 20.
+LEADS 12-23: none. 0 comments on all 12-21/12-22 reels; Rafi Part 2 comments endpoint empty (0 A/B votes). Inbox unchanged: aabaanrg73 (Aabaan) references, raza.in31 1 unread attachment (friend, 12-18), zahidon_zaza hiring reply still unanswered (3 unread), itsfiras2 (12-16 WEBSITE lead) has not replied to @ayinhet's DM.
 
 Pulled 2026-12-21 03:43Z (Zernio sync 02:09Z, so the 12-20 evening reels may still grow). Followers 20 (no change; API value from 12-20 11:51Z). Account total views 20,134 across 81 posts incl. stories (0.81% of 2.5M; +2,786 since 12-20). 12-20 day: 1,355 views over 5 reels (12-19 day now 4,732). Updated 12-19: cafe_nephew 1,270/1,086, realestate 245/220, bakery 1,207/1,046, restaurant 768/644, barber 1,242/1,086.
 Read 12-20: the short 23-25s story set did WORSE, not better: avg 271 views and 7.7-10.6s avg watch, vs the 37-40s v2 skits of 12-19 at 667 views at the same age (now 946) with 13-16s avg watch. So "keep every reel under 25s" did not pay off; the 9-24s cap in the daily-run rules is Aabaan's, so it stays until he says otherwise (asked in the 12-21 report). Best 12-20: menu 484 (11:31Z) and sofa 393 (08:32Z). Rafi's Café Part 1 was the weakest of the day (161 vs 299 avg for the other four) and got 0 comments. Still 0 comments on every cartoon reel.
@@ -380,3 +394,21 @@ Sketch stick-figure stories with a POV hook card from frame 0, then "YOU CAN HAV
 - 16:00Z florist (31.2s) Zernio 6b29af2b21db088bdd2d8c0d
 - 18:30Z hotel (27.0s) Zernio 6b29af2c983076850c5be2ef
 DELETED: earlier sketch versions 6b2998c8911a068b89d3ebfa, 6b2998de911a068b89d3ec72, 6b2998e0782960eb29ef9a40, 6b2998e2782960eb29ef9a4b and perfume 6b28a4803b1d77bc2c13e53f. Verified GET /posts?status=scheduled: exactly these 5 for @ayinhet (plus a glow_up_by_vote post, not ours).
+
+## 2026-12-23 (Wed): NOTHING WAS SCHEDULED at the 03:41Z run, so the run scheduled the 5 sketch reels made 12-22 09:49Z (ready/d1223s, pinned to 30f17f9, captions ready/d1223s/*_caption.txt, isAiGenerated true)
+No 12-22 daily run happened, and the thread that made d1223s didn't schedule or log them. Aabaan was pinged at 03:46Z with the slots so he could veto. First slot moved to 09:30Z to give him time.
+- 09:30Z tailor (28.3s) Zernio 6b2b43d0de2ba20b79444772
+- 11:30Z dinner (31.5s) Zernio 6b2b43f304377ad633c987de
+- 14:00Z gym (30.6s) Zernio 6b2b43f42935e31781f34615
+- 16:00Z boutique (28.9s) Zernio 6b2b43f62935e31781f3461e
+- 18:30Z barber (30.1s) Zernio 6b2b43f804377ad633c987ff
+
+## 2026-12-24 (Thu) scheduled 12-23 by the daily run: 3 LEAD + 2 REACH, all SKETCH style (Aabaan's 12-21 style), 22.6-23.9s (inside the 9-24s rule)
+Source tools/sketch/d1224 (common.js = new helpers: Comment pill, commentEnd comment-box ending for reach reels, numBadge, props; build.sh / final.sh / events4.py). Demo captures: tools/sketch/plans (coffee, perfume, fashion drag, autocar = automation enquiry "Is the SUV free tomorrow?"). Media ready/d1224s pinned to a0df2ba, captions specs/d1224s/cap_*.txt, isAiGenerated true. Contact sheets checked, blackdetect 0 on all five. Lead endings now say "Comment WEBSITE" on screen and in the voice (was "DM us"), to match the caption ask.
+- 08:30Z LEAD photo (23.8s) Zernio 6b2b49a67da4831e1cd7cbd7: bride asks a wedding photographer "how much?", "Depends. Send me your date / venue / vibe", the wedding was yesterday, the uncle's photos are his thumb. WEBSITE (photography business).
+- 11:30Z LEAD xmas (23.9s) Zernio 6b2b49a8b9f4a04b7138d71e: Christmas Eve, "Do you still have the red scarf?" "Maybe. Come and check." Traffic, 5:59 PM sold out; Christmas morning his wife hands him the scarf she ordered online; "I... got you a hug?" WEBSITE (shop).
+- 14:00Z REACH midnight (23.9s) Zernio 6b2b49aab9f4a04b7138d726: "3 people who text your business at midnight": u open? at 2 AM / 11-minute voice note / "Price?" then seen. Ask: comment 1, 2 or 3. (Slot 4: no live series, see SERIES.md.)
+- 16:00Z LEAD car (23.3s) Zernio 6b2b49acb9f4a04b7138d72f: "Is the SUV free tomorrow?" manager -> owner -> cousin; day 7 "Good news!", he's at the airport. Automation demo ending. WEBSITE (car rental).
+- 18:30Z REACH excuse (22.6s) Zernio 6b2b49aeb9f4a04b7138d739: "Excuses for no website": A they know where I am / B Instagram is enough / C my nephew will do it ("Next week, uncle" x2 years). Ask: comment A, B or C.
+Music beds varied: bed_play 112 bright, bed_xmas 104 warm, bed_drive 124 bright, bed_dark 94 dark, bed_quiz 118 bright. Read-back GET /posts?status=scheduled: exactly 10 (5 today + 5 tomorrow). Like-count hiding stays his manual step.
+Env notes 12-23: the ayinhet repo was already in /home/claude/ayinhet (pnpm install + next dev -p 3123 works); Kokoro model from github releases works; fonts from raw.githubusercontent.com (github.com/google/fonts is blocked); /tmp/chromium -> /opt/pw-browsers/chromium-1243/chrome-linux64/chrome; /home/claude/rec/node_modules/playwright-core -> /opt/npm-tools/node_modules/playwright-core. Sketch frames render fast (~700 frames in <30s).

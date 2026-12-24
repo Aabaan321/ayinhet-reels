@@ -1,0 +1,13 @@
+{"lead":0.1,"tail":0.3,
+"voices":{"own":["am_liam",1.05],"gran":["af_sarah",1.0],"kid":["af_sky",1.15],"nar":["am_michael",1.05]},
+"lines":[
+{"id":"l1","who":"nar","say":"Christmas morning, if you run a small business.","gap":0.3},
+{"id":"l2","who":"kid","say":"Daddy! Presents!","gap":0.25},
+{"id":"l3","who":"own","say":"One second. Someone's asking if we're open.","gap":0.35},
+{"id":"l4","who":"gran","say":"Smile for the photo!","gap":0.25},
+{"id":"l5","who":"own","say":"Yes! Sorry. Do we deliver today?","gap":0.35},
+{"id":"l6","who":"gran","say":"Who keeps texting you?","gap":0.2},
+{"id":"l7","who":"own","say":"Customers. Forty-two of them.","gap":0.4},
+{"id":"l8","who":"kid","say":"Open mine, Daddy!","gap":0.35},
+{"id":"l9","who":"own","say":"A power bank. Perfect.","gap":0.5},
+{"id":"e1","who":"nar","say":"If your phone never stops, comment SAME.","gap":0.2}]}

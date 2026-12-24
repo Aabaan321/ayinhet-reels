@@ -1,0 +1,23 @@
+TLX = TL; TOTAL = +(TL.total + 1.4).toFixed(2);
+const OWN = { coat: '#2a9d8f', kind: 'hoodie', hair: 'short', hairColor: '#222', seed: 1 };
+const GRAN = { coat: '#e63946', kind: 'coat', hair: 'bun', hairColor: '#ccc', seed: 2 };
+const KID = { coat: '#ffd23f', kind: 'hoodie', hat: 'beanie', hatColor: '#e63946', seed: 3 };
+const FY = 1600, TE = S('e1') - .45;
+const qA = E('l1') + .15, qB = E('l2') + .15, qC = E('l3') + .2, qD = E('l4') + .15, qE = E('l5') + .2, qF = E('l6') + .12, qG = E('l7') + .2, qH = E('l8') + .2;
+const MSG = [['Merry Xmas! Open today?', 0], ['Do you deliver today??', 1], ['Price?', 2], ['Hello??', 3], ['Is the shop open on 26th?', 4], ['Price pls', 5]];
+function lounge(t) { room('#f6e7cb', 1180, '#9c6644', '#93603f'); windowBox(640, 330, 320, 340, '#d7ecff'); for (let i = 0; i < 12; i++) { const x = 650 + (i * 53) % 300, y = 340 + ((t * 60 + i * 97) % 320); circ(x, y, 6); fs('#fff', null); } xmasTree(250, 1180, .95, t); giftBox(420, 1180, .5, '#e63946'); giftBox(130, 1185, .45, '#2a9d8f'); bunting(120, t); }
+function chatScreen(t, n) { return (w, h) => { X.fillStyle = '#f4f6fa'; X.fillRect(0, 0, w, h); X.fillStyle = '#fff'; X.fillRect(0, 0, w, 150); txt('Business chats', 40, 92, { font: '800 40px Inter', fill: INK, align: 'left' }); rr(w - 160, 60, 120, 60, 30); fs('#e63946', null); txt(String(Math.min(42, 3 + Math.floor(n * 39))), w - 100, 92, { font: '900 34px Inter', fill: '#fff' }); const k = Math.floor(n * 6); for (let i = 0; i < Math.min(6, k + 1); i++) { const yy = 200 + i * 150; circ(80, yy + 50, 40); fs(['#ffd166', '#06d6a0', '#118ab2', '#ef476f', '#8338ec', '#fb5607'][i], INK, 4); rr(140, yy + 10, w - 180, 90, 30); fs('#e4e6eb', null); txt(MSG[i][0], 170, yy + 56, { font: '700 32px Inter', fill: INK, align: 'left' }); } }; }
+SHOTS = [
+  SH(0, qA, [[0, 540, 1000, 1.0], [qA, 540, 990, 1.12]], (t) => { lounge(t); person({ ...GRAN, x: 300, y: FY, s: .8, t, ex: 'happy', look: [1, 0] }); person({ ...KID, x: 560, y: FY, s: .6, t, ex: 'happy', armL: 'up', armR: 'up' }); person({ ...OWN, x: 820, y: FY, s: .86, t, ex: 'n', look: [0, .6], armR: 'phone', flip: true }); }),
+  SH(qA, qB, closeK(qA, qB, 560, 1150, 1.7), (t) => { lounge(t); person({ ...KID, x: 560, y: FY, s: .6, t, m: env('kid', t), ex: 'happy', armL: 'wave', armR: 'up', walk: t * 10 }); }),
+  SH(qB, qC, closeK(qB, qC, 700, 1000, 1.65), (t) => { lounge(t); person({ ...OWN, x: 700, y: FY, s: .88, t, m: env('own', t), ex: 'worried', look: [0, .5], armR: 'phone', flip: true }); }),
+  SH(qC, qD, [[qC, 540, 1000, 1.05], [qD, 540, 1000, 1.18]], (t) => { lounge(t); person({ ...GRAN, x: 260, y: FY, s: .82, t, m: env('gran', t), ex: 'happy', look: [1, 0], armR: 'phone' }); person({ ...KID, x: 520, y: FY, s: .6, t, ex: 'happy' }); person({ ...OWN, x: 800, y: FY, s: .86, t, ex: 'n', look: [0, .7], armR: 'phone', flip: true }); if (t > S('l4') + .9) { X.fillStyle = `rgba(255,255,255,${1 - ramp(t, S('l4') + .9, S('l4') + 1.3)})`; X.fillRect(-500, -500, W + 1000, H + 1000); } }),
+  SH(qD, qE, [[qD, 540, 980, 1.0], [qE, 540, 960, 1.08]], (t) => { X.fillStyle = '#f6e7cb'; X.fillRect(-200, -200, W + 400, H + 400); phone(540, 1050, 700, 1300, chatScreen(t, ramp(t, qD, S('l7') + .6)), t); }),
+  SH(qE, qF, closeK(qE, qF, 300, 1000, 1.7), (t) => { lounge(t); person({ ...GRAN, x: 300, y: FY, s: .86, t, m: env('gran', t), ex: 'sus', look: [1, 0], armL: 'hip' }); }),
+  SH(qF, qG, [[qF, 540, 980, 1.0], [qG, 540, 960, 1.1]], (t) => { X.fillStyle = '#f6e7cb'; X.fillRect(-200, -200, W + 400, H + 400); phone(540, 1050, 700, 1300, chatScreen(t, ramp(t, qD, S('l7') + .6)), t); }, { sk: S('l7') + .9, amp: 10 }),
+  SH(qG, qH, closeK(qG, qH, 560, 1150, 1.7), (t) => { lounge(t); person({ ...KID, x: 560, y: FY, s: .6, t, m: env('kid', t), ex: 'happy', armL: 'hold', itemL: null, armR: 'hold' }); giftBox(560, 1350, .45, '#8338ec'); }),
+  SH(qH, TE, closeK(qH, TE, 700, 1000, 1.6), (t) => { lounge(t); person({ ...OWN, x: 700, y: FY, s: .88, t, m: env('own', t), ex: 'smug', look: [0, .5], armR: 'hold', armL: 'hold', flip: true }); powerBank(700, 1110 + Math.sin(t * 3) * 6, .9); }),
+  { t0: TE, t1: 99, punch: false, draw: (t) => commentEnd(t, TE, () => { X.save(); cam(540, 960, 1.05); lounge(t); person({ ...OWN, x: 700, y: FY, s: .88, t, ex: 'happy', armR: 'phone', flip: true }); X.restore(); }, ['Does your phone ever stop?', '*Comment SAME'], 'SAME', null) },
+];
+CAP.skip.add('e1'); CAP.skip.add('l1');
+OVER = (t) => { hookCard(['Christmas morning when you', '*run a small business'], t, qA); card('SMILE!', t, S('l4') + .1, qD, 250, 110); card('42 UNREAD', t, S('l7') + .8, qG, 250, 104); };

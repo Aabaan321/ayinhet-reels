@@ -1,0 +1,12 @@
+{"lead":0.1,"tail":0.3,
+"voices":{"cust":["af_nicole",1.15],"shop":["am_onyx",1.0],"dad":["am_eric",1.05],"nar":["am_michael",1.05]},
+"lines":[
+{"id":"l1","who":"cust","say":"Hi! What does Velvet Thunder smell like?","gap":0.3},
+{"id":"l2","who":"shop","say":"Like a king.","gap":0.3},
+{"id":"l3","who":"cust","say":"...A king?","gap":0.25},
+{"id":"l4","who":"shop","say":"A king who just won a war.","gap":0.3},
+{"id":"l5","who":"cust","say":"Wow. Okay, I'll take one!","gap":0.7},
+{"id":"l6","who":"cust","say":"It smells like... the war.","gap":0.35},
+{"id":"l7","who":"dad","say":"Who brought a goat into the house?","gap":0.5},
+{"id":"e1","who":"nar","say":"Customers buy perfume when the website shows the notes. Top, heart, base.","gap":0.3},
+{"id":"e2","who":"nar","say":"Comment *WEBSITE* and we'll send you the live demos.","gap":0.2}]}

@@ -1,0 +1,92 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "cust": [
+   "am_liam",
+   1.1
+  ],
+  "baker": [
+   "am_puck",
+   1.12
+  ],
+  "mum": [
+   "af_sarah",
+   1.05
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "cust",
+   "say": "Hi! A birthday cake for tomorrow?",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "baker",
+   "say": "Sorry? The mixer's on! Go ahead!",
+   "gap": 0.3
+  },
+  {
+   "id": "l3",
+   "who": "cust",
+   "say": "Write: Happy birthday, Mum.",
+   "gap": 0.25
+  },
+  {
+   "id": "l4",
+   "who": "baker",
+   "say": "Happy birthday... who?",
+   "gap": 0.25
+  },
+  {
+   "id": "l5",
+   "who": "cust",
+   "say": "MUM! M, U, M! That's it! Bye!",
+   "speak": "Mum! Em! You! Em! That's it! Bye!",
+   "gap": 0.25
+  },
+  {
+   "id": "l6",
+   "who": "baker",
+   "say": "Got it!",
+   "gap": 0.6
+  },
+  {
+   "id": "l7",
+   "who": "mum",
+   "say": "Aww, a cake! Let me read it...",
+   "gap": 0.3
+  },
+  {
+   "id": "l8",
+   "who": "mum",
+   "say": "Happy birthday Mum. M U M. That's it. Bye?",
+   "speak": "Happy birthday Mum. Em. You. Em. That's it. Bye?",
+   "gap": 0.35
+  },
+  {
+   "id": "l9",
+   "who": "cust",
+   "say": "He wrote... everything.",
+   "gap": 0.5
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Customers order cakes online, with an order form.",
+   "gap": 0.3
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "Comment *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

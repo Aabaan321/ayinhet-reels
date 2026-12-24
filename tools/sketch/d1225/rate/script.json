@@ -1,0 +1,14 @@
+{"lead":0.1,"tail":0.3,
+"voices":{"cust":["af_bella",1.12],"own":["am_fenrir",1.02],"nar":["am_michael",1.05]},
+"lines":[
+{"id":"l1","who":"nar","say":"Rate this shop from one to ten.","gap":0.3},
+{"id":"l2","who":"cust","say":"Hi! Do you have this in blue?","gap":0.25},
+{"id":"l3","who":"own","say":"No.","gap":0.25},
+{"id":"l4","who":"cust","say":"It's... right behind you.","gap":0.25},
+{"id":"l5","who":"own","say":"That's navy.","gap":0.3},
+{"id":"l6","who":"cust","say":"Okay. How much is it?","gap":0.2},
+{"id":"l7","who":"own","say":"Check the tag.","gap":0.2},
+{"id":"l8","who":"cust","say":"There's no tag.","gap":0.2},
+{"id":"l9","who":"own","say":"Then it's not for sale.","gap":0.6},
+{"id":"l10","who":"own","say":"Why is business so slow?","gap":0.4},
+{"id":"e1","who":"nar","say":"So, one to ten? Comment your number.","gap":0.2}]}

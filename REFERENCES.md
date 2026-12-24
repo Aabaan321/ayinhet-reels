@@ -32,3 +32,8 @@ Two families:
 1. **Problem -> fix story (A, B, D, K, and F):** line 1 is the OWNER's problem or a bold "if I ran your business" claim in plain words; then 3-4 short beats that show one feature solving it from the customer's side (scan, order, call the waiter / walk in before it's built / stamp in the wallet); then one line on why it makes money ("per regular", "works day and night"). This family has the most specific hooks and is the one we have NOT been making.
 2. **Cinematic showcase (G/cathweb, wearebrand, I, J):** the site itself is the hook, one short line, 6-8s, loops. Our stage.py reels already match this family.
 Across both: one feature per reel, not a tour; a SPECIFIC comment keyword tied to that feature (3D Home, CARAFE, CARD, LIBRARY), often with something free; captions read like a spoken script (short lines); industry named in the first line; founder face in 2 of 11 (C, E).
+
+| M | 12-19 11:21 | DhGlAYBBlm2, wexora.io interactive web effect | "Comment 404 and we'll DM you the full source code" | Comment 404 (free code) |
+| N | 12-19 16:15 | DhIro48zJvV, allsortedsystems "Websites for bakers, barbers and florists" | six high-street homepages, each starting from the thing they do by hand | site link |
+| O | 12-23 22:49 (NEW) | DhTUtGnoZhv, Shai Designs "Dough-Re-Mi" croissanterie concept | a website people play with: six pastries as musical notes, pack your own box, oven board shows stock; "Which one goes in your box first?" | Comment or DM DOUGH |
+Take from O (format only): a playful concept site where the interaction is the hook, a question about the product as the caption ask, a niche keyword, and a "fictional brand" label. Fits a future showcase reel of one of our own concept demos.

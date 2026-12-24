@@ -89,3 +89,7 @@ Every part ends with a clear 2-option choice for the next part (A or B), and the
 - Rafi's Café stopped at Part 2 on Aabaan's 12-22 swap (Part 3 deleted). Part 2 (12-21 14:04Z): 123 views, 77% skip, 0 comments, so 0 A/B votes.
 - Series record: Kettle Parts 1-5 = 95 / 140 / 88 / 79 / 51 views; Rafi Parts 1-2 = 169 / 123. Every part landed below the same day's single reels, so per the daily-run rule no new series was started.
 - Slot 4 (14:00Z) on 12-24 is a standalone sketch reach reel ("3 people who text your business at midnight", comment 1/2/3). Asked Aabaan in the 12-23 report whether he wants a sketch-style series anyway (e.g. a café built over 5 days); if he says yes, Part 1 goes in slot 4 with the A/B ending.
+
+## 12-24 run: still no series running
+- No reply from Aabaan on the 12-23 question (sketch-style series or not), so slot 4 (14:00Z) on 12-25 is again a standalone sketch reach reel: "Christmas morning when you run a small business" (comment SAME). Slot 5 = "Rate this shop 1-10" (comment a number). Reach formats so far in sketch style: list 1-2-3 (midnight, 12-24), A/B/C excuses (12-24), relatable moment + word (noel, 12-25), rate 1-10 (12-25).
+- If Aabaan says yes to a sketch series, Part 1 goes in slot 4 with a clear A/B ending (show A and B one beat each, compose box "A or B"), and the next run builds what the comments pick (or "we went with A" if there are no votes).

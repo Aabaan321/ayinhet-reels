@@ -93,3 +93,8 @@ Every part ends with a clear 2-option choice for the next part (A or B), and the
 ## 12-24 run: still no series running
 - No reply from Aabaan on the 12-23 question (sketch-style series or not), so slot 4 (14:00Z) on 12-25 is again a standalone sketch reach reel: "Christmas morning when you run a small business" (comment SAME). Slot 5 = "Rate this shop 1-10" (comment a number). Reach formats so far in sketch style: list 1-2-3 (midnight, 12-24), A/B/C excuses (12-24), relatable moment + word (noel, 12-25), rate 1-10 (12-25).
 - If Aabaan says yes to a sketch series, Part 1 goes in slot 4 with a clear A/B ending (show A and B one beat each, compose box "A or B"), and the next run builds what the comments pick (or "we went with A" if there are no votes).
+
+## 12-25 run: still no series running
+- No reply from Aabaan on a sketch series, so slot 4 (14:00Z) on 12-26 is a standalone sketch reach reel again: "your first customer is family" (comment AUNTY). Slot 5 = new format "Guess the ending" (comment A, B or C).
+- Reach formats so far in sketch style: list 1-2-3 (midnight 180 views), A/B/C excuses (134), relatable moment + word (noel), rate 1-10 (rate), POV story + word (aunty), guess the ending (guess). Lists did worst, so reach reels now tell a POV story with a twist like the lead reels.
+

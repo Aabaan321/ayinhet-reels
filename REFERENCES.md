@@ -37,3 +37,6 @@ Across both: one feature per reel, not a tour; a SPECIFIC comment keyword tied t
 | N | 12-19 16:15 | DhIro48zJvV, allsortedsystems "Websites for bakers, barbers and florists" | six high-street homepages, each starting from the thing they do by hand | site link |
 | O | 12-23 22:49 (NEW) | DhTUtGnoZhv, Shai Designs "Dough-Re-Mi" croissanterie concept | a website people play with: six pastries as musical notes, pack your own box, oven board shows stock; "Which one goes in your box first?" | Comment or DM DOUGH |
 Take from O (format only): a playful concept site where the interaction is the hook, a question about the product as the caption ask, a niche keyword, and a "fictional brand" label. Fits a future showcase reel of one of our own concept demos.
+| P | 12-24 17:03 (sent FROM @ayinhet to Aabaan) | DgkFFdPx3VA, Higgsfield car edit "Rate This Edit 1-10" | a 16:9 car shoot turned into 9:16 with speed ramps, freeze frames and bullet time | comments, rate 1-10 |
+Take from P (format only): "Rate this 1-10" as the first line, plus motion tricks (speed ramp, freeze) to keep the frame changing. It uses a paid AI tool, so we only borrow the format.
+

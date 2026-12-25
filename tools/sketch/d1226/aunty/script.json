@@ -1,0 +1,90 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "aun": [
+   "bf_isabella",
+   1.05
+  ],
+  "own": [
+   "am_adam",
+   1.06
+  ],
+  "cou": [
+   "af_sky",
+   1.15
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "nar",
+   "say": "Your first customer is family.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "aun",
+   "say": "Beta! So proud! Family discount, no?",
+   "gap": 0.25
+  },
+  {
+   "id": "l3",
+   "who": "own",
+   "say": "Of course, Aunty. Ten percent.",
+   "gap": 0.25
+  },
+  {
+   "id": "l4",
+   "who": "aun",
+   "say": "Ten? I changed your nappies! Fifty.",
+   "gap": 0.25
+  },
+  {
+   "id": "l5",
+   "who": "own",
+   "say": "Fifty.",
+   "gap": 0.3
+  },
+  {
+   "id": "l6",
+   "who": "aun",
+   "say": "And these are your cousins.",
+   "gap": 0.2
+  },
+  {
+   "id": "l7",
+   "who": "cou",
+   "say": "Family discount!",
+   "gap": 0.3
+  },
+  {
+   "id": "l8",
+   "who": "aun",
+   "say": "I'll pay you next time, okay?",
+   "gap": 0.5
+  },
+  {
+   "id": "l9",
+   "who": "own",
+   "say": "Sold everything. Made zero.",
+   "gap": 0.5
+  },
+  {
+   "id": "l10",
+   "who": "aun",
+   "say": "Competition is healthy, beta!",
+   "gap": 0.4
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Everyone has this aunty. Comment AUNTY.",
+   "gap": 0.2
+  }
+ ]
+}

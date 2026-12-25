@@ -1,0 +1,85 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "cust": [
+   "am_liam",
+   1.08
+  ],
+  "ldy": [
+   "am_echo",
+   1.12
+  ],
+  "grm": [
+   "am_eric",
+   1.08
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "cust",
+   "say": "Hi! Is my navy suit ready? Ticket forty two.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "ldy",
+   "say": "Twenty four? Yes, ready!",
+   "gap": 0.25
+  },
+  {
+   "id": "l3",
+   "who": "cust",
+   "say": "Forty TWO!",
+   "gap": 0.25,
+   "speak": "Forty two!"
+  },
+  {
+   "id": "l4",
+   "who": "ldy",
+   "say": "Same thing! Navy suit. Enjoy the wedding!",
+   "gap": 0.6
+  },
+  {
+   "id": "l5",
+   "who": "grm",
+   "say": "Omar! Is that... your suit?",
+   "gap": 0.3
+  },
+  {
+   "id": "l6",
+   "who": "cust",
+   "say": "It is now.",
+   "gap": 0.4
+  },
+  {
+   "id": "l7",
+   "who": "grm",
+   "say": "Then whose suit is that?",
+   "gap": 0.3
+  },
+  {
+   "id": "l8",
+   "who": "cust",
+   "say": "Mine.",
+   "gap": 0.5
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Customers pick the laundry that tracks every ticket online.",
+   "gap": 0.3
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "Comment *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

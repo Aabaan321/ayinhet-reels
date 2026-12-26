@@ -98,3 +98,7 @@ Every part ends with a clear 2-option choice for the next part (A or B), and the
 - No reply from Aabaan on a sketch series, so slot 4 (14:00Z) on 12-26 is a standalone sketch reach reel again: "your first customer is family" (comment AUNTY). Slot 5 = new format "Guess the ending" (comment A, B or C).
 - Reach formats so far in sketch style: list 1-2-3 (midnight 180 views), A/B/C excuses (134), relatable moment + word (noel), rate 1-10 (rate), POV story + word (aunty), guess the ending (guess). Lists did worst, so reach reels now tell a POV story with a twist like the lead reels.
 
+
+## 12-26 run: still no series running
+- No reply from Aabaan on a sketch series, so slot 4 (14:00Z) on 12-27 is a standalone sketch reach reel again: "last price?" haggling with a next-day twist (comment LAST PRICE). Slot 5 = "Rate this restaurant 1-10" (repeats the 12-25 rate format, which got 672 views, the best reach reel since 12-18).
+- Reach formats so far in sketch style: list 1-2-3 (midnight 198), A/B/C excuses (145), relatable moment + word (noel 136), rate 1-10 (rate 672), POV story + word (aunty, 12-26), guess the ending (guess, 12-26). Rate 1-10 is the only reach format that beat the leads.

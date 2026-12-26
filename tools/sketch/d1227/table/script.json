@@ -1,0 +1,74 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "cus": [
+   "am_echo",
+   1.1
+  ],
+  "hst": [
+   "bf_alice",
+   1.08
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "nar",
+   "say": "Rate this restaurant from one to ten.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "cus",
+   "say": "Hi! Table for two, please.",
+   "gap": 0.25
+  },
+  {
+   "id": "l3",
+   "who": "hst",
+   "say": "Do you have a booking?",
+   "gap": 0.2
+  },
+  {
+   "id": "l4",
+   "who": "cus",
+   "say": "No...",
+   "gap": 0.25
+  },
+  {
+   "id": "l5",
+   "who": "hst",
+   "say": "Sorry. We are fully booked.",
+   "gap": 0.7
+  },
+  {
+   "id": "l6",
+   "who": "hst",
+   "say": "Good news! A table just opened.",
+   "gap": 0.25
+  },
+  {
+   "id": "l7",
+   "who": "cus",
+   "say": "Finally!",
+   "gap": 0.3
+  },
+  {
+   "id": "l8",
+   "who": "hst",
+   "say": "But the kitchen is closed.",
+   "gap": 0.5
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "So, one to ten? Comment your number.",
+   "gap": 0.2
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "cust": [
+   "am_liam",
+   1.1
+  ],
+  "shp": [
+   "am_fenrir",
+   1.08
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "cust",
+   "say": "My screen is cracked. When will it be ready?",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "shp",
+   "say": "Tomorrow! We will call you.",
+   "gap": 0.5
+  },
+  {
+   "id": "l3",
+   "who": "cust",
+   "say": "They said they would call...",
+   "gap": 0.5
+  },
+  {
+   "id": "l4",
+   "who": "shp",
+   "say": "Why is he not picking up?",
+   "gap": 0.6
+  },
+  {
+   "id": "l5",
+   "who": "cust",
+   "say": "Is my phone ready?",
+   "gap": 0.25
+  },
+  {
+   "id": "l6",
+   "who": "shp",
+   "say": "Ready for three days! We called you twenty times!",
+   "gap": 0.3
+  },
+  {
+   "id": "l7",
+   "who": "cust",
+   "say": "You called... my phone?",
+   "gap": 0.5
+  },
+  {
+   "id": "l8",
+   "who": "shp",
+   "say": "Oh.",
+   "gap": 0.5
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Customers track their repair on your website. No phone needed.",
+   "gap": 0.3
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "Comment *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

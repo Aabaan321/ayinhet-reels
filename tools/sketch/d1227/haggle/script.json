@@ -1,0 +1,97 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "cus": [
+   "bf_emma",
+   1.1
+  ],
+  "own": [
+   "am_onyx",
+   1.05
+  ],
+  "cou": [
+   "af_nova",
+   1.12
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "nar",
+   "say": "A customer asks for the last price.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "cus",
+   "say": "How much is this lamp?",
+   "gap": 0.25
+  },
+  {
+   "id": "l3",
+   "who": "own",
+   "say": "One hundred.",
+   "gap": 0.2
+  },
+  {
+   "id": "l4",
+   "who": "cus",
+   "say": "Last price?",
+   "gap": 0.2
+  },
+  {
+   "id": "l5",
+   "who": "own",
+   "say": "Ninety.",
+   "gap": 0.2
+  },
+  {
+   "id": "l6",
+   "who": "cus",
+   "say": "Last LAST price?",
+   "gap": 0.2,
+   "speak": "Last, last price?"
+  },
+  {
+   "id": "l7",
+   "who": "own",
+   "say": "Eighty.",
+   "gap": 0.25
+  },
+  {
+   "id": "l8",
+   "who": "cus",
+   "say": "My cousin got it for fifty.",
+   "gap": 0.3
+  },
+  {
+   "id": "l9",
+   "who": "own",
+   "say": "Fine. Fifty.",
+   "gap": 0.3
+  },
+  {
+   "id": "l10",
+   "who": "cus",
+   "say": "Okay. I will think about it.",
+   "gap": 0.6
+  },
+  {
+   "id": "l11",
+   "who": "cou",
+   "say": "Hi! How much is this lamp?",
+   "gap": 0.4
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Heard this one? Comment LAST PRICE.",
+   "gap": 0.2
+  }
+ ]
+}

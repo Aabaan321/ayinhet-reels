@@ -1,0 +1,88 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "cust": [
+   "am_eric",
+   1.1
+  ],
+  "shp": [
+   "am_puck",
+   1.12
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "cust",
+   "say": "Hi! A hundred business cards. Name: Sam. S, A, M.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "shp",
+   "say": "Sorry? The printer is loud! Sam what?",
+   "gap": 0.25
+  },
+  {
+   "id": "l3",
+   "who": "cust",
+   "say": "SAM! C, E, O!",
+   "gap": 0.25,
+   "speak": "Sam! C. E. O!"
+  },
+  {
+   "id": "l4",
+   "who": "shp",
+   "say": "Spam, C E O! Got it!",
+   "gap": 0.25,
+   "speak": "Spam. C. E. O! Got it!"
+  },
+  {
+   "id": "l5",
+   "who": "cust",
+   "say": "No, Sam... hello?",
+   "gap": 0.6
+  },
+  {
+   "id": "l6",
+   "who": "shp",
+   "say": "Here you go! One hundred cards!",
+   "gap": 0.35
+  },
+  {
+   "id": "l7",
+   "who": "cust",
+   "say": "Spam?",
+   "gap": 0.3
+  },
+  {
+   "id": "l8",
+   "who": "shp",
+   "say": "You said spam!",
+   "gap": 0.25
+  },
+  {
+   "id": "l9",
+   "who": "cust",
+   "say": "My clients think I am junk mail.",
+   "gap": 0.5
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Customers order print online and type the name themselves.",
+   "gap": 0.3
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "Comment *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "own": [
+   "am_liam",
+   1.08
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "nar",
+   "say": "A customer texts you: Hi.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "own",
+   "say": "Hi! Welcome! How can I help you today?",
+   "gap": 2.3
+  },
+  {
+   "id": "l3",
+   "who": "own",
+   "say": "Hi?! Hi! How can I help?",
+   "gap": 1.1
+  },
+  {
+   "id": "l4",
+   "who": "own",
+   "say": "Price of WHAT?",
+   "gap": 1.2,
+   "speak": "Price of what?"
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "If this is your inbox, comment HI.",
+   "gap": 0.2
+  }
+ ]
+}

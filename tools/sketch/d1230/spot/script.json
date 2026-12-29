@@ -1,0 +1,64 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "nar": [
+   "am_michael",
+   1.05
+  ],
+  "own": [
+   "am_onyx",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "nar",
+   "say": "This bakery says nobody orders online. Count the mistakes.",
+   "gap": 1.6
+  },
+  {
+   "id": "l2",
+   "who": "nar",
+   "say": "One. DM for price.",
+   "gap": 0.15
+  },
+  {
+   "id": "l3",
+   "who": "nar",
+   "say": "Two. The link in bio is broken.",
+   "gap": 0.15
+  },
+  {
+   "id": "l4",
+   "who": "nar",
+   "say": "Three. Last post, 2021.",
+   "gap": 0.15
+  },
+  {
+   "id": "l5",
+   "who": "nar",
+   "say": "Four. Open: sometimes.",
+   "gap": 0.15
+  },
+  {
+   "id": "l6",
+   "who": "nar",
+   "say": "Five. Call me, no number.",
+   "gap": 0.3
+  },
+  {
+   "id": "l7",
+   "who": "own",
+   "say": "But my cakes are really good!",
+   "gap": 0.5
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "How many did you spot? Comment a number.",
+   "gap": 0.2
+  }
+ ]
+}

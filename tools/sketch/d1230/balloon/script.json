@@ -1,0 +1,86 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "mum": [
+   "af_sarah",
+   1.1
+  ],
+  "shp": [
+   "am_puck",
+   1.12
+  ],
+  "kid": [
+   "af_sky",
+   1.2
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "mum",
+   "say": "Hi! Balloons for my son. He's turning five.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "shp",
+   "say": "Sorry? The helium is loud! Turning what?",
+   "gap": 0.25
+  },
+  {
+   "id": "l3",
+   "who": "mum",
+   "say": "FIVE! Five!",
+   "gap": 0.25,
+   "speak": "Five! Five!"
+  },
+  {
+   "id": "l4",
+   "who": "shp",
+   "say": "Fifty! Big party! Got it!",
+   "gap": 0.25
+  },
+  {
+   "id": "l5",
+   "who": "mum",
+   "say": "No, five... hello?",
+   "gap": 0.6
+  },
+  {
+   "id": "l6",
+   "who": "shp",
+   "say": "Surprise! Happy fiftieth!",
+   "gap": 0.35
+  },
+  {
+   "id": "l7",
+   "who": "kid",
+   "say": "Mum... am I old now?",
+   "gap": 0.3
+  },
+  {
+   "id": "l8",
+   "who": "mum",
+   "say": "I said FIVE.",
+   "gap": 0.5,
+   "speak": "I said five."
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "On a website, customers pick the number themselves.",
+   "gap": 0.3
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "Comment *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

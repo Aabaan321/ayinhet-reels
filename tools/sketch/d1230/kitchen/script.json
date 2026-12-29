@@ -1,0 +1,84 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "cus": [
+   "af_nicole",
+   1.1
+  ],
+  "shp": [
+   "am_fenrir",
+   1.1
+  ],
+  "man": [
+   "bm_lewis",
+   1.1
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "cus",
+   "say": "Hi! How much for a new kitchen?",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "shp",
+   "say": "Depends! Come to the showroom.",
+   "gap": 0.2
+  },
+  {
+   "id": "l3",
+   "who": "cus",
+   "say": "Where are you?",
+   "gap": 0.2
+  },
+  {
+   "id": "l4",
+   "who": "shp",
+   "say": "Behind the mosque, left at the shawarma place. Ask for Raju.",
+   "gap": 0.3
+  },
+  {
+   "id": "l5",
+   "who": "cus",
+   "say": "Where's the shawarma place?",
+   "gap": 0.25
+  },
+  {
+   "id": "l6",
+   "who": "man",
+   "say": "That closed five years ago.",
+   "gap": 0.3
+  },
+  {
+   "id": "l7",
+   "who": "cus",
+   "say": "Hello? Where is Raju?",
+   "gap": 0.25
+  },
+  {
+   "id": "l8",
+   "who": "shp",
+   "say": "Raju? He left last year!",
+   "gap": 0.4
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "A website shows your kitchens, prices and location.",
+   "gap": 0.3
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "Comment *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

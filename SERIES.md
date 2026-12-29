@@ -102,3 +102,8 @@ Every part ends with a clear 2-option choice for the next part (A or B), and the
 ## 12-26 run: still no series running
 - No reply from Aabaan on a sketch series, so slot 4 (14:00Z) on 12-27 is a standalone sketch reach reel again: "last price?" haggling with a next-day twist (comment LAST PRICE). Slot 5 = "Rate this restaurant 1-10" (repeats the 12-25 rate format, which got 672 views, the best reach reel since 12-18).
 - Reach formats so far in sketch style: list 1-2-3 (midnight 198), A/B/C excuses (145), relatable moment + word (noel 136), rate 1-10 (rate 672), POV story + word (aunty, 12-26), guess the ending (guess, 12-26). Rate 1-10 is the only reach format that beat the leads.
+
+
+## 12-29 run: still no series running
+- No runs on 12-27/12-28, and still no reply from Aabaan on a sketch series, so slot 4 stays a standalone sketch reach reel: 12-29 "I'll come back tomorrow" (comment TOMORROW), 12-30 "a customer texts just Hi" (comment HI). Slot 5: 12-29 "would you go back?" (YES or NO, new), 12-30 "spot the mistakes" on a made-up bakery profile (a number, new).
+- Reach formats so far in sketch style: list 1-2-3 (midnight 198), A/B/C excuses (145), relatable moment + word (noel 147), rate 1-10 (rate 817, table 396), POV story + word (aunty 294, last price 971), guess the ending (guess 143). "A moment every shop owner knows" + one word (LAST PRICE) and rate 1-10 are the only reach formats that beat the leads, so 12-29/12-30 lean on that.

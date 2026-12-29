@@ -1,0 +1,80 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "cus": [
+   "af_river",
+   1.1
+  ],
+  "own": [
+   "am_liam",
+   1.08
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "cus",
+   "say": "Hi! Can I see the menu?",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "own",
+   "say": "It's on our Instagram.",
+   "gap": 0.2
+  },
+  {
+   "id": "l3",
+   "who": "cus",
+   "say": "Your last post is from 2019.",
+   "gap": 0.2
+  },
+  {
+   "id": "l4",
+   "who": "own",
+   "say": "So is the menu.",
+   "gap": 0.3
+  },
+  {
+   "id": "l5",
+   "who": "cus",
+   "say": "Okay... one latte. Card?",
+   "gap": 0.2
+  },
+  {
+   "id": "l6",
+   "who": "own",
+   "say": "Cash only.",
+   "gap": 0.3
+  },
+  {
+   "id": "l7",
+   "who": "cus",
+   "say": "What's the WiFi?",
+   "gap": 0.2
+  },
+  {
+   "id": "l8",
+   "who": "own",
+   "say": "Buy something first.",
+   "gap": 0.35
+  },
+  {
+   "id": "l9",
+   "who": "own",
+   "say": "First time? Here, a free cookie!",
+   "gap": 0.5
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Would you go back? Comment YES or NO.",
+   "gap": 0.2
+  }
+ ]
+}

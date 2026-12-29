@@ -1,0 +1,74 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "cus": [
+   "af_kore",
+   1.1
+  ],
+  "own": [
+   "am_eric",
+   1.05
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "nar",
+   "say": "A customer says, I'll come back tomorrow.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "cus",
+   "say": "I love these shoes! How much?",
+   "gap": 0.25
+  },
+  {
+   "id": "l3",
+   "who": "own",
+   "say": "Two hundred.",
+   "gap": 0.2
+  },
+  {
+   "id": "l4",
+   "who": "cus",
+   "say": "Perfect! I'll come back tomorrow!",
+   "gap": 0.3
+  },
+  {
+   "id": "l5",
+   "who": "own",
+   "say": "See you tomorrow!",
+   "gap": 2.4
+  },
+  {
+   "id": "l6",
+   "who": "cus",
+   "say": "Hi! Remember me? How much are these?",
+   "gap": 0.3
+  },
+  {
+   "id": "l7",
+   "who": "own",
+   "say": "Still two hundred!",
+   "gap": 0.25
+  },
+  {
+   "id": "l8",
+   "who": "cus",
+   "say": "Great! I'll come back tomorrow!",
+   "gap": 1.4
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Heard this one? Comment TOMORROW.",
+   "gap": 0.2
+  }
+ ]
+}

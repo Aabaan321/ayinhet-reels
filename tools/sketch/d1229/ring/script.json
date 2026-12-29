@@ -1,0 +1,92 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "hus": [
+   "am_adam",
+   1.08
+  ],
+  "jew": [
+   "bm_george",
+   1.1
+  ],
+  "wif": [
+   "af_heart",
+   1.08
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "hus",
+   "say": "Hi! Engrave this ring: Forever yours, Leena.",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "jew",
+   "say": "Sorry, it's loud! Forever yours... who?",
+   "gap": 0.25
+  },
+  {
+   "id": "l3",
+   "who": "hus",
+   "say": "LEENA! For my wife!",
+   "gap": 0.25,
+   "speak": "Leena! For my wife!"
+  },
+  {
+   "id": "l4",
+   "who": "jew",
+   "say": "Tina! Beautiful name! Got it!",
+   "gap": 0.25
+  },
+  {
+   "id": "l5",
+   "who": "hus",
+   "say": "No, Leena... hello?",
+   "gap": 0.45
+  },
+  {
+   "id": "l6",
+   "who": "wif",
+   "say": "A ring? For me? Forever yours...",
+   "gap": 0.3
+  },
+  {
+   "id": "l7",
+   "who": "wif",
+   "say": "TINA?",
+   "gap": 0.3,
+   "speak": "Tina?"
+  },
+  {
+   "id": "l8",
+   "who": "hus",
+   "say": "Who... is Tina?",
+   "gap": 0.25
+  },
+  {
+   "id": "l9",
+   "who": "wif",
+   "say": "That is what I am asking!",
+   "gap": 0.35
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "On a website, they type the engraving themselves.",
+   "gap": 0.3
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "Comment *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

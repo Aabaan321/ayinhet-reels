@@ -1,0 +1,81 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "cus": [
+   "af_heart",
+   1.1
+  ],
+  "own": [
+   "am_echo",
+   1.1
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "cus",
+   "say": "Hi! A table for two at eight, New Year's Eve!",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "own",
+   "say": "Sorry, the music! Twenty-eight?",
+   "gap": 0.2
+  },
+  {
+   "id": "l3",
+   "who": "cus",
+   "say": "Two! At eight!",
+   "gap": 0.2
+  },
+  {
+   "id": "l4",
+   "who": "own",
+   "say": "Twenty-eight! Big party! Got it!",
+   "gap": 0.5
+  },
+  {
+   "id": "l5",
+   "who": "own",
+   "say": "Welcome! Your table for twenty-eight!",
+   "gap": 0.25
+  },
+  {
+   "id": "l6",
+   "who": "cus",
+   "say": "We are TWO people.",
+   "gap": 0.3,
+   "speak": "We are two people."
+  },
+  {
+   "id": "l7",
+   "who": "own",
+   "say": "No problem. We fill the seats.",
+   "gap": 0.5
+  },
+  {
+   "id": "l8",
+   "who": "own",
+   "say": "Happy New Year!",
+   "gap": 0.5
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "On a website, customers book the table, time and guests.",
+   "gap": 0.3
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "Comment *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

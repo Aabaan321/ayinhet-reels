@@ -1,0 +1,57 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "own": [
+   "am_liam",
+   1.08
+  ],
+  "wife": [
+   "af_bella",
+   1.1
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "nar",
+   "say": "Midnight on New Year's Eve, when you run a small business.",
+   "gap": 0.2
+  },
+  {
+   "id": "l2",
+   "who": "own",
+   "say": "Yes we're open! No discount! Yes! Hi!",
+   "gap": 2.6
+  },
+  {
+   "id": "l3",
+   "who": "wife",
+   "say": "Happy New Year!",
+   "gap": 0.6
+  },
+  {
+   "id": "l4",
+   "who": "own",
+   "say": "Wait. Did I miss it?",
+   "gap": 0.3
+  },
+  {
+   "id": "l5",
+   "who": "wife",
+   "say": "It's twelve fifteen.",
+   "gap": 0.5
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "If this is you, comment 2027.",
+   "gap": 0.2,
+   "speak": "If this is you, comment twenty twenty-seven."
+  }
+ ]
+}

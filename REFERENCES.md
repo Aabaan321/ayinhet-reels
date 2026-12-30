@@ -40,3 +40,5 @@ Take from O (format only): a playful concept site where the interaction is the h
 | P | 12-24 17:03 (sent FROM @ayinhet to Aabaan) | DgkFFdPx3VA, Higgsfield car edit "Rate This Edit 1-10" | a 16:9 car shoot turned into 9:16 with speed ramps, freeze frames and bullet time | comments, rate 1-10 |
 Take from P (format only): "Rate this 1-10" as the first line, plus motion tricks (speed ramp, freeze) to keep the frame changing. It uses a paid AI tool, so we only borrow the format.
 
+| Q | 12-29 20:29 (NEW) | DhiuzeaO3GW, motion-design reel | "Claude can't do motion design." An empty timeline becomes a Strava brand film, from one heartbeat line to the top of a mountain | Comment MOTION (the setup) |
+Take from Q (format only): a myth line as the hook ("X can't do Y"), then one continuous animated line that turns into the whole story; keyword for a free setup. Fits a future showcase reel of one of our demos built as a single unbroken motion piece.

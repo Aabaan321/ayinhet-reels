@@ -1,0 +1,68 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "dad": [
+   "am_liam",
+   1.08
+  ],
+  "kid": [
+   "af_sky",
+   1.15
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "dad",
+   "say": "Their page says open daily. Let's go!",
+   "gap": 0.4
+  },
+  {
+   "id": "l2",
+   "who": "kid",
+   "say": "Dad, I'm so hungry.",
+   "gap": 0.5
+  },
+  {
+   "id": "l3",
+   "who": "dad",
+   "say": "We're here!",
+   "gap": 0.3
+  },
+  {
+   "id": "l4",
+   "who": "kid",
+   "say": "Dad. It's closed.",
+   "gap": 0.4
+  },
+  {
+   "id": "l5",
+   "who": "dad",
+   "say": "Except holidays, Fridays, and when I'm tired?!",
+   "gap": 0.4
+  },
+  {
+   "id": "l6",
+   "who": "kid",
+   "say": "Can we eat the car?",
+   "gap": 0.5
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "On a website, your opening hours are right, even on holidays.",
+   "gap": 0.3
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "Comment *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

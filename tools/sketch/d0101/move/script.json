@@ -1,0 +1,68 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "cus": [
+   "af_nicole",
+   1.1
+  ],
+  "own": [
+   "bm_george",
+   1.1
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "cus",
+   "say": "Hi! How much to move a two-bedroom flat?",
+   "gap": 0.25
+  },
+  {
+   "id": "l2",
+   "who": "own",
+   "say": "Depends. Send me photos.",
+   "gap": 0.4
+  },
+  {
+   "id": "l3",
+   "who": "cus",
+   "say": "Sent you forty photos.",
+   "gap": 0.25
+  },
+  {
+   "id": "l4",
+   "who": "own",
+   "say": "Depends on the floor. And the lift. And the sofa.",
+   "gap": 0.5
+  },
+  {
+   "id": "l5",
+   "who": "own",
+   "say": "Good news! Your price is ready!",
+   "gap": 0.3
+  },
+  {
+   "id": "l6",
+   "who": "cus",
+   "say": "I moved. Myself. Yesterday.",
+   "gap": 0.5
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "On a website, customers get a moving quote in one minute.",
+   "gap": 0.3
+  },
+  {
+   "id": "e2",
+   "who": "nar",
+   "say": "Comment *WEBSITE* and we'll send you the live demos.",
+   "gap": 0.2
+  }
+ ]
+}

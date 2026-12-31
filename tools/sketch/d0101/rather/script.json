@@ -1,0 +1,57 @@
+{
+ "lead": 0.1,
+ "tail": 0.3,
+ "voices": {
+  "shop": [
+   "am_echo",
+   1.15
+  ],
+  "cus": [
+   "af_bella",
+   1.12
+  ],
+  "nar": [
+   "am_michael",
+   1.05
+  ]
+ },
+ "lines": [
+  {
+   "id": "l1",
+   "who": "nar",
+   "say": "Would you rather have a hundred customers who ask this...",
+   "gap": 0.15
+  },
+  {
+   "id": "l2",
+   "who": "shop",
+   "say": "Last price? Last price? Last price?",
+   "gap": 0.3
+  },
+  {
+   "id": "l3",
+   "who": "nar",
+   "say": "Or one customer who sends this. Every day.",
+   "gap": 0.2
+  },
+  {
+   "id": "l4",
+   "who": "cus",
+   "say": "Hiii! So basically, long story...",
+   "gap": 0.9
+  },
+  {
+   "id": "l5",
+   "who": "cus",
+   "say": "...so, last price?",
+   "gap": 0.5
+  },
+  {
+   "id": "e1",
+   "who": "nar",
+   "say": "Which one? Comment 1 or 2.",
+   "gap": 0.2,
+   "speak": "Which one? Comment one, or two."
+  }
+ ]
+}
